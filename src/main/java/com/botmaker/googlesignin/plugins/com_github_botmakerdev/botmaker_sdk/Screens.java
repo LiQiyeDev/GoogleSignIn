@@ -221,7 +221,7 @@ public final class Screens {
 
         @Override
         public Setup setup() {
-            return Setup.named("SEARCH_PAGE").from(Screens.PAGE.searchSrcText);
+            return Setup.named("SEARCH_PAGE").shot("screens/SEARCH_PAGE.png").from(Screens.PAGE.searchSrcText);
         }
     }
 
