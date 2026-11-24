@@ -209,7 +209,10 @@ public final class Screens {
 
         @Override
         public Setup setup() {
-            return Setup.named("PASSWORDS_ACCOUNTS").from(Screens.CONNECTED_DEVICES.passwordsAccounts);
+            return Setup
+                    .named("PASSWORDS_ACCOUNTS")
+                    .at(new Point(877, 738))
+                    .from(Screens.CONNECTED_DEVICES.passwordsAccounts);
         }
     }
 
