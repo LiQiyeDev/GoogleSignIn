@@ -182,6 +182,8 @@ public final class Screens {
     public static final Apps APPS = new Apps();
 
     public static final class PasswordsAccounts extends Screen {
+        public final Mark passwordsAccountsTitle = Mark.of(Pictures.PASSWORDS_ACCOUNTS_TITLE);
+
         @Override
         public Setup setup() {
             return Setup.named("PASSWORDS_ACCOUNTS").from(Screens.CONNECTED_DEVICES.passwordsAccounts);
