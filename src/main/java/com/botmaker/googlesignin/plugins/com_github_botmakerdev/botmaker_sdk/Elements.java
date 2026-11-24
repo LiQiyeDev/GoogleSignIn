@@ -87,6 +87,10 @@ public final class Elements {
     public static final Element DEFAULT_APPS = Element.byHolding(Texts.DEFAULT_APPS);
     public static final Element UNUSED_APPS = Element.byHolding(Texts.UNUSED_APPS);
     public static final Element SPECIAL_APP_ACCESS = Element.byHolding(Texts.SPECIAL_APP_ACCESS);
+    public static final Element GOOGLE_2 = Element.byHolding(Texts.GOOGLE).index(0);
+    public static final Element GOOGLE_3 = Element.byHolding(Texts.GOOGLE).index(1);
+    public static final Element ADD_ACCOUNT = Element.byHolding(Texts.ADD_ACCOUNT);
+    public static final Element AUTOMATICALLY_SYNC_APP_DATA = Element.byHolding(Texts.AUTOMATICALLY_SYNC_APP_DATA);
 
     private Elements() {}
 }

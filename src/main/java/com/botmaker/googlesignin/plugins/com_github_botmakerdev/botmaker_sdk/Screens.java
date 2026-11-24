@@ -183,6 +183,29 @@ public final class Screens {
 
     public static final class PasswordsAccounts extends Screen {
         public final Mark passwordsAccountsTitle = Mark.of(Pictures.PASSWORDS_ACCOUNTS_TITLE);
+        public final Button searchActionBarTwoPane = Button.of(Elements.SEARCH_ACTION_BAR_TWO_PANE).free();
+        public final Button networkInternet = Button.of(Elements.NETWORK_INTERNET).free();
+        public final Button connectedDevices = Button.of(Elements.CONNECTED_DEVICES).free();
+        public final Button apps = Button.of(Elements.APPS).free();
+        public final Button notifications = Button.of(Elements.NOTIFICATIONS).free();
+        public final Button battery = Button.of(Elements.BATTERY).free();
+        public final Button storage = Button.of(Elements.STORAGE).free();
+        public final Button soundVibration = Button.of(Elements.SOUND_VIBRATION).free();
+        public final Button display = Button.of(Elements.DISPLAY).free();
+        public final Button wallpaperStyle = Button.of(Elements.WALLPAPER_STYLE).free();
+        public final Button accessibility = Button.of(Elements.ACCESSIBILITY).free();
+        public final Button security = Button.of(Elements.SECURITY).free();
+        public final Button privacy = Button.of(Elements.PRIVACY).free();
+        public final Button location = Button.of(Elements.LOCATION).free();
+        public final Button safetyEmergency = Button.of(Elements.SAFETY_EMERGENCY).free();
+        public final Button passwordsAccounts = Button.of(Elements.PASSWORDS_ACCOUNTS).free();
+        public final Button google = Button.of(Elements.GOOGLE_2).free();
+        public final Button system = Button.of(Elements.SYSTEM).free();
+        public final Button aboutPhone = Button.of(Elements.ABOUT_PHONE).free();
+        public final Button google2 = Button.of(Elements.GOOGLE_3).free();
+        public final Button bitwarden = Button.of(Elements.BITWARDEN).free();
+        public final Button addAccount = Button.of(Elements.ADD_ACCOUNT).free();
+        public final Button automaticallySyncAppData = Button.of(Elements.AUTOMATICALLY_SYNC_APP_DATA).free();
 
         @Override
         public Setup setup() {
