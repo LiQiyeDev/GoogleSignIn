@@ -232,7 +232,7 @@ public final class Screens {
 
         @Override
         public Setup setup() {
-            return Setup.named("LAUNCHER").from(Screens.PAGE.navigateUp);
+            return Setup.named("LAUNCHER").shot("screens/LAUNCHER.png").from(Screens.PAGE.navigateUp);
         }
     }
 
