@@ -246,6 +246,8 @@ public final class Screens {
     public static final Launcher LAUNCHER = new Launcher();
 
     public static final class GoogleSignIn extends Screen {
+        public final Mark googleSignInTitle = Mark.of(Pictures.GOOGLE_SIGN_IN_TITLE);
+
         @Override
         public Setup setup() {
             return Setup.named("GOOGLE_SIGN_IN").from(Screens.PASSWORDS_ACCOUNTS.addAccount);
