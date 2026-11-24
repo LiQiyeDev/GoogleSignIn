@@ -31,6 +31,8 @@ public final class Pictures {
             .at(new Rect(74, 280, 137, 162));
     public static final ImageTemplate LAUNCHER_DOCK_GALLERY = new ImageTemplate("images/launcher_dock_gallery.png")
             .at(new Rect(427, 1766, 68, 77));
+    public static final ImageTemplate GOOGLE_SIGN_IN_TITLE = new ImageTemplate("images/google_sign_in_title.png")
+            .at(new Rect(270, 630, 540, 56));
 
     private Pictures() {
     }
