@@ -117,7 +117,10 @@ public final class Screens {
 
         @Override
         public Setup setup() {
-            return Setup.named("PAIR_NEW_DEVICE").from(Screens.CONNECTED_DEVICES.pairNewDevice);
+            return Setup
+                    .named("PAIR_NEW_DEVICE")
+                    .shot("screens/PAIR_NEW_DEVICE.png")
+                    .from(Screens.CONNECTED_DEVICES.pairNewDevice);
         }
     }
 
