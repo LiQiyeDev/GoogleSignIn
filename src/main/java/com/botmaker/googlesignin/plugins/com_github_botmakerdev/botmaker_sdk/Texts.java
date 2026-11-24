@@ -65,6 +65,9 @@ public final class Texts {
     public static final Words AIRPLANE_MODE = Words.of("Airplane mode");
     public static final Words HOTSPOT_TETHERING = Words.of("Hotspot & tethering");
     public static final Words VPN = Words.of("VPN");
+    public static final Words PAIR_NEW_DEVICE = Words.of("Pair new device");
+    public static final Words SEE_ALL = Words.of("See all");
+    public static final Words CONNECTION_PREFERENCES = Words.of("Connection preferences");
 
     private Texts() {}
 }

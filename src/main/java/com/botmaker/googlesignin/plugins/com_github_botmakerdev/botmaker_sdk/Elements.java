@@ -79,6 +79,9 @@ public final class Elements {
     public static final Element AIRPLANE_MODE = Element.byHolding(Texts.AIRPLANE_MODE);
     public static final Element HOTSPOT_TETHERING = Element.byHolding(Texts.HOTSPOT_TETHERING);
     public static final Element VPN = Element.byHolding(Texts.VPN);
+    public static final Element PAIR_NEW_DEVICE = Element.byHolding(Texts.PAIR_NEW_DEVICE);
+    public static final Element SEE_ALL = Element.byHolding(Texts.SEE_ALL);
+    public static final Element CONNECTION_PREFERENCES = Element.byHolding(Texts.CONNECTION_PREFERENCES);
 
     private Elements() {}
 }
