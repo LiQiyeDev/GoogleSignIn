@@ -148,6 +148,30 @@ public final class Screens {
 
     public static final class Apps extends Screen {
         public final Mark appsTitle = Mark.of(Pictures.APPS_TITLE);
+        public final Button bitwarden = Button.of(Elements.BITWARDEN).free();
+        public final Button seeAll29Apps = Button.of(Elements.SEE_ALL_29_APPS).free();
+        public final Button defaultApps = Button.of(Elements.DEFAULT_APPS).free();
+        public final Button unusedApps = Button.of(Elements.UNUSED_APPS).free();
+        public final Button specialAppAccess = Button.of(Elements.SPECIAL_APP_ACCESS).free();
+        public final Button searchActionBarTwoPane = Button.of(Elements.SEARCH_ACTION_BAR_TWO_PANE).free();
+        public final Button networkInternet = Button.of(Elements.NETWORK_INTERNET).free();
+        public final Button connectedDevices = Button.of(Elements.CONNECTED_DEVICES).free();
+        public final Button apps = Button.of(Elements.APPS).free();
+        public final Button notifications = Button.of(Elements.NOTIFICATIONS).free();
+        public final Button battery = Button.of(Elements.BATTERY).free();
+        public final Button storage = Button.of(Elements.STORAGE).free();
+        public final Button soundVibration = Button.of(Elements.SOUND_VIBRATION).free();
+        public final Button display = Button.of(Elements.DISPLAY).free();
+        public final Button wallpaperStyle = Button.of(Elements.WALLPAPER_STYLE).free();
+        public final Button accessibility = Button.of(Elements.ACCESSIBILITY).free();
+        public final Button security = Button.of(Elements.SECURITY).free();
+        public final Button privacy = Button.of(Elements.PRIVACY).free();
+        public final Button location = Button.of(Elements.LOCATION).free();
+        public final Button safetyEmergency = Button.of(Elements.SAFETY_EMERGENCY).free();
+        public final Button passwordsAccounts = Button.of(Elements.PASSWORDS_ACCOUNTS).free();
+        public final Button google = Button.of(Elements.GOOGLE).free();
+        public final Button system = Button.of(Elements.SYSTEM).free();
+        public final Button aboutPhone = Button.of(Elements.ABOUT_PHONE).free();
 
         @Override
         public Setup setup() {

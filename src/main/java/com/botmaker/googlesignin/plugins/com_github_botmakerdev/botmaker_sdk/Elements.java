@@ -82,6 +82,11 @@ public final class Elements {
     public static final Element PAIR_NEW_DEVICE = Element.byHolding(Texts.PAIR_NEW_DEVICE);
     public static final Element SEE_ALL = Element.byHolding(Texts.SEE_ALL);
     public static final Element CONNECTION_PREFERENCES = Element.byHolding(Texts.CONNECTION_PREFERENCES);
+    public static final Element BITWARDEN = Element.byHolding(Texts.BITWARDEN);
+    public static final Element SEE_ALL_29_APPS = Element.byHolding(Texts.SEE_ALL_29_APPS);
+    public static final Element DEFAULT_APPS = Element.byHolding(Texts.DEFAULT_APPS);
+    public static final Element UNUSED_APPS = Element.byHolding(Texts.UNUSED_APPS);
+    public static final Element SPECIAL_APP_ACCESS = Element.byHolding(Texts.SPECIAL_APP_ACCESS);
 
     private Elements() {}
 }

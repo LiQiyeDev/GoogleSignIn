@@ -68,6 +68,11 @@ public final class Texts {
     public static final Words PAIR_NEW_DEVICE = Words.of("Pair new device");
     public static final Words SEE_ALL = Words.of("See all");
     public static final Words CONNECTION_PREFERENCES = Words.of("Connection preferences");
+    public static final Words BITWARDEN = Words.of("Bitwarden");
+    public static final Words SEE_ALL_29_APPS = Words.of("See all 29 apps");
+    public static final Words DEFAULT_APPS = Words.of("Default apps");
+    public static final Words UNUSED_APPS = Words.of("Unused apps");
+    public static final Words SPECIAL_APP_ACCESS = Words.of("Special app access");
 
     private Texts() {}
 }
