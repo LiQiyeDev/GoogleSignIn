@@ -245,6 +245,15 @@ public final class Screens {
 
     public static final Launcher LAUNCHER = new Launcher();
 
+    public static final class GoogleSignIn extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup.named("GOOGLE_SIGN_IN").from(Screens.PASSWORDS_ACCOUNTS.addAccount);
+        }
+    }
+
+    public static final GoogleSignIn GOOGLE_SIGN_IN = new GoogleSignIn();
+
     private Screens() {
     }
 }
