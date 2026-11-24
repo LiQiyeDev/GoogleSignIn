@@ -4,6 +4,7 @@ import com.botmaker.sdk.api.bot.Run;
 import com.botmaker.sdk.api.bot.SdkValue;
 import com.botmaker.sdk.api.bot.Launcher;
 import java.util.List;
+import com.botmaker.sdk.api.geometry.Size;
 
 /** The BotMaker SDK's values for this bot, each an {@code @SdkValue} the SDK reads off this class. */
 public final class Sdk {
@@ -20,6 +21,11 @@ public final class Sdk {
     @SdkValue(SdkValue.Id.LAUNCH_TARGETS)
     public static List<Launcher> launchTargets() {
         return List.of(Launcher.of("emu-app:com.android.settings@Waydroid"));
+    }
+
+    @SdkValue(SdkValue.Id.SCREEN)
+    public static Size screen() {
+        return new Size(0, 0);
     }
 
     private Sdk() {}
