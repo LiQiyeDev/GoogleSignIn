@@ -250,7 +250,10 @@ public final class Screens {
 
         @Override
         public Setup setup() {
-            return Setup.named("GOOGLE_SIGN_IN").from(Screens.PASSWORDS_ACCOUNTS.addAccount);
+            return Setup
+                    .named("GOOGLE_SIGN_IN")
+                    .shot("screens/GOOGLE_SIGN_IN.png")
+                    .from(Screens.PASSWORDS_ACCOUNTS.addAccount);
         }
     }
 
