@@ -49,7 +49,7 @@ public final class Screens {
 
         @Override
         public Setup setup() {
-            return Setup.named("Page").allCut();
+            return Setup.named("Page").shot("screens/PAGE.png").allCut();
         }
     }
 
