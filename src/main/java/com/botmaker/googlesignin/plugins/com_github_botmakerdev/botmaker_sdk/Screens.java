@@ -113,6 +113,8 @@ public final class Screens {
     public static final ConnectedDevices CONNECTED_DEVICES = new ConnectedDevices();
 
     public static final class PairNewDevice extends Screen {
+        public final Mark pairNewDeviceTitle = Mark.of(Pictures.PAIR_NEW_DEVICE_TITLE);
+
         @Override
         public Setup setup() {
             return Setup.named("PAIR_NEW_DEVICE").from(Screens.CONNECTED_DEVICES.pairNewDevice);
