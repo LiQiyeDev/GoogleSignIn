@@ -227,6 +227,15 @@ public final class Screens {
 
     public static final SearchPage SEARCH_PAGE = new SearchPage();
 
+    public static final class Launcher extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup.named("LAUNCHER").from(Screens.PAGE.navigateUp);
+        }
+    }
+
+    public static final Launcher LAUNCHER = new Launcher();
+
     private Screens() {
     }
 }
