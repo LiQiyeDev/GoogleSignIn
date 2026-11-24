@@ -21,6 +21,8 @@ public final class Pictures {
             .at(new Rect(415, 120, 110, 60));
     public static final ImageTemplate PASSWORDS_ACCOUNTS_TITLE = new ImageTemplate(
             "images/passwords_accounts_title.png").at(new Rect(415, 115, 420, 70));
+    public static final ImageTemplate ADD_ACCOUNT_BUTTON = new ImageTemplate("images/add_account_button.png")
+            .at(new Rect(415, 540, 210, 55));
 
     private Pictures() {
     }
