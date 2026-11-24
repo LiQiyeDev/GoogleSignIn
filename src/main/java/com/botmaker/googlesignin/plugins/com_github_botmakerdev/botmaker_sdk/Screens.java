@@ -215,6 +215,7 @@ public final class Screens {
             return Setup
                     .named("PASSWORDS_ACCOUNTS")
                     .at(new Point(877, 738))
+                    .shot("screens/PASSWORDS_ACCOUNTS.png")
                     .from(Screens.CONNECTED_DEVICES.passwordsAccounts);
         }
     }
