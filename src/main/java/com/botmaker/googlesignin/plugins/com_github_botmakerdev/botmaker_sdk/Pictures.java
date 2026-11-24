@@ -13,6 +13,8 @@ import com.botmaker.sdk.api.geometry.Rect;
 public final class Pictures {
     public static final ImageTemplate PASSWORDS_AND_ACCOUNTS = new ImageTemplate("images/passwords_and_accounts.png")
             .at(new Rect(54, 1508, 237, 32));
+    public static final ImageTemplate CONNECTED_DEVICES_TITLE = new ImageTemplate("images/connected_devices_title.png")
+            .at(new Rect(415, 125, 345, 55));
 
     private Pictures() {
     }
