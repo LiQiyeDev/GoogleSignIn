@@ -17,6 +17,8 @@ public final class Pictures {
             .at(new Rect(415, 125, 345, 55));
     public static final ImageTemplate PAIR_NEW_DEVICE_TITLE = new ImageTemplate("images/pair_new_device_title.png")
             .at(new Rect(415, 125, 290, 55));
+    public static final ImageTemplate APPS_TITLE = new ImageTemplate("images/apps_title.png")
+            .at(new Rect(415, 120, 110, 60));
 
     private Pictures() {
     }
