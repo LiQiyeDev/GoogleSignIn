@@ -27,7 +27,7 @@ public final class Screens {
     public static final class Home extends Screen {
         public final Mark privateDns = Mark.of(Elements.PRIVATE_DNS);
         public final Button searchActionBarTwoPane = Button.of(Elements.SEARCH_ACTION_BAR_TWO_PANE).tried().free();
-        public final Button passwordsAndAccounts = Button.of(Pictures.PASSWORDS_AND_ACCOUNTS);
+        public final Button passwordsAndAccounts = Button.of(Pictures.PASSWORDS_AND_ACCOUNTS).free();
         @Override
         public Setup setup() {
             return Setup
