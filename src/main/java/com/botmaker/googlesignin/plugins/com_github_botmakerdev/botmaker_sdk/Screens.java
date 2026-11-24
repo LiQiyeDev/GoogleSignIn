@@ -73,7 +73,7 @@ public final class Screens {
 
         @Override
         public Setup setup() {
-            return Setup.named("Page").shot("screens/PAGE.png").allCut();
+            return Setup.named("Page").at(new Point(27, 44)).shot("screens/PAGE.png").allCut();
         }
     }
 
