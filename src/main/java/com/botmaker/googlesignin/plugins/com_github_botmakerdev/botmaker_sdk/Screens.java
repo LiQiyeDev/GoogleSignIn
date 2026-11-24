@@ -151,7 +151,7 @@ public final class Screens {
 
         @Override
         public Setup setup() {
-            return Setup.named("APPS").from(Screens.PAIR_NEW_DEVICE.apps);
+            return Setup.named("APPS").shot("screens/APPS.png").from(Screens.PAIR_NEW_DEVICE.apps);
         }
     }
 
