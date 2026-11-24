@@ -23,6 +23,8 @@ public final class Pictures {
             "images/passwords_accounts_title.png").at(new Rect(415, 115, 420, 70));
     public static final ImageTemplate ADD_ACCOUNT_BUTTON = new ImageTemplate("images/add_account_button.png")
             .at(new Rect(415, 540, 210, 55));
+    public static final ImageTemplate SEARCH_CLEAR_HISTORY = new ImageTemplate("images/search_clear_history.png")
+            .at(new Rect(331, 8, 90, 22));
 
     private Pictures() {
     }
