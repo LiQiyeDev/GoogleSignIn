@@ -106,7 +106,10 @@ public final class Screens {
 
         @Override
         public Setup setup() {
-            return Setup.named("CONNECTED_DEVICES").from(Screens.HOME.connectedDevices);
+            return Setup
+                    .named("CONNECTED_DEVICES")
+                    .shot("screens/CONNECTED_DEVICES.png")
+                    .from(Screens.HOME.connectedDevices);
         }
     }
 
