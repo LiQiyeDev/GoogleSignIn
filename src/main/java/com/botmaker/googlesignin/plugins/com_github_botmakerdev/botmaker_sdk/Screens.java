@@ -216,6 +216,8 @@ public final class Screens {
     public static final PasswordsAccounts PASSWORDS_ACCOUNTS = new PasswordsAccounts();
 
     public static final class SearchPage extends Screen {
+        public final Mark searchPageClearHistory = Mark.of(Pictures.SEARCH_PAGE_CLEAR_HISTORY);
+
         @Override
         public Setup setup() {
             return Setup.named("SEARCH_PAGE").from(Screens.PAGE.searchSrcText);
