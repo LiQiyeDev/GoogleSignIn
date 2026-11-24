@@ -58,6 +58,27 @@ public final class Elements {
     public static final Element NAVIGATE_UP = Element.byLabel(Texts.NAVIGATE_UP);
     public static final Element SEARCH_SRC_TEXT = Element.byId("search_src_text");
     public static final Element MORE_OPTIONS = Element.byLabel(Texts.MORE_OPTIONS);
+    public static final Element NETWORK_INTERNET = Element.byHolding(Texts.NETWORK_INTERNET);
+    public static final Element CONNECTED_DEVICES = Element.byHolding(Texts.CONNECTED_DEVICES);
+    public static final Element APPS = Element.byHolding(Texts.APPS);
+    public static final Element NOTIFICATIONS = Element.byHolding(Texts.NOTIFICATIONS);
+    public static final Element BATTERY = Element.byHolding(Texts.BATTERY);
+    public static final Element STORAGE = Element.byHolding(Texts.STORAGE);
+    public static final Element SOUND_VIBRATION = Element.byHolding(Texts.SOUND_VIBRATION);
+    public static final Element DISPLAY = Element.byHolding(Texts.DISPLAY);
+    public static final Element WALLPAPER_STYLE = Element.byHolding(Texts.WALLPAPER_STYLE);
+    public static final Element ACCESSIBILITY = Element.byHolding(Texts.ACCESSIBILITY);
+    public static final Element SECURITY = Element.byHolding(Texts.SECURITY);
+    public static final Element PRIVACY = Element.byHolding(Texts.PRIVACY);
+    public static final Element LOCATION = Element.byHolding(Texts.LOCATION);
+    public static final Element SAFETY_EMERGENCY = Element.byHolding(Texts.SAFETY_EMERGENCY);
+    public static final Element GOOGLE = Element.byHolding(Texts.GOOGLE);
+    public static final Element SYSTEM = Element.byHolding(Texts.SYSTEM);
+    public static final Element ABOUT_PHONE = Element.byHolding(Texts.ABOUT_PHONE);
+    public static final Element INTERNET = Element.byHolding(Texts.INTERNET);
+    public static final Element AIRPLANE_MODE = Element.byHolding(Texts.AIRPLANE_MODE);
+    public static final Element HOTSPOT_TETHERING = Element.byHolding(Texts.HOTSPOT_TETHERING);
+    public static final Element VPN = Element.byHolding(Texts.VPN);
 
     private Elements() {}
 }
