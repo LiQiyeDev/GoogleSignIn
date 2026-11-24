@@ -25,6 +25,8 @@ public final class Pictures {
             .at(new Rect(415, 540, 210, 55));
     public static final ImageTemplate SEARCH_CLEAR_HISTORY = new ImageTemplate("images/search_clear_history.png")
             .at(new Rect(331, 8, 90, 22));
+    public static final ImageTemplate SEARCH_PAGE_CLEAR_HISTORY = new ImageTemplate(
+            "images/search_page_clear_history.png").at(new Rect(846, 34, 100, 25));
 
     private Pictures() {
     }
