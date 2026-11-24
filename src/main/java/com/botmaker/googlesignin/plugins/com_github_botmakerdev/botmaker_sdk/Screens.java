@@ -181,6 +181,15 @@ public final class Screens {
 
     public static final Apps APPS = new Apps();
 
+    public static final class PasswordsAccounts extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup.named("PASSWORDS_ACCOUNTS").from(Screens.CONNECTED_DEVICES.passwordsAccounts);
+        }
+    }
+
+    public static final PasswordsAccounts PASSWORDS_ACCOUNTS = new PasswordsAccounts();
+
     private Screens() {
     }
 }
