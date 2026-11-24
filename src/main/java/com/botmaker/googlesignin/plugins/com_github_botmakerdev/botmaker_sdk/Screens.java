@@ -228,6 +228,8 @@ public final class Screens {
     public static final SearchPage SEARCH_PAGE = new SearchPage();
 
     public static final class Launcher extends Screen {
+        public final Mark launcherBitwarden = Mark.of(Pictures.LAUNCHER_BITWARDEN);
+
         @Override
         public Setup setup() {
             return Setup.named("LAUNCHER").from(Screens.PAGE.navigateUp);
