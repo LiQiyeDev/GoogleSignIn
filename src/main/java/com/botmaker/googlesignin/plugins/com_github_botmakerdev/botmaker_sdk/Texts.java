@@ -75,6 +75,7 @@ public final class Texts {
     public static final Words SPECIAL_APP_ACCESS = Words.of("Special app access");
     public static final Words ADD_ACCOUNT = Words.of("Add account");
     public static final Words AUTOMATICALLY_SYNC_APP_DATA = Words.of("Automatically sync app data");
+    public static final Words CLEAR_HISTORY = Words.of("Clear history");
 
     private Texts() {}
 }

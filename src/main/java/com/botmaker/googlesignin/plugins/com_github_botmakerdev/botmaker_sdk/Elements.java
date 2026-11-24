@@ -91,6 +91,7 @@ public final class Elements {
     public static final Element GOOGLE_3 = Element.byHolding(Texts.GOOGLE).index(1);
     public static final Element ADD_ACCOUNT = Element.byHolding(Texts.ADD_ACCOUNT);
     public static final Element AUTOMATICALLY_SYNC_APP_DATA = Element.byHolding(Texts.AUTOMATICALLY_SYNC_APP_DATA);
+    public static final Element CLEAR_HISTORY = Element.byHolding(Texts.CLEAR_HISTORY);
 
     private Elements() {}
 }

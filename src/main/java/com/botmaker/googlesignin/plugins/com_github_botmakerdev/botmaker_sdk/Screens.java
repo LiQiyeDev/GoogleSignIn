@@ -217,6 +217,7 @@ public final class Screens {
 
     public static final class SearchPage extends Screen {
         public final Mark searchPageClearHistory = Mark.of(Pictures.SEARCH_PAGE_CLEAR_HISTORY);
+        public final Button clearHistory = Button.of(Elements.CLEAR_HISTORY).free();
 
         @Override
         public Setup setup() {
