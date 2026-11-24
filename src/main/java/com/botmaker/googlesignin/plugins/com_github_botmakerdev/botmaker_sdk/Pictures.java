@@ -27,6 +27,8 @@ public final class Pictures {
             .at(new Rect(331, 8, 90, 22));
     public static final ImageTemplate SEARCH_PAGE_CLEAR_HISTORY = new ImageTemplate(
             "images/search_page_clear_history.png").at(new Rect(846, 34, 100, 25));
+    public static final ImageTemplate LAUNCHER_BITWARDEN = new ImageTemplate("images/launcher_bitwarden.png")
+            .at(new Rect(74, 280, 137, 162));
 
     private Pictures() {
     }
