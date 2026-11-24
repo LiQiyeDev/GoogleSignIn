@@ -147,6 +147,8 @@ public final class Screens {
     public static final PairNewDevice PAIR_NEW_DEVICE = new PairNewDevice();
 
     public static final class Apps extends Screen {
+        public final Mark appsTitle = Mark.of(Pictures.APPS_TITLE);
+
         @Override
         public Setup setup() {
             return Setup.named("APPS").from(Screens.PAIR_NEW_DEVICE.apps);
