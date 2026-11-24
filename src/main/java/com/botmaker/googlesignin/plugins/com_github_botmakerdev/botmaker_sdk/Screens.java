@@ -79,6 +79,15 @@ public final class Screens {
 
     public static final Page PAGE = new Page();
 
+    public static final class ConnectedDevices extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup.named("CONNECTED_DEVICES").from(Screens.HOME.connectedDevices);
+        }
+    }
+
+    public static final ConnectedDevices CONNECTED_DEVICES = new ConnectedDevices();
+
     private Screens() {
     }
 }
