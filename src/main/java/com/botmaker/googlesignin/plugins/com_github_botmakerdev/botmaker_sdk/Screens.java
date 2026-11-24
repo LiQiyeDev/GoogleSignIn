@@ -80,6 +80,8 @@ public final class Screens {
     public static final Page PAGE = new Page();
 
     public static final class ConnectedDevices extends Screen {
+        public final Mark connectedDevicesTitle = Mark.of(Pictures.CONNECTED_DEVICES_TITLE);
+
         @Override
         public Setup setup() {
             return Setup.named("CONNECTED_DEVICES").from(Screens.HOME.connectedDevices);
