@@ -55,7 +55,6 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Home")
-                    .start()
                     .notes(
                             "searchActionBarTwoPane: Changes \"Navigate up\" shown; #search_src_text shown; \"More options\" shown; #search_action_bar_two_pane hidden")
                     .at(new Point(-266, -48))
@@ -152,12 +151,12 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("GOOGLE_SIGN_IN")
+                    .start()
                     .notes("""
                             learnmore: Changes text "Close" shown; #learnMore hidden; #identifierId hidden; text "Forgot email?" hidden; text "Next" hidden; text "Create account" hidden
                             identifierid: Does nothing a visitor sees\
                             """)
-                    .shot("screens/GOOGLE_SIGN_IN.png")
-                    .from(Screens.PASSWORDS_ACCOUNTS.addAccount);
+                    .shot("screens/GOOGLE_SIGN_IN.png");
         }
     }
 
