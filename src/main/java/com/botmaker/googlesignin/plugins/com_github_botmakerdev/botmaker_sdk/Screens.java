@@ -187,17 +187,6 @@ public final class Screens {
 
     public static final PasswordsAccounts PASSWORDS_ACCOUNTS = new PasswordsAccounts();
 
-    public static final class Launcher extends Screen {
-        public final Mark launcherBitwarden = Mark.of(Pictures.LAUNCHER_BITWARDEN);
-
-        @Override
-        public Setup setup() {
-            return Setup.named("LAUNCHER").shot("screens/LAUNCHER.png").from(Screens.PAGE.navigateUp);
-        }
-    }
-
-    public static final Launcher LAUNCHER = new Launcher();
-
     public static final class GoogleSignIn extends Screen {
         public final Mark googleSignInTitle = Mark.of(Pictures.GOOGLE_SIGN_IN_TITLE);
         public final Button learnmore = Button.of(Elements.LEARNMORE).tried().free();
