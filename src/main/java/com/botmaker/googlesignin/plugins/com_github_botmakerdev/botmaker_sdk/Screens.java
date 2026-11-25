@@ -51,6 +51,8 @@ public final class Screens {
     public static final GoogleSignIn GOOGLE_SIGN_IN = new GoogleSignIn();
 
     public static final class PasskeyScreenLock extends Screen {
+        public final Mark passkeyScreenLockTitle = Mark.of(Pictures.PASSKEY_SCREEN_LOCK_TITLE);
+
         @Override
         public Setup setup() {
             return Setup.named("PASSKEY_SCREEN_LOCK").from(Screens.GOOGLE_SIGN_IN.identifierid);
