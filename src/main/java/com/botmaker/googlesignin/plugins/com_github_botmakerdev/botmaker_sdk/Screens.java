@@ -187,18 +187,6 @@ public final class Screens {
 
     public static final PasswordsAccounts PASSWORDS_ACCOUNTS = new PasswordsAccounts();
 
-    public static final class SearchPage extends Screen {
-        public final Mark searchPageClearHistory = Mark.of(Pictures.SEARCH_PAGE_CLEAR_HISTORY);
-        public final Button clearHistory = Button.of(Elements.CLEAR_HISTORY).free();
-
-        @Override
-        public Setup setup() {
-            return Setup.named("SEARCH_PAGE").shot("screens/SEARCH_PAGE.png").from(Screens.PAGE.searchSrcText);
-        }
-    }
-
-    public static final SearchPage SEARCH_PAGE = new SearchPage();
-
     public static final class Launcher extends Screen {
         public final Mark launcherBitwarden = Mark.of(Pictures.LAUNCHER_BITWARDEN);
 
