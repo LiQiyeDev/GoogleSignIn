@@ -115,40 +115,6 @@ public final class Screens {
 
     public static final ConnectedDevices CONNECTED_DEVICES = new ConnectedDevices();
 
-    public static final class PairNewDevice extends Screen {
-        public final Mark pairNewDeviceTitle = Mark.of(Pictures.PAIR_NEW_DEVICE_TITLE);
-        public final Button navigateUp = Button.of(Elements.NAVIGATE_UP).free();
-        public final Button searchActionBarTwoPane = Button.of(Elements.SEARCH_ACTION_BAR_TWO_PANE).free();
-        public final Button networkInternet = Button.of(Elements.NETWORK_INTERNET).free();
-        public final Button connectedDevices = Button.of(Elements.CONNECTED_DEVICES).free();
-        public final Button apps = Button.of(Elements.APPS).free();
-        public final Button notifications = Button.of(Elements.NOTIFICATIONS).free();
-        public final Button battery = Button.of(Elements.BATTERY).free();
-        public final Button storage = Button.of(Elements.STORAGE).free();
-        public final Button soundVibration = Button.of(Elements.SOUND_VIBRATION).free();
-        public final Button display = Button.of(Elements.DISPLAY).free();
-        public final Button wallpaperStyle = Button.of(Elements.WALLPAPER_STYLE).free();
-        public final Button accessibility = Button.of(Elements.ACCESSIBILITY).free();
-        public final Button security = Button.of(Elements.SECURITY).free();
-        public final Button privacy = Button.of(Elements.PRIVACY).free();
-        public final Button location = Button.of(Elements.LOCATION).free();
-        public final Button safetyEmergency = Button.of(Elements.SAFETY_EMERGENCY).free();
-        public final Button passwordsAccounts = Button.of(Elements.PASSWORDS_ACCOUNTS).free();
-        public final Button google = Button.of(Elements.GOOGLE).free();
-        public final Button system = Button.of(Elements.SYSTEM).free();
-        public final Button aboutPhone = Button.of(Elements.ABOUT_PHONE).free();
-
-        @Override
-        public Setup setup() {
-            return Setup
-                    .named("PAIR_NEW_DEVICE")
-                    .shot("screens/PAIR_NEW_DEVICE.png")
-                    .from(Screens.CONNECTED_DEVICES.pairNewDevice);
-        }
-    }
-
-    public static final PairNewDevice PAIR_NEW_DEVICE = new PairNewDevice();
-
     public static final class PasswordsAccounts extends Screen {
         public final Mark passwordsAccountsTitle = Mark.of(Pictures.PASSWORDS_ACCOUNTS_TITLE);
         public final Button searchActionBarTwoPane = Button.of(Elements.SEARCH_ACTION_BAR_TWO_PANE).free();
