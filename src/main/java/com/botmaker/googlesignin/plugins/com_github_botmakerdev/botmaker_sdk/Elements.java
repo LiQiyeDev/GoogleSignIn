@@ -96,6 +96,8 @@ public final class Elements {
     public static final Element IDENTIFIERID = Element.byId("identifierId");
     public static final Element CREATE_ACCOUNT = Element.byText(Texts.CREATE_ACCOUNT);
     public static final Element CLOSE = Element.byText(Texts.CLOSE);
+    public static final Element CANCEL_OR_USE_ANOTHER_DEVICE_BUT = Element.byId("cancel_or_use_another_device_button");
+    public static final Element CONTINUE_BUTTON = Element.byId("continue_button");
 
     private Elements() {}
 }
