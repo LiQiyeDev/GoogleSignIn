@@ -92,6 +92,9 @@ public final class Elements {
     public static final Element ADD_ACCOUNT = Element.byHolding(Texts.ADD_ACCOUNT);
     public static final Element AUTOMATICALLY_SYNC_APP_DATA = Element.byHolding(Texts.AUTOMATICALLY_SYNC_APP_DATA);
     public static final Element CLEAR_HISTORY = Element.byHolding(Texts.CLEAR_HISTORY);
+    public static final Element LEARNMORE = Element.byId("learnMore");
+    public static final Element IDENTIFIERID = Element.byId("identifierId");
+    public static final Element CREATE_ACCOUNT = Element.byText(Texts.CREATE_ACCOUNT);
 
     private Elements() {}
 }

@@ -76,6 +76,7 @@ public final class Texts {
     public static final Words ADD_ACCOUNT = Words.of("Add account");
     public static final Words AUTOMATICALLY_SYNC_APP_DATA = Words.of("Automatically sync app data");
     public static final Words CLEAR_HISTORY = Words.of("Clear history");
+    public static final Words CREATE_ACCOUNT = Words.of("Create account");
 
     private Texts() {}
 }
