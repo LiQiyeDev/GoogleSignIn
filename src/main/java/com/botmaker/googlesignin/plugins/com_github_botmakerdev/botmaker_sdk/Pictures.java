@@ -33,6 +33,8 @@ public final class Pictures {
             .at(new Rect(427, 1766, 68, 77));
     public static final ImageTemplate GOOGLE_SIGN_IN_TITLE = new ImageTemplate("images/google_sign_in_title.png")
             .at(new Rect(270, 630, 540, 56));
+    public static final ImageTemplate LEARN_MORE_CLOSE = new ImageTemplate("images/learn_more_close.png")
+            .at(new Rect(756, 1012, 72, 42));
 
     private Pictures() {
     }
