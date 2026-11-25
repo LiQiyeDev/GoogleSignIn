@@ -41,6 +41,8 @@ public final class Pictures {
             "images/passkey_use_different_device.png").at(new Rect(207, 1773, 198, 55));
     public static final ImageTemplate PASSKEY_SET_UP_SCREEN_LOCK = new ImageTemplate(
             "images/passkey_set_up_screen_lock.png").at(new Rect(700, 1773, 173, 55));
+    public static final ImageTemplate PASSKEY_CONFIRM_TITLE = new ImageTemplate("images/passkey_confirm_title.png")
+            .at(new Rect(280, 630, 520, 56));
 
     private Pictures() {
     }
