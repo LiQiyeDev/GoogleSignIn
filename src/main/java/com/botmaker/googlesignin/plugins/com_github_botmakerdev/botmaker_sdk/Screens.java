@@ -27,7 +27,7 @@ public final class Screens {
     public static final class GoogleSignIn extends Screen {
         public final Mark googleSignInTitle = Mark.of(Pictures.GOOGLE_SIGN_IN_TITLE);
         public final Button learnmore = Button.of(Elements.LEARNMORE).tried().free();
-        public final Button identifierid = Button.of(Elements.IDENTIFIERID).free().submitting().typesParameter(Login::email);
+        public final Button identifierid = Button.of(Elements.IDENTIFIERID).tried().free().submitting().typesParameter(Login::email);
         public final Button forgotEmail = Button.of(Elements.FORGOT_EMAIL_2).free();
         public final Button next = Button.of(Elements.NEXT).free();
         public final Button createAccount = Button.of(Elements.CREATE_ACCOUNT).free();
@@ -41,8 +41,8 @@ public final class Screens {
                     .start()
                     .notes("""
                             learnmore: Changes text "Close" shown; #learnMore hidden; #identifierId hidden; text "Forgot email?" hidden; text "Next" hidden; text "Create account" hidden
-                            identifierid: Does nothing a visitor sees
-                            close: Changes #learnMore shown; #identifierId shown; text "Forgot email?" shown; text "Next" shown; text "Create account" shown; text "Close" hidden\
+                            close: Changes #learnMore shown; #identifierId shown; text "Forgot email?" shown; text "Next" shown; text "Create account" shown; text "Close" hidden
+                            identifierid: Does nothing a visitor sees\
                             """)
                     .shot("screens/GOOGLE_SIGN_IN.png");
         }
