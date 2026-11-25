@@ -50,6 +50,15 @@ public final class Screens {
 
     public static final GoogleSignIn GOOGLE_SIGN_IN = new GoogleSignIn();
 
+    public static final class PasskeyScreenLock extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup.named("PASSKEY_SCREEN_LOCK").from(Screens.GOOGLE_SIGN_IN.identifierid);
+        }
+    }
+
+    public static final PasskeyScreenLock PASSKEY_SCREEN_LOCK = new PasskeyScreenLock();
+
     private Screens() {
     }
 }
