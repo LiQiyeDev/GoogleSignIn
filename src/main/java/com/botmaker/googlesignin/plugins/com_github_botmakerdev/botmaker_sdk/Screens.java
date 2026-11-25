@@ -65,20 +65,6 @@ public final class Screens {
 
     public static final Home HOME = new Home();
 
-    public static final class Page extends Screen {
-        public final Button navigateUp = Button.of(Elements.NAVIGATE_UP).free();
-        public final Button searchSrcText = Button.of(Elements.SEARCH_SRC_TEXT).free();
-        public final Button moreOptions = Button.of(Elements.MORE_OPTIONS).free();
-        public final Mark layoutResults = Mark.of(Elements.LAYOUT_RESULTS);
-
-        @Override
-        public Setup setup() {
-            return Setup.named("Page").at(new Point(208, 255)).shot("screens/PAGE.png").allCut();
-        }
-    }
-
-    public static final Page PAGE = new Page();
-
     public static final class ConnectedDevices extends Screen {
         public final Mark connectedDevicesTitle = Mark.of(Pictures.CONNECTED_DEVICES_TITLE);
         public final Button pairNewDevice = Button.of(Elements.PAIR_NEW_DEVICE).free();
