@@ -20,7 +20,9 @@ public final class Sdk {
 
     @SdkValue(SdkValue.Id.LAUNCH_TARGETS)
     public static List<Launcher> launchTargets() {
-        return List.of(Launcher.of("emu-app:com.android.settings@Waydroid"));
+        return List
+                .of(Launcher.of("emu-app:com.google.android.gms@Waydroid#google-sign-in"),
+                        Launcher.of("emu-app:com.android.settings@Waydroid"));
     }
 
     @SdkValue(SdkValue.Id.SCREEN)
