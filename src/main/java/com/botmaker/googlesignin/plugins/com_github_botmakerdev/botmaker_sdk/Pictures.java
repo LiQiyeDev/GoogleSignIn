@@ -43,6 +43,14 @@ public final class Pictures {
             "images/passkey_set_up_screen_lock.png").at(new Rect(700, 1773, 173, 55));
     public static final ImageTemplate PASSKEY_CONFIRM_TITLE = new ImageTemplate("images/passkey_confirm_title.png")
             .at(new Rect(280, 630, 520, 56));
+    public static final ImageTemplate CHOOSE_SIGN_IN_TITLE = new ImageTemplate("images/choose_sign_in_title.png")
+            .at(new Rect(270, 776, 540, 29));
+    public static final ImageTemplate USE_YOUR_PASSKEY_BUT = new ImageTemplate("images/use_your_passkey_but.png")
+            .at(new Rect(225, 814, 630, 65));
+    public static final ImageTemplate ENTER_YOUR_PASSWORD_BUT = new ImageTemplate("images/enter_your_password_but.png")
+            .at(new Rect(225, 878, 630, 65));
+    public static final ImageTemplate TRY_ANOTHER_WAY_BUT = new ImageTemplate("images/try_another_way_but.png")
+            .at(new Rect(225, 942, 630, 66));
 
     private Pictures() {
     }

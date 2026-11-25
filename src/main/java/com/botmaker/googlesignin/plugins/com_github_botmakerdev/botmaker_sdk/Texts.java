@@ -78,6 +78,7 @@ public final class Texts {
     public static final Words CLEAR_HISTORY = Words.of("Clear history");
     public static final Words CREATE_ACCOUNT = Words.of("Create account");
     public static final Words CLOSE = Words.of("Close");
+    public static final Words CONTINUE = Words.of("Continue");
 
     private Texts() {}
 }

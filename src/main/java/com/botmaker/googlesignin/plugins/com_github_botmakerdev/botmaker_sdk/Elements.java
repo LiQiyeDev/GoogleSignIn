@@ -98,6 +98,7 @@ public final class Elements {
     public static final Element CLOSE = Element.byText(Texts.CLOSE);
     public static final Element CANCEL_OR_USE_ANOTHER_DEVICE_BUT = Element.byId("cancel_or_use_another_device_button");
     public static final Element CONTINUE_BUTTON = Element.byId("continue_button");
+    public static final Element CONTINUE = Element.byText(Texts.CONTINUE);
 
     private Elements() {}
 }
