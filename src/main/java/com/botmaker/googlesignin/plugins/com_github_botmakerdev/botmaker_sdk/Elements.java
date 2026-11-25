@@ -95,6 +95,7 @@ public final class Elements {
     public static final Element LEARNMORE = Element.byId("learnMore");
     public static final Element IDENTIFIERID = Element.byId("identifierId");
     public static final Element CREATE_ACCOUNT = Element.byText(Texts.CREATE_ACCOUNT);
+    public static final Element CLOSE = Element.byText(Texts.CLOSE);
 
     private Elements() {}
 }
