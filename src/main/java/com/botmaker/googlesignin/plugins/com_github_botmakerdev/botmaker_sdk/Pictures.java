@@ -35,6 +35,12 @@ public final class Pictures {
             .at(new Rect(270, 630, 540, 56));
     public static final ImageTemplate LEARN_MORE_CLOSE = new ImageTemplate("images/learn_more_close.png")
             .at(new Rect(756, 1012, 72, 42));
+    public static final ImageTemplate PASSKEY_SCREEN_LOCK_TITLE = new ImageTemplate(
+            "images/passkey_screen_lock_title.png").at(new Rect(207, 1668, 666, 37));
+    public static final ImageTemplate PASSKEY_USE_DIFFERENT_DEVICE = new ImageTemplate(
+            "images/passkey_use_different_device.png").at(new Rect(207, 1773, 198, 55));
+    public static final ImageTemplate PASSKEY_SET_UP_SCREEN_LOCK = new ImageTemplate(
+            "images/passkey_set_up_screen_lock.png").at(new Rect(700, 1773, 173, 55));
 
     private Pictures() {
     }
