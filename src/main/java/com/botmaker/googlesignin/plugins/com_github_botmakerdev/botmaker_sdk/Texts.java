@@ -79,6 +79,7 @@ public final class Texts {
     public static final Words CREATE_ACCOUNT = Words.of("Create account");
     public static final Words CLOSE = Words.of("Close");
     public static final Words CONTINUE = Words.of("Continue");
+    public static final Words USE_YOUR_PASSKEY = Words.of("Use your passkey");
 
     private Texts() {}
 }

@@ -99,6 +99,9 @@ public final class Elements {
     public static final Element CANCEL_OR_USE_ANOTHER_DEVICE_BUT = Element.byId("cancel_or_use_another_device_button");
     public static final Element CONTINUE_BUTTON = Element.byId("continue_button");
     public static final Element CONTINUE = Element.byText(Texts.CONTINUE);
+    public static final Element USE_YOUR_PASSKEY = Element.byLabel(Texts.USE_YOUR_PASSKEY);
+    public static final Element ENTER_YOUR_PASSWORD = Element.byLabel(Texts.ENTER_PASSWORD);
+    public static final Element TRY_ANOTHER_WAY_2 = Element.byLabel(Texts.TRY_ANOTHER_WAY);
 
     private Elements() {}
 }
