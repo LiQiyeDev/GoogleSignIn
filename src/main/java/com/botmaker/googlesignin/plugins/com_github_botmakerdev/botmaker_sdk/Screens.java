@@ -25,7 +25,6 @@ import com.botmaker.sdk.api.geometry.Point;
 public final class Screens {
 
     public static final class GoogleSignIn extends Screen {
-        public final Mark googleSignInTitle = Mark.of(Pictures.GOOGLE_SIGN_IN_TITLE);
         public final Button learnmore = Button.of(Elements.LEARNMORE).tried().free();
         public final Button identifierid = Button.of(Elements.IDENTIFIERID).marking().free().submitting().typesParameter(Login::email);
         public final Button forgotEmail = Button.of(Elements.FORGOT_EMAIL_2).free();
