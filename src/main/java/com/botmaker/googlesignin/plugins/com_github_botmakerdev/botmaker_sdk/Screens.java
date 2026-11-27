@@ -63,7 +63,6 @@ public final class Screens {
     public static final PasskeyScreenLock PASSKEY_SCREEN_LOCK = new PasskeyScreenLock();
 
     public static final class PasskeyConfirm extends Screen {
-        public final Mark passkeyConfirmTitle = Mark.of(Pictures.PASSKEY_CONFIRM_TITLE);
         public final Button continueInput = Button.of(Elements.CONTINUE).marking().free();
         public final Button tryAnotherWay = Button.of(Elements.TRY_ANOTHER_WAY).free();
         public final Mark cancelOrUseAnotherDeviceButton = Mark.of(Elements.CANCEL_OR_USE_ANOTHER_DEVICE_BUT).absent();
