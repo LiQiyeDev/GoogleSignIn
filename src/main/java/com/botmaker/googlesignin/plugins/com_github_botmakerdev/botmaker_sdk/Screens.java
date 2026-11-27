@@ -50,7 +50,6 @@ public final class Screens {
     public static final GoogleSignIn GOOGLE_SIGN_IN = new GoogleSignIn();
 
     public static final class PasskeyScreenLock extends Screen {
-        public final Mark passkeyScreenLockTitle = Mark.of(Pictures.PASSKEY_SCREEN_LOCK_TITLE);
         public final Button touchOutside = Button.of(Elements.ABOVE_SHEET).free();
         public final Button cancelOrUseAnotherDeviceButton = Button.of(Elements.CANCEL_OR_USE_ANOTHER_DEVICE_BUT).marking().free();
         public final Button continueButton = Button.of(Elements.CONTINUE_BUTTON).free();
