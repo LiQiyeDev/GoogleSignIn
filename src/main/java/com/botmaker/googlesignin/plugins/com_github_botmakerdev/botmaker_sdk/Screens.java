@@ -76,7 +76,6 @@ public final class Screens {
     public static final PasskeyConfirm PASSKEY_CONFIRM = new PasskeyConfirm();
 
     public static final class ChooseSignIn extends Screen {
-        public final Mark chooseSignInTitle = Mark.of(Pictures.CHOOSE_SIGN_IN_TITLE);
         public final Button useYourPasskeyBut = Button.of(Pictures.USE_YOUR_PASSKEY_BUT).free();
         public final Button enterYourPasswordBut = Button.of(Pictures.ENTER_YOUR_PASSWORD_BUT).free();
         public final Button tryAnotherWayBut = Button.of(Pictures.TRY_ANOTHER_WAY_BUT).free();
