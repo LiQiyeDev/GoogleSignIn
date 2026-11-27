@@ -83,7 +83,7 @@ public final class Screens {
         public final Button enterYourPasswordBut = Button.of(Pictures.ENTER_YOUR_PASSWORD_BUT).free();
         public final Button tryAnotherWayBut = Button.of(Pictures.TRY_ANOTHER_WAY_BUT).free();
         public final Button useYourPasskey = Button.of(Elements.USE_YOUR_PASSKEY).free();
-        public final Button enterYourPassword = Button.of(Elements.ENTER_YOUR_PASSWORD).free();
+        public final Button enterYourPassword = Button.of(Elements.ENTER_YOUR_PASSWORD).marking().free();
         public final Button tryAnotherWay = Button.of(Elements.TRY_ANOTHER_WAY_2).free();
 
         @Override
