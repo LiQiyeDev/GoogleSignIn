@@ -111,6 +111,8 @@ public final class Screens {
         public final Button useYourPasskey = Button.of(Elements.USE_YOUR_PASSKEY).never("needs a screen lock the bot never sets up");
         public final Button tryAnotherWay = Button.of(Elements.TRY_ANOTHER_WAY_2)
                 .never("recovery by phone or another device; the bot signs in with the password");
+        public final Mark youHave2StepVerificationTurnedOn = Mark.of(Elements.YOU_HAVE_2_STEP_VERIFICATION_TUR)
+                .absent();
 
         @Override
         public Setup setup() {
