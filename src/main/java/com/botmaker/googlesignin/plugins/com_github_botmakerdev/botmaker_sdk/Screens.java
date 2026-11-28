@@ -104,6 +104,7 @@ public final class Screens {
 
     public static final class ChooseHowYouWantToSignIn extends Screen {
         public final Mark chooseHowYouWantToSignIn = Mark.of(Elements.CHOOSE_HOW_YOU_WANT_TO_SIGN_IN);
+        public final Button enterYourPassword = Button.of(Elements.ENTER_YOUR_PASSWORD);
 
         @Override
         public Setup setup() {
