@@ -11,6 +11,7 @@ import com.botmaker.sdk.api.signin.NeedsYou;
 import com.botmaker.sdk.api.signin.Refusal;
 import com.botmaker.sdk.api.geometry.Point;
 import com.botmaker.sdk.api.signin.Account;
+import java.time.Duration;
 
 /**
  * Google's sign-in pages, one class and one constant each, told by what every look of the page shows: a field
@@ -26,10 +27,20 @@ public final class Screens {
 
     public static final class GoogleSignIn extends Screen {
         public final Button learnmore = Button.of(Elements.LEARNMORE).info().free();
-        public final Button identifierid = Button.of(Elements.IDENTIFIERID).marking().clearing().free().submitting().typesParameter(Account::login);
-        public final Button forgotEmail = Button.of(Elements.FORGOT_EMAIL_2).never("account recovery; the account book holds the address");
+        public final Button identifierid = Button
+                .of(Elements.IDENTIFIERID)
+                .marking()
+                .clearing()
+                .free()
+                .submitting()
+                .typesParameter(Account::login);
+        public final Button forgotEmail = Button
+                .of(Elements.FORGOT_EMAIL_2)
+                .never("account recovery; the account book holds the address");
         public final Button next = Button.of(Elements.NEXT).free();
-        public final Button createAccount = Button.of(Elements.CREATE_ACCOUNT).never("creates a new Google account; this bot signs in an existing one");
+        public final Button createAccount = Button
+                .of(Elements.CREATE_ACCOUNT)
+                .never("creates a new Google account; this bot signs in an existing one");
         public final Button learnMoreClose = Button.of(Pictures.LEARN_MORE_CLOSE).free();
         public final Button close = Button.of(Elements.CLOSE).free();
 
@@ -48,6 +59,19 @@ public final class Screens {
     }
 
     public static final GoogleSignIn GOOGLE_SIGN_IN = new GoogleSignIn();
+
+    public static final class Learnmore extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup
+                    .named("Learnmore")
+                    .takes(Duration.ofMillis(4200L))
+                    .shot("screens/LEARNMORE.png")
+                    .from(Screens.GOOGLE_SIGN_IN.learnmore);
+        }
+    }
+
+    public static final Learnmore LEARNMORE = new Learnmore();
 
     private Screens() {
     }
