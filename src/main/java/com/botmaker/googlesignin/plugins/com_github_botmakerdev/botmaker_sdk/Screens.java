@@ -175,6 +175,15 @@ public final class Screens {
 
     public static final CheckYourPhone CHECK_YOUR_PHONE = new CheckYourPhone();
 
+    public static final class GoogleTerms extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup.named("Google Terms").after(Screens.CHECK_YOUR_PHONE);
+        }
+    }
+
+    public static final GoogleTerms GOOGLE_TERMS = new GoogleTerms();
+
     private Screens() {
     }
 }
