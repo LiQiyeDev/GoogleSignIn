@@ -92,6 +92,7 @@ public final class Screens {
         public final Mark yourDeviceWillAskForYourFingerprintFaceOrScreenLock = Mark
                 .of(Elements.YOUR_DEVICE_WILL_ASK_FOR_YOUR_FI);
         public final Button tryAnotherWay = Button.of(Elements.TRY_ANOTHER_WAY);
+        public final Button continueInput = Button.of(Elements.CONTINUE);
 
         @Override
         public Setup setup() {
