@@ -102,6 +102,19 @@ public final class Screens {
 
     public static final UseYourPasskey USE_YOUR_PASSKEY = new UseYourPasskey();
 
+    public static final class ChooseHowYouWantToSignIn extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup
+                    .named("Choose how you want to sign in")
+                    .takes(Duration.ofMillis(4300L))
+                    .shot("screens/CHOOSE_HOW_YOU_WANT_TO_SIGN_IN.png")
+                    .from(Screens.USE_YOUR_PASSKEY.tryAnotherWay);
+        }
+    }
+
+    public static final ChooseHowYouWantToSignIn CHOOSE_HOW_YOU_WANT_TO_SIGN_IN = new ChooseHowYouWantToSignIn();
+
     private Screens() {
     }
 }
