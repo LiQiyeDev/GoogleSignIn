@@ -141,6 +141,15 @@ public final class Screens {
 
     public static final EnterYourPassword ENTER_YOUR_PASSWORD = new EnterYourPassword();
 
+    public static final class Page extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup.named("2-Step Verification").from(Screens.ENTER_YOUR_PASSWORD.passwordField);
+        }
+    }
+
+    public static final Page PAGE = new Page();
+
     private Screens() {
     }
 }
