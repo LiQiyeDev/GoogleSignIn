@@ -69,6 +69,8 @@ public final class Screens {
     public static final Learnmore LEARNMORE = new Learnmore();
 
     public static final class PasskeyScreenLock extends Screen {
+        public final Button useADifferentDevice = Button.of(Elements.CANCEL_OR_USE_ANOTHER_DEVICE_BUT);
+
         @Override
         public Setup setup() {
             return Setup
