@@ -96,7 +96,10 @@ public final class Screens {
 
         @Override
         public Setup setup() {
-            return Setup.named("Use your passkey").from(Screens.PASSKEY_SCREEN_LOCK.keyEsc);
+            return Setup
+                    .named("Use your passkey")
+                    .takes(Duration.ofMillis(4000L))
+                    .from(Screens.PASSKEY_SCREEN_LOCK.keyEsc);
         }
     }
 
