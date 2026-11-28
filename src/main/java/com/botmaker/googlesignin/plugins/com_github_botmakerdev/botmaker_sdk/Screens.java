@@ -37,7 +37,7 @@ public final class Screens {
         public final Button forgotEmail = Button
                 .of(Elements.FORGOT_EMAIL_2)
                 .never("account recovery; the account book holds the address");
-        public final Button next = Button.of(Elements.NEXT).free();
+        public final Button next = Button.of(Elements.NEXT).tried().free();
         public final Button createAccount = Button
                 .of(Elements.CREATE_ACCOUNT)
                 .never("creates a new Google account; this bot signs in an existing one");
