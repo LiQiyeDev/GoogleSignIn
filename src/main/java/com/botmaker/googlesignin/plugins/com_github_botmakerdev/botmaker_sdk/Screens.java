@@ -187,6 +187,15 @@ public final class Screens {
 
     public static final GoogleTerms GOOGLE_TERMS = new GoogleTerms();
 
+    public static final class GoogleServices extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup.named("Google services").from(Screens.GOOGLE_TERMS.iAgree);
+        }
+    }
+
+    public static final GoogleServices GOOGLE_SERVICES = new GoogleServices();
+
     private Screens() {
     }
 }
