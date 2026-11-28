@@ -84,6 +84,7 @@ public final class Texts {
             .of("Your device works better with a Google Account:");
     public static final Words YOUR_DEVICE_WILL_ASK_FOR_YOUR_FI = Words
             .of("Your device will ask for your fingerprint, face, or screen lock");
+    public static final Words CHOOSE_HOW_YOU_WANT_TO_SIGN_IN = Words.of("Choose how you want to sign in:");
 
     private Texts() {}
 }

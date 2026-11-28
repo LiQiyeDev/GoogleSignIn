@@ -106,6 +106,8 @@ public final class Elements {
             .shot("elements/your_device_works_better_with_a.png");
     public static final Element YOUR_DEVICE_WILL_ASK_FOR_YOUR_FI = Element
             .byText(Texts.YOUR_DEVICE_WILL_ASK_FOR_YOUR_FI).shot("elements/your_device_will_ask_for_your_fi.png");
+    public static final Element CHOOSE_HOW_YOU_WANT_TO_SIGN_IN = Element.byText(Texts.CHOOSE_HOW_YOU_WANT_TO_SIGN_IN)
+            .shot("elements/choose_how_you_want_to_sign_in.png");
 
     private Elements() {}
 }

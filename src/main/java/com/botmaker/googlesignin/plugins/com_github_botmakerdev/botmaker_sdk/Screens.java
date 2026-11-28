@@ -103,6 +103,8 @@ public final class Screens {
     public static final UseYourPasskey USE_YOUR_PASSKEY = new UseYourPasskey();
 
     public static final class ChooseHowYouWantToSignIn extends Screen {
+        public final Mark chooseHowYouWantToSignIn = Mark.of(Elements.CHOOSE_HOW_YOU_WANT_TO_SIGN_IN);
+
         @Override
         public Setup setup() {
             return Setup
