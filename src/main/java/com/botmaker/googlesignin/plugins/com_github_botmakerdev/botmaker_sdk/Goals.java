@@ -1,6 +1,5 @@
 package com.botmaker.googlesignin.plugins.com_github_botmakerdev.botmaker_sdk;
 
-import com.botmaker.googlesignin.Login;
 import com.botmaker.sdk.api.plan.Goal;
 import com.botmaker.sdk.api.signin.Accounts;
 import com.botmaker.sdk.api.bot.SdkValue;
