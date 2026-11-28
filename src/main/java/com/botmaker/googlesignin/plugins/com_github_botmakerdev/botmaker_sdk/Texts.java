@@ -86,6 +86,7 @@ public final class Texts {
             .of("Your device will ask for your fingerprint, face, or screen lock");
     public static final Words CHOOSE_HOW_YOU_WANT_TO_SIGN_IN = Words.of("Choose how you want to sign in:");
     public static final Words YOU_HAVE_2_STEP_VERIFICATION_TUR = Words.of("You have 2-Step Verification turned on");
+    public static final Words TAP_YES_ON_YOUR_PHONE_OR_TABLET = Words.of("Tap Yes on your phone or tablet");
 
     private Texts() {}
 }

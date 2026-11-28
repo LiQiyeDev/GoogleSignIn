@@ -111,6 +111,8 @@ public final class Elements {
     public static final Element SELECTIONC7 = Element.byId("selectionc7").shot("elements/selectionc7.png");
     public static final Element YOU_HAVE_2_STEP_VERIFICATION_TUR = Element
             .byText(Texts.YOU_HAVE_2_STEP_VERIFICATION_TUR).shot("elements/you_have_2_step_verification_tur.png");
+    public static final Element TAP_YES_ON_YOUR_PHONE_OR_TABLET = Element.byLabel(Texts.TAP_YES_ON_YOUR_PHONE_OR_TABLET)
+            .shot("elements/tap_yes_on_your_phone_or_tablet.png");
 
     private Elements() {}
 }
