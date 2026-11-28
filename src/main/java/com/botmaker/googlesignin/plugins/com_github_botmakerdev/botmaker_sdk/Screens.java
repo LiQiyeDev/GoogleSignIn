@@ -27,7 +27,7 @@ public final class Screens {
 
     public static final class GoogleSignIn extends Screen {
         public final Button learnmore = Button.of(Elements.LEARNMORE).info().free();
-        public final Button identifierid = Button.of(Elements.IDENTIFIERID).tried().marking().clearing().free().submitting().typesParameter(Account::login);
+        public final Button identifierid = Button.of(Elements.IDENTIFIERID).marking().clearing().free().submitting().typesParameter(Account::login);
         public final Button forgotEmail = Button
                 .of(Elements.FORGOT_EMAIL_2)
                 .never("account recovery; the account book holds the address");
