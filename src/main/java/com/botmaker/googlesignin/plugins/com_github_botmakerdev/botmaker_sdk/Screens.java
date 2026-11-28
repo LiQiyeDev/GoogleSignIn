@@ -11,6 +11,7 @@ import com.botmaker.sdk.api.screens.Setup;
 import com.botmaker.sdk.api.signin.NeedsYou;
 import com.botmaker.sdk.api.signin.Refusal;
 import com.botmaker.sdk.api.geometry.Point;
+import com.botmaker.sdk.api.signin.Account;
 
 /**
  * Google's sign-in pages, one class and one constant each, told by what every look of the page shows: a field
