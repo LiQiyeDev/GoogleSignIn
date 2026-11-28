@@ -160,19 +160,6 @@ public final class Screens {
 
     public static final Page PAGE = new Page();
 
-    public static final class TapYesOnYourPhoneOrTablet extends Screen {
-        @Override
-        public Setup setup() {
-            return Setup
-                    .named("Tap Yes on your phone or tablet")
-                    .takes(Duration.ofMillis(3200L))
-                    .shot("screens/TAP_YES_ON_YOUR_PHONE_OR_TABLET.png")
-                    .from(Screens.PAGE.tapYesOnYourPhoneOrTablet);
-        }
-    }
-
-    public static final TapYesOnYourPhoneOrTablet TAP_YES_ON_YOUR_PHONE_OR_TABLET = new TapYesOnYourPhoneOrTablet();
-
     private Screens() {
     }
 }
