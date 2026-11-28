@@ -147,6 +147,8 @@ public final class Screens {
         public final Mark youHave2StepVerificationTurnedOn = Mark.of(Elements.YOU_HAVE_2_STEP_VERIFICATION_TUR);
         public final Button useYourPasskey = Button.of(Elements.USE_YOUR_PASSKEY);
         public final Button tapYesOnYourPhoneOrTablet = Button.of(Elements.TAP_YES_ON_YOUR_PHONE_OR_TABLET);
+        public final Button getAOneTimeSecurityCodeSignInOnAnotherDeviceWithYourPasskeyOrSecurityKeyToGetACode = Button
+                .of(Elements.GET_A_ONE_TIME_SECURITY_CODE_SIG);
 
         @Override
         public Setup setup() {

@@ -113,6 +113,8 @@ public final class Elements {
             .byText(Texts.YOU_HAVE_2_STEP_VERIFICATION_TUR).shot("elements/you_have_2_step_verification_tur.png");
     public static final Element TAP_YES_ON_YOUR_PHONE_OR_TABLET = Element.byLabel(Texts.TAP_YES_ON_YOUR_PHONE_OR_TABLET)
             .shot("elements/tap_yes_on_your_phone_or_tablet.png");
+    public static final Element GET_A_ONE_TIME_SECURITY_CODE_SIG = Element
+            .byLabel(Texts.GET_A_ONE_TIME_SECURITY_CODE_SIG).shot("elements/get_a_one_time_security_code_sig.png");
 
     private Elements() {}
 }
