@@ -70,7 +70,8 @@ public final class Screens {
 
     public static final class PasskeyScreenLock extends Screen {
         public final Button useADifferentDevice = Button.of(Elements.CANCEL_OR_USE_ANOTHER_DEVICE_BUT).marking();
-        public final Button setUpScreenLock = Button.of(Elements.CONTINUE_BUTTON);
+        public final Button setUpScreenLock = Button.of(Elements.CONTINUE_BUTTON)
+                .never("changes the device's screen lock; the bot signs in with the password");
 
         @Override
         public Setup setup() {
