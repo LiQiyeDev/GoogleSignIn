@@ -148,7 +148,10 @@ public final class Screens {
 
         @Override
         public Setup setup() {
-            return Setup.named("2-Step Verification").from(Screens.ENTER_YOUR_PASSWORD.passwordField);
+            return Setup
+                    .named("2-Step Verification")
+                    .shot("screens/PAGE.png")
+                    .from(Screens.ENTER_YOUR_PASSWORD.passwordField);
         }
     }
 
