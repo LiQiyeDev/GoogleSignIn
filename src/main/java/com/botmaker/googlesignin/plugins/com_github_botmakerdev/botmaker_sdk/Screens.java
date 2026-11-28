@@ -31,7 +31,7 @@ public final class Screens {
         public final Button next = Button.of(Elements.NEXT).free();
         public final Button createAccount = Button.of(Elements.CREATE_ACCOUNT).free();
         public final Button learnMoreClose = Button.of(Pictures.LEARN_MORE_CLOSE).free();
-        public final Button close = Button.of(Elements.CLOSE).tried().free();
+        public final Button close = Button.of(Elements.CLOSE).free();
 
         @Override
         public Setup setup() {
