@@ -177,6 +177,7 @@ public final class Screens {
 
     public static final class GoogleTerms extends Screen {
         public final Mark googlePlayTermsOfService = Mark.of(Elements.GOOGLE_PLAY_TERMS_OF_SERVICE);
+        public final Button iAgree = Button.of(Elements.I_AGREE);
 
         @Override
         public Setup setup() {
