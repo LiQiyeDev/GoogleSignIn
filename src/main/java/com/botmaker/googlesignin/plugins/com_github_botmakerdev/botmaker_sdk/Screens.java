@@ -160,6 +160,19 @@ public final class Screens {
 
     public static final Page PAGE = new Page();
 
+    public static final class CheckYourPhone extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup
+                    .named("Check your phone")
+                    .takes(Duration.ofMillis(4100L))
+                    .shot("screens/CHECK_YOUR_PHONE.png")
+                    .from(Screens.PAGE.tapYesOnYourPhoneOrTablet);
+        }
+    }
+
+    public static final CheckYourPhone CHECK_YOUR_PHONE = new CheckYourPhone();
+
     private Screens() {
     }
 }
