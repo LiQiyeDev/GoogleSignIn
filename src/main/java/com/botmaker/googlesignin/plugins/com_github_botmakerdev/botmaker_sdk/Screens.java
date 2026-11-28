@@ -106,7 +106,8 @@ public final class Screens {
         public final Mark chooseHowYouWantToSignIn = Mark.of(Elements.CHOOSE_HOW_YOU_WANT_TO_SIGN_IN);
         public final Button enterYourPassword = Button.of(Elements.ENTER_YOUR_PASSWORD);
         public final Button useYourPasskey = Button.of(Elements.USE_YOUR_PASSKEY).never("needs a screen lock the bot never sets up");
-        public final Button tryAnotherWay = Button.of(Elements.TRY_ANOTHER_WAY_2);
+        public final Button tryAnotherWay = Button.of(Elements.TRY_ANOTHER_WAY_2)
+                .never("recovery by phone or another device; the bot signs in with the password");
 
         @Override
         public Setup setup() {
