@@ -190,6 +190,7 @@ public final class Screens {
     public static final class GoogleServices extends Screen {
         public final Mark backUpDeviceData = Mark.of(Elements.BACK_UP_DEVICE_DATA);
         public final Button more = Button.of(Elements.MORE).tried().free();
+        public final Button accept = Button.of(Elements.ACCEPT);
 
         @Override
         public Setup setup() {
