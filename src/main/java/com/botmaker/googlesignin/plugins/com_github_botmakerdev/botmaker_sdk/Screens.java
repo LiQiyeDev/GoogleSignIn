@@ -121,6 +121,19 @@ public final class Screens {
 
     public static final ChooseHowYouWantToSignIn CHOOSE_HOW_YOU_WANT_TO_SIGN_IN = new ChooseHowYouWantToSignIn();
 
+    public static final class EnterYourPassword extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup
+                    .named("Enter your password")
+                    .takes(Duration.ofMillis(5200L))
+                    .shot("screens/ENTER_YOUR_PASSWORD.png")
+                    .from(Screens.CHOOSE_HOW_YOU_WANT_TO_SIGN_IN.enterYourPassword);
+        }
+    }
+
+    public static final EnterYourPassword ENTER_YOUR_PASSWORD = new EnterYourPassword();
+
     private Screens() {
     }
 }
