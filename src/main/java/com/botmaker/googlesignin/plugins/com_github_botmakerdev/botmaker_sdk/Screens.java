@@ -74,19 +74,6 @@ public final class Screens {
 
     public static final Learnmore LEARNMORE = new Learnmore();
 
-    public static final class Next extends Screen {
-        @Override
-        public Setup setup() {
-            return Setup
-                    .named("Next")
-                    .takes(Duration.ofMillis(2000L))
-                    .shot("screens/NEXT.png")
-                    .from(Screens.GOOGLE_SIGN_IN.next);
-        }
-    }
-
-    public static final Next NEXT = new Next();
-
     private Screens() {
     }
 }
