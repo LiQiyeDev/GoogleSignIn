@@ -49,19 +49,6 @@ public final class Screens {
 
     public static final GoogleSignIn GOOGLE_SIGN_IN = new GoogleSignIn();
 
-    public static final class PasskeyScreenLock extends Screen {
-        public final Button touchOutside = Button.of(Elements.ABOVE_SHEET).free();
-        public final Button cancelOrUseAnotherDeviceButton = Button.of(Elements.CANCEL_OR_USE_ANOTHER_DEVICE_BUT).marking().free();
-        public final Button continueButton = Button.of(Elements.CONTINUE_BUTTON).free();
-
-        @Override
-        public Setup setup() {
-            return Setup.named("PASSKEY_SCREEN_LOCK").from(Screens.GOOGLE_SIGN_IN.identifierid);
-        }
-    }
-
-    public static final PasskeyScreenLock PASSKEY_SCREEN_LOCK = new PasskeyScreenLock();
-
     private Screens() {
     }
 }
