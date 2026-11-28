@@ -90,6 +90,7 @@ public final class Texts {
     public static final Words GET_A_ONE_TIME_SECURITY_CODE_SIG = Words.of(
             "Get a one-time security code Sign in on another device with your passkey or security key to get a code");
     public static final Words CHECK_YOUR_DEVICE = Words.of("Check your device");
+    public static final Words GOOGLE_PLAY_TERMS_OF_SERVICE = Words.of("Google Play Terms of Service");
 
     private Texts() {}
 }

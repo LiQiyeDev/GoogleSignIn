@@ -176,6 +176,8 @@ public final class Screens {
     public static final CheckYourPhone CHECK_YOUR_PHONE = new CheckYourPhone();
 
     public static final class GoogleTerms extends Screen {
+        public final Mark googlePlayTermsOfService = Mark.of(Elements.GOOGLE_PLAY_TERMS_OF_SERVICE);
+
         @Override
         public Setup setup() {
             return Setup.named("Google Terms").after(Screens.CHECK_YOUR_PHONE);

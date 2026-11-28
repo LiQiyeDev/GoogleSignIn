@@ -117,6 +117,8 @@ public final class Elements {
             .byLabel(Texts.GET_A_ONE_TIME_SECURITY_CODE_SIG).shot("elements/get_a_one_time_security_code_sig.png");
     public static final Element CHECK_YOUR_DEVICE = Element.byText(Texts.CHECK_YOUR_DEVICE)
             .shot("elements/check_your_device.png");
+    public static final Element GOOGLE_PLAY_TERMS_OF_SERVICE = Element.byText(Texts.GOOGLE_PLAY_TERMS_OF_SERVICE)
+            .shot("elements/google_play_terms_of_service.png");
 
     private Elements() {}
 }
