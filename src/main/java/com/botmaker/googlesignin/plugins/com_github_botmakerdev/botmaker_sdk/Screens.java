@@ -26,7 +26,7 @@ public final class Screens {
 
     public static final class GoogleSignIn extends Screen {
         public final Button learnmore = Button.of(Elements.LEARNMORE).tried().free();
-        public final Button identifierid = Button.of(Elements.IDENTIFIERID).marking().free().submitting().typesParameter(Login::email);
+        public final Button identifierid = Button.of(Elements.IDENTIFIERID).marking().free().submitting().typesParameter(Account::login);
         public final Button forgotEmail = Button.of(Elements.FORGOT_EMAIL_2).free();
         public final Button next = Button.of(Elements.NEXT).free();
         public final Button createAccount = Button.of(Elements.CREATE_ACCOUNT).free();
