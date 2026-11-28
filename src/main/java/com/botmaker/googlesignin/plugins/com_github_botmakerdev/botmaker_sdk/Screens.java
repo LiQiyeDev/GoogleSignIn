@@ -145,6 +145,7 @@ public final class Screens {
 
     public static final class Page extends Screen {
         public final Mark youHave2StepVerificationTurnedOn = Mark.of(Elements.YOU_HAVE_2_STEP_VERIFICATION_TUR);
+        public final Button useYourPasskey = Button.of(Elements.USE_YOUR_PASSKEY);
 
         @Override
         public Setup setup() {
