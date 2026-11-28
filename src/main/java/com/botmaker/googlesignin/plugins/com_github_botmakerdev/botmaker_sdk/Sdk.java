@@ -30,5 +30,11 @@ public final class Sdk {
         return new Size(1080, 1920);
     }
 
-    private Sdk() {}
+    @SdkValue(SdkValue.Id.DENSITY)
+    public static Integer density() {
+        return 0;
+    }
+
+    private Sdk() {
+    }
 }
