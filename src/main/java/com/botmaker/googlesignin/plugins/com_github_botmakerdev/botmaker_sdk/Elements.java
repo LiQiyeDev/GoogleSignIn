@@ -104,6 +104,8 @@ public final class Elements {
     public static final Element TRY_ANOTHER_WAY_2 = Element.byLabel(Texts.TRY_ANOTHER_WAY);
     public static final Element YOUR_DEVICE_WORKS_BETTER_WITH_A = Element.byText(Texts.YOUR_DEVICE_WORKS_BETTER_WITH_A)
             .shot("elements/your_device_works_better_with_a.png");
+    public static final Element YOUR_DEVICE_WILL_ASK_FOR_YOUR_FI = Element
+            .byText(Texts.YOUR_DEVICE_WILL_ASK_FOR_YOUR_FI).shot("elements/your_device_will_ask_for_your_fi.png");
 
     private Elements() {}
 }

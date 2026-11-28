@@ -89,6 +89,9 @@ public final class Screens {
     public static final PasskeyScreenLock PASSKEY_SCREEN_LOCK = new PasskeyScreenLock();
 
     public static final class UseYourPasskey extends Screen {
+        public final Mark yourDeviceWillAskForYourFingerprintFaceOrScreenLock = Mark
+                .of(Elements.YOUR_DEVICE_WILL_ASK_FOR_YOUR_FI);
+
         @Override
         public Setup setup() {
             return Setup.named("Use your passkey").from(Screens.PASSKEY_SCREEN_LOCK.keyEsc);

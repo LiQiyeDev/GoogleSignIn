@@ -82,6 +82,8 @@ public final class Texts {
     public static final Words USE_YOUR_PASSKEY = Words.of("Use your passkey");
     public static final Words YOUR_DEVICE_WORKS_BETTER_WITH_A = Words
             .of("Your device works better with a Google Account:");
+    public static final Words YOUR_DEVICE_WILL_ASK_FOR_YOUR_FI = Words
+            .of("Your device will ask for your fingerprint, face, or screen lock");
 
     private Texts() {}
 }
