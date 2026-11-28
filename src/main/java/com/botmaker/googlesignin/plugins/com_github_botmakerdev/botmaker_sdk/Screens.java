@@ -122,6 +122,8 @@ public final class Screens {
     public static final ChooseHowYouWantToSignIn CHOOSE_HOW_YOU_WANT_TO_SIGN_IN = new ChooseHowYouWantToSignIn();
 
     public static final class EnterYourPassword extends Screen {
+        public final Mark selectionc7 = Mark.of(Elements.SELECTIONC7);
+
         @Override
         public Setup setup() {
             return Setup
