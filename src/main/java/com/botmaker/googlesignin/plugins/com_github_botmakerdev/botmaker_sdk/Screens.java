@@ -41,8 +41,6 @@ public final class Screens {
         public final Button createAccount = Button
                 .of(Elements.CREATE_ACCOUNT)
                 .never("creates a new Google account; this bot signs in an existing one");
-        public final Button close = Button.of(Elements.CLOSE).free();
-
         @Override
         public Setup setup() {
             return Setup
