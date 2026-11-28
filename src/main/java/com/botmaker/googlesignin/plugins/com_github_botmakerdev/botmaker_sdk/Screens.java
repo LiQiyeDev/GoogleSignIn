@@ -12,6 +12,8 @@ import com.botmaker.sdk.api.signin.Refusal;
 import com.botmaker.sdk.api.geometry.Point;
 import com.botmaker.sdk.api.signin.Account;
 import java.time.Duration;
+import com.botmaker.sdk.api.screens.Hotkey;
+import com.botmaker.sdk.api.input.Key;
 
 /**
  * Google's sign-in pages, one class and one constant each, told by what every look of the page shows: a field
@@ -72,6 +74,7 @@ public final class Screens {
         public final Button useADifferentDevice = Button.of(Elements.CANCEL_OR_USE_ANOTHER_DEVICE_BUT).marking();
         public final Button setUpScreenLock = Button.of(Elements.CONTINUE_BUTTON)
                 .never("changes the device's screen lock; the bot signs in with the password");
+        public final Hotkey keyEsc = Hotkey.of(Key.ESCAPE);
 
         @Override
         public Setup setup() {
@@ -84,6 +87,15 @@ public final class Screens {
     }
 
     public static final PasskeyScreenLock PASSKEY_SCREEN_LOCK = new PasskeyScreenLock();
+
+    public static final class UseYourPasskey extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup.named("Use your passkey").from(Screens.PASSKEY_SCREEN_LOCK.keyEsc);
+        }
+    }
+
+    public static final UseYourPasskey USE_YOUR_PASSKEY = new UseYourPasskey();
 
     private Screens() {
     }
