@@ -68,6 +68,7 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Learnmore")
+                    .back(Screens.LEARNMORE.close)
                     .takes(Duration.ofMillis(4200L))
                     .shot("screens/LEARNMORE.png")
                     .from(Screens.GOOGLE_SIGN_IN.learnmore);
