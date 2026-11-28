@@ -109,6 +109,8 @@ public final class Elements {
     public static final Element CHOOSE_HOW_YOU_WANT_TO_SIGN_IN = Element.byText(Texts.CHOOSE_HOW_YOU_WANT_TO_SIGN_IN)
             .shot("elements/choose_how_you_want_to_sign_in.png");
     public static final Element SELECTIONC7 = Element.byId("selectionc7").shot("elements/selectionc7.png");
+    public static final Element YOU_HAVE_2_STEP_VERIFICATION_TUR = Element
+            .byText(Texts.YOU_HAVE_2_STEP_VERIFICATION_TUR).shot("elements/you_have_2_step_verification_tur.png");
 
     private Elements() {}
 }

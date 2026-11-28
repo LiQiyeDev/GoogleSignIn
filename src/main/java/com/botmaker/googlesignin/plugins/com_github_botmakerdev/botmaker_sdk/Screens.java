@@ -142,6 +142,8 @@ public final class Screens {
     public static final EnterYourPassword ENTER_YOUR_PASSWORD = new EnterYourPassword();
 
     public static final class Page extends Screen {
+        public final Mark youHave2StepVerificationTurnedOn = Mark.of(Elements.YOU_HAVE_2_STEP_VERIFICATION_TUR);
+
         @Override
         public Setup setup() {
             return Setup.named("2-Step Verification").from(Screens.ENTER_YOUR_PASSWORD.passwordField);
