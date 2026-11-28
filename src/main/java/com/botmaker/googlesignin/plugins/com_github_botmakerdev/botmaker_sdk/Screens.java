@@ -27,7 +27,7 @@ public final class Screens {
     public static final class GoogleSignIn extends Screen {
         public final Button learnmore = Button.of(Elements.LEARNMORE).free();
         public final Button identifierid = Button.of(Elements.IDENTIFIERID).marking().clearing().free().submitting().typesParameter(Account::login);
-        public final Button forgotEmail = Button.of(Elements.FORGOT_EMAIL_2).free();
+        public final Button forgotEmail = Button.of(Elements.FORGOT_EMAIL_2).never("account recovery; the account book holds the address");
         public final Button next = Button.of(Elements.NEXT).free();
         public final Button createAccount = Button.of(Elements.CREATE_ACCOUNT).never("creates a new Google account; this bot signs in an existing one");
         public final Button learnMoreClose = Button.of(Pictures.LEARN_MORE_CLOSE).free();
