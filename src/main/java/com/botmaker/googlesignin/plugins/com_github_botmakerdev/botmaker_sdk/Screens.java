@@ -91,6 +91,7 @@ public final class Screens {
     public static final class UseYourPasskey extends Screen {
         public final Mark yourDeviceWillAskForYourFingerprintFaceOrScreenLock = Mark
                 .of(Elements.YOUR_DEVICE_WILL_ASK_FOR_YOUR_FI);
+        public final Button tryAnotherWay = Button.of(Elements.TRY_ANOTHER_WAY);
 
         @Override
         public Setup setup() {
