@@ -75,19 +75,6 @@ public final class Screens {
 
     public static final PasskeyConfirm PASSKEY_CONFIRM = new PasskeyConfirm();
 
-    public static final class ChooseSignIn extends Screen {
-        public final Button useYourPasskey = Button.of(Elements.USE_YOUR_PASSKEY).free();
-        public final Button enterYourPassword = Button.of(Elements.ENTER_YOUR_PASSWORD).marking().free();
-        public final Button tryAnotherWay = Button.of(Elements.TRY_ANOTHER_WAY_2).free();
-
-        @Override
-        public Setup setup() {
-            return Setup.named("CHOOSE_SIGN_IN").from(Screens.PASSKEY_CONFIRM.tryAnotherWay);
-        }
-    }
-
-    public static final ChooseSignIn CHOOSE_SIGN_IN = new ChooseSignIn();
-
     private Screens() {
     }
 }
