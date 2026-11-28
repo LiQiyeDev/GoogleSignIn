@@ -68,18 +68,18 @@ public final class Screens {
 
     public static final Learnmore LEARNMORE = new Learnmore();
 
-    public static final class Identifierid extends Screen {
+    public static final class PasskeyScreenLock extends Screen {
         @Override
         public Setup setup() {
             return Setup
-                    .named("Identifierid")
+                    .named("Passkey screen lock")
                     .takes(Duration.ofMillis(5300L))
                     .shot("screens/IDENTIFIERID.png")
                     .from(Screens.GOOGLE_SIGN_IN.identifierid);
         }
     }
 
-    public static final Identifierid IDENTIFIERID = new Identifierid();
+    public static final PasskeyScreenLock PASSKEY_SCREEN_LOCK = new PasskeyScreenLock();
 
     private Screens() {
     }
