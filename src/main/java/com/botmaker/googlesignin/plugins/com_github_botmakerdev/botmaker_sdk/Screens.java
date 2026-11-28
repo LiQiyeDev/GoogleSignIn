@@ -61,6 +61,8 @@ public final class Screens {
     public static final GoogleSignIn GOOGLE_SIGN_IN = new GoogleSignIn();
 
     public static final class Learnmore extends Screen {
+        public final Mark yourDeviceWorksBetterWithAGoogleAccount = Mark.of(Elements.YOUR_DEVICE_WORKS_BETTER_WITH_A);
+
         @Override
         public Setup setup() {
             return Setup

@@ -102,6 +102,8 @@ public final class Elements {
     public static final Element USE_YOUR_PASSKEY = Element.byLabel(Texts.USE_YOUR_PASSKEY);
     public static final Element ENTER_YOUR_PASSWORD = Element.byLabel(Texts.ENTER_PASSWORD);
     public static final Element TRY_ANOTHER_WAY_2 = Element.byLabel(Texts.TRY_ANOTHER_WAY);
+    public static final Element YOUR_DEVICE_WORKS_BETTER_WITH_A = Element.byText(Texts.YOUR_DEVICE_WORKS_BETTER_WITH_A)
+            .shot("elements/your_device_works_better_with_a.png");
 
     private Elements() {}
 }

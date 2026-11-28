@@ -80,6 +80,8 @@ public final class Texts {
     public static final Words CLOSE = Words.of("Close");
     public static final Words CONTINUE = Words.of("Continue");
     public static final Words USE_YOUR_PASSKEY = Words.of("Use your passkey");
+    public static final Words YOUR_DEVICE_WORKS_BETTER_WITH_A = Words
+            .of("Your device works better with a Google Account:");
 
     private Texts() {}
 }
