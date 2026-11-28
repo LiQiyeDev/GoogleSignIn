@@ -145,10 +145,9 @@ public final class Screens {
 
     public static final class Page extends Screen {
         public final Mark youHave2StepVerificationTurnedOn = Mark.of(Elements.YOU_HAVE_2_STEP_VERIFICATION_TUR);
-        public final Button useYourPasskey = Button.of(Elements.USE_YOUR_PASSKEY);
-        public final Button tapYesOnYourPhoneOrTablet = Button.of(Elements.TAP_YES_ON_YOUR_PHONE_OR_TABLET);
-        public final Button getAOneTimeSecurityCodeSignInOnAnotherDeviceWithYourPasskeyOrSecurityKeyToGetACode = Button
-                .of(Elements.GET_A_ONE_TIME_SECURITY_CODE_SIG);
+        public final Button useYourPasskey = Button.of(Elements.USE_YOUR_PASSKEY).never("this device has no screen lock, so no passkey");
+        public final Button tapYesOnYourPhoneOrTablet = Button.of(Elements.TAP_YES_ON_YOUR_PHONE_OR_TABLET).free();
+        public final Button getAOneTimeSecurityCodeSignInOnAnotherDeviceWithYourPasskeyOrSecurityKeyToGetACode = Button.of(Elements.GET_A_ONE_TIME_SECURITY_CODE_SIG).never("needs another signed-in device to show a code");
 
         @Override
         public Setup setup() {
