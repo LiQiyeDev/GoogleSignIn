@@ -115,6 +115,8 @@ public final class Elements {
             .shot("elements/tap_yes_on_your_phone_or_tablet.png");
     public static final Element GET_A_ONE_TIME_SECURITY_CODE_SIG = Element
             .byLabel(Texts.GET_A_ONE_TIME_SECURITY_CODE_SIG).shot("elements/get_a_one_time_security_code_sig.png");
+    public static final Element CHECK_YOUR_DEVICE = Element.byText(Texts.CHECK_YOUR_DEVICE)
+            .shot("elements/check_your_device.png");
 
     private Elements() {}
 }

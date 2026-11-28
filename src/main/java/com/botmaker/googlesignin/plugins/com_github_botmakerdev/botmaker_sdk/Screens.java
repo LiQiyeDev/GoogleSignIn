@@ -161,6 +161,8 @@ public final class Screens {
     public static final Page PAGE = new Page();
 
     public static final class CheckYourPhone extends Screen {
+        public final Mark checkYourDevice = Mark.of(Elements.CHECK_YOUR_DEVICE);
+
         @Override
         public Setup setup() {
             return Setup
