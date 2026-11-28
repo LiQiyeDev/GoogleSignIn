@@ -119,6 +119,8 @@ public final class Elements {
             .shot("elements/check_your_device.png");
     public static final Element GOOGLE_PLAY_TERMS_OF_SERVICE = Element.byText(Texts.GOOGLE_PLAY_TERMS_OF_SERVICE)
             .shot("elements/google_play_terms_of_service.png");
+    public static final Element BACK_UP_DEVICE_DATA = Element.byId("sud_items_title").text(Texts.BACK_UP_DEVICE_DATA)
+            .shot("elements/back_up_device_data.png");
 
     private Elements() {}
 }
