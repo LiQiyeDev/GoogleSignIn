@@ -132,6 +132,7 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Enter your password")
+                    .back(Screens.ENTER_YOUR_PASSWORD.passwordField)
                     .takes(Duration.ofMillis(5200L))
                     .shot("screens/ENTER_YOUR_PASSWORD.png")
                     .from(Screens.CHOOSE_HOW_YOU_WANT_TO_SIGN_IN.enterYourPassword);
