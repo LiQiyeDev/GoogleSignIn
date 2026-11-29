@@ -115,7 +115,7 @@ public final class Elements {
             .shot("elements/tap_yes_on_your_phone_or_tablet.png");
     public static final Element GET_A_ONE_TIME_SECURITY_CODE_SIG = Element
             .byLabel(Texts.GET_A_ONE_TIME_SECURITY_CODE_SIG).shot("elements/get_a_one_time_security_code_sig.png");
-    public static final Element CHECK_YOUR_DEVICE = Element.byContaining(Texts.CHECK_YOUR_GOOGLE_PIXEL_10).shot("elements/check_your_device.png");
+    public static final Element CHECK_YOUR_DEVICE = Element.byContaining(Texts.CHECK_YOUR).shot("elements/check_your_device.png");
     public static final Element GOOGLE_PLAY_TERMS_OF_SERVICE = Element.byText(Texts.GOOGLE_PLAY_TERMS_OF_SERVICE)
             .shot("elements/google_play_terms_of_service.png");
     public static final Element BACK_UP_DEVICE_DATA = Element.byId("sud_items_title").text(Texts.BACK_UP_DEVICE_DATA)
