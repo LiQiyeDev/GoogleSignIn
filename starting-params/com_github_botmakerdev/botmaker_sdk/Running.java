@@ -1,7 +1,7 @@
 package com.botmaker.googlesignin.params.com_github_botmakerdev.botmaker_sdk;
 
 import com.botmaker.googlesignin.plugins.com_github_botmakerdev.botmaker_sdk.Plans;
-import com.botmaker.plugin.api.params.Param;
+import com.botmaker.bot.params.Param;
 import com.botmaker.sdk.api.bot.SdkValue;
 import com.botmaker.sdk.api.plan.Plan;
 

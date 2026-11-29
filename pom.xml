@@ -35,6 +35,11 @@
       <version>3.5.3</version>
       <scope>provided</scope>
     </dependency>
+    <dependency>
+      <groupId>com.github.BotMakerDev</groupId>
+      <artifactId>botmaker-bot-api</artifactId>
+      <version>0.1.0-SNAPSHOT</version>
+    </dependency>
   </dependencies>
   <repositories>
     <repository>

@@ -1,13 +1,12 @@
 package com.botmaker.googlesignin.plugins.com_github_botmakerdev.botmaker_sdk;
 
 import com.botmaker.sdk.api.bot.SdkValue;
-import com.botmaker.sdk.api.params.Params;
+import com.botmaker.bot.params.Params;
 import com.botmaker.sdk.api.screens.Button;
 import com.botmaker.sdk.api.screens.Do;
 import com.botmaker.sdk.api.screens.Mark;
 import com.botmaker.sdk.api.screens.Screen;
 import com.botmaker.sdk.api.screens.Setup;
-import com.botmaker.sdk.api.signin.NeedsYou;
 import com.botmaker.sdk.api.signin.Refusal;
 import com.botmaker.sdk.api.geometry.Point;
 import com.botmaker.sdk.api.signin.Account;
@@ -190,6 +189,8 @@ public final class Screens {
                     .named("Check your phone")
                     .takes(Duration.ofMillis(4100L))
                     .shot("screens/CHECK_YOUR_PHONE.png")
+                    .needsYou(NeedsYou.ELSEWHERE)
+                    .says("Tap the number on your phone")
                     .from(Screens.PAGE.tapYesOnYourPhoneOrTablet);
         }
     }
