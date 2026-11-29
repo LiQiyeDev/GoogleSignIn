@@ -217,7 +217,7 @@ public final class Screens {
         public final Button accept = Button.of(Elements.ACCEPT).leaving().free();
         public final Do finishSignIn = Do.press(Button.of(Elements.ACCEPT).leaving().free())
                 .serves(Goal.of(Accounts.signedIn(Account::login)));
-        public final Do signIn = Do.press(Screens.GOOGLE_SERVICES.accept).serves(Goals.SIGNED_IN);
+        public final Do signIn = Do.press(accept).serves(Goals.SIGNED_IN);
 
         @Override
         public Setup setup() {
