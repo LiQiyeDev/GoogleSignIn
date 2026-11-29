@@ -190,8 +190,6 @@ public final class Screens {
                     .named("Check your phone")
                     .takes(Duration.ofMillis(4100L))
                     .shot("screens/CHECK_YOUR_PHONE.png")
-                    .needsYou(NeedsYou.ELSEWHERE)
-                    .says("Tap the number on your phone")
                     .from(Screens.PAGE.tapYesOnYourPhoneOrTablet);
         }
     }
