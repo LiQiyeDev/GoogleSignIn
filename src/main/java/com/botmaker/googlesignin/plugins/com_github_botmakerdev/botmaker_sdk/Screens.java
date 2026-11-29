@@ -14,6 +14,8 @@ import java.time.Duration;
 import com.botmaker.sdk.api.screens.Hotkey;
 import com.botmaker.sdk.api.input.Key;
 import com.botmaker.sdk.api.screens.NeedsYou;
+import com.botmaker.sdk.api.plan.Goal;
+import com.botmaker.sdk.api.signin.Accounts;
 
 /**
  * Google's sign-in pages, one class and one constant each, told by what every look of the page shows: a field
@@ -213,6 +215,8 @@ public final class Screens {
         public final Mark backUpDeviceData = Mark.of(Elements.BACK_UP_DEVICE_DATA);
         public final Button more = Button.of(Elements.MORE).tried().free();
         public final Button accept = Button.of(Elements.ACCEPT).leaving().free();
+        public final Do finishSignIn = Do.press(Button.of(Elements.ACCEPT).leaving().free())
+                .serves(Goal.of(Accounts.signedIn(Account::login)));
 
         @Override
         public Setup setup() {
