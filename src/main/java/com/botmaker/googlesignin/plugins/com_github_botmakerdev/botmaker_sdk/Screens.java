@@ -191,6 +191,7 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Check your phone")
+                    .alsoFrom(List.of(Way.of(Screens.ENTER_YOUR_PASSWORD.passwordField)))
                     .takes(Duration.ofMillis(4100L))
                     .shot("screens/CHECK_YOUR_PHONE.png")
                     .needsYou(NeedsYou.ELSEWHERE)
