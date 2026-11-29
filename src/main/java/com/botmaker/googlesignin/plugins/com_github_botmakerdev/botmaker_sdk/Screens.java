@@ -16,6 +16,8 @@ import com.botmaker.sdk.api.input.Key;
 import com.botmaker.sdk.api.screens.NeedsYou;
 import com.botmaker.sdk.api.plan.Goal;
 import com.botmaker.sdk.api.signin.Accounts;
+import java.util.List;
+import com.botmaker.sdk.api.screens.Way;
 
 /**
  * Google's sign-in pages, one class and one constant each, told by what every look of the page shows: a field
@@ -141,12 +143,18 @@ public final class Screens {
     public static final ChooseHowYouWantToSignIn CHOOSE_HOW_YOU_WANT_TO_SIGN_IN = new ChooseHowYouWantToSignIn();
 
     public static final class EnterYourPassword extends Screen {
-        public final Button passwordField = Button.of(Elements.PASSWORD).marking().clearing().submitting().typesSecret(Account::password);
+        public final Button passwordField = Button
+                .of(Elements.PASSWORD)
+                .marking()
+                .clearing()
+                .submitting()
+                .typesSecret(Account::password);
 
         @Override
         public Setup setup() {
             return Setup
                     .named("Enter your password")
+                    .alsoFrom(List.of(Way.of(Screens.GOOGLE_SIGN_IN.identifierid)))
                     .back(Screens.ENTER_YOUR_PASSWORD.passwordField)
                     .takes(Duration.ofMillis(5200L))
                     .shot("screens/ENTER_YOUR_PASSWORD.png")
