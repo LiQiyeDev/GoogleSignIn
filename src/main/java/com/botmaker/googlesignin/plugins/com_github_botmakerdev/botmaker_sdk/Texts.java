@@ -92,6 +92,7 @@ public final class Texts {
     public static final Words CHECK_YOUR_DEVICE = Words.of("Check your device");
     public static final Words GOOGLE_PLAY_TERMS_OF_SERVICE = Words.of("Google Play Terms of Service");
     public static final Words BACK_UP_DEVICE_DATA = Words.of("Back up device data");
+    public static final Words CHECK_YOUR_GOOGLE_PIXEL_10 = Words.of("Check your Google Pixel 10");
 
     private Texts() {}
 }
