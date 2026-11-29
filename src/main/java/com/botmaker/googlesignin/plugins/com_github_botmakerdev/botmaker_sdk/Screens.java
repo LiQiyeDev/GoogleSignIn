@@ -14,6 +14,7 @@ import com.botmaker.sdk.api.signin.Account;
 import java.time.Duration;
 import com.botmaker.sdk.api.screens.Hotkey;
 import com.botmaker.sdk.api.input.Key;
+import com.botmaker.sdk.api.screens.NeedsYou;
 
 /**
  * Google's sign-in pages, one class and one constant each, told by what every look of the page shows: a field
@@ -29,7 +30,13 @@ public final class Screens {
 
     public static final class GoogleSignIn extends Screen {
         public final Button learnmore = Button.of(Elements.LEARNMORE).info().free();
-        public final Button identifierid = Button.of(Elements.IDENTIFIERID).marking().clearing().free().submitting().typesParameter(Account::login);
+        public final Button identifierid = Button
+                .of(Elements.IDENTIFIERID)
+                .marking()
+                .clearing()
+                .free()
+                .submitting()
+                .typesParameter(Account::login);
         public final Button forgotEmail = Button
                 .of(Elements.FORGOT_EMAIL_2)
                 .never("account recovery; the account book holds the address");
@@ -37,6 +44,7 @@ public final class Screens {
         public final Button createAccount = Button
                 .of(Elements.CREATE_ACCOUNT)
                 .never("creates a new Google account; this bot signs in an existing one");
+
         @Override
         public Setup setup() {
             return Setup
@@ -72,7 +80,8 @@ public final class Screens {
 
     public static final class PasskeyScreenLock extends Screen {
         public final Button useADifferentDevice = Button.of(Elements.CANCEL_OR_USE_ANOTHER_DEVICE_BUT).marking();
-        public final Button setUpScreenLock = Button.of(Elements.CONTINUE_BUTTON)
+        public final Button setUpScreenLock = Button
+                .of(Elements.CONTINUE_BUTTON)
                 .never("changes the device's screen lock; the bot signs in with the password");
         public final Hotkey keyEsc = Hotkey.of(Key.ESCAPE);
 
@@ -108,10 +117,14 @@ public final class Screens {
     public static final class ChooseHowYouWantToSignIn extends Screen {
         public final Mark chooseHowYouWantToSignIn = Mark.of(Elements.CHOOSE_HOW_YOU_WANT_TO_SIGN_IN);
         public final Button enterYourPassword = Button.of(Elements.ENTER_YOUR_PASSWORD);
-        public final Button useYourPasskey = Button.of(Elements.USE_YOUR_PASSKEY).never("needs a screen lock the bot never sets up");
-        public final Button tryAnotherWay = Button.of(Elements.TRY_ANOTHER_WAY_2)
+        public final Button useYourPasskey = Button
+                .of(Elements.USE_YOUR_PASSKEY)
+                .never("needs a screen lock the bot never sets up");
+        public final Button tryAnotherWay = Button
+                .of(Elements.TRY_ANOTHER_WAY_2)
                 .never("recovery by phone or another device; the bot signs in with the password");
-        public final Mark youHave2StepVerificationTurnedOn = Mark.of(Elements.YOU_HAVE_2_STEP_VERIFICATION_TUR)
+        public final Mark youHave2StepVerificationTurnedOn = Mark
+                .of(Elements.YOU_HAVE_2_STEP_VERIFICATION_TUR)
                 .absent();
 
         @Override
@@ -128,7 +141,11 @@ public final class Screens {
 
     public static final class EnterYourPassword extends Screen {
         public final Mark selectionc7 = Mark.of(Elements.SELECTIONC7);
-        public final Button passwordField = Button.of(Elements.PASSWORD).clearing().submitting().typesSecret(Account::password);
+        public final Button passwordField = Button
+                .of(Elements.PASSWORD)
+                .clearing()
+                .submitting()
+                .typesSecret(Account::password);
 
         @Override
         public Setup setup() {
@@ -145,9 +162,13 @@ public final class Screens {
 
     public static final class Page extends Screen {
         public final Mark youHave2StepVerificationTurnedOn = Mark.of(Elements.YOU_HAVE_2_STEP_VERIFICATION_TUR);
-        public final Button useYourPasskey = Button.of(Elements.USE_YOUR_PASSKEY).never("this device has no screen lock, so no passkey");
+        public final Button useYourPasskey = Button
+                .of(Elements.USE_YOUR_PASSKEY)
+                .never("this device has no screen lock, so no passkey");
         public final Button tapYesOnYourPhoneOrTablet = Button.of(Elements.TAP_YES_ON_YOUR_PHONE_OR_TABLET).free();
-        public final Button getAOneTimeSecurityCodeSignInOnAnotherDeviceWithYourPasskeyOrSecurityKeyToGetACode = Button.of(Elements.GET_A_ONE_TIME_SECURITY_CODE_SIG).never("needs another signed-in device to show a code");
+        public final Button getAOneTimeSecurityCodeSignInOnAnotherDeviceWithYourPasskeyOrSecurityKeyToGetACode = Button
+                .of(Elements.GET_A_ONE_TIME_SECURITY_CODE_SIG)
+                .never("needs another signed-in device to show a code");
 
         @Override
         public Setup setup() {
@@ -169,6 +190,8 @@ public final class Screens {
                     .named("Check your phone")
                     .takes(Duration.ofMillis(4100L))
                     .shot("screens/CHECK_YOUR_PHONE.png")
+                    .needsYou(NeedsYou.ELSEWHERE)
+                    .says("Tap the number on your phone")
                     .from(Screens.PAGE.tapYesOnYourPhoneOrTablet);
         }
     }
