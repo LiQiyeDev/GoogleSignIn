@@ -141,7 +141,6 @@ public final class Screens {
     public static final ChooseHowYouWantToSignIn CHOOSE_HOW_YOU_WANT_TO_SIGN_IN = new ChooseHowYouWantToSignIn();
 
     public static final class EnterYourPassword extends Screen {
-        public final Mark selectionc7 = Mark.of(Elements.SELECTIONC7);
         public final Button passwordField = Button.of(Elements.PASSWORD).marking().clearing().submitting().typesSecret(Account::password);
 
         @Override
