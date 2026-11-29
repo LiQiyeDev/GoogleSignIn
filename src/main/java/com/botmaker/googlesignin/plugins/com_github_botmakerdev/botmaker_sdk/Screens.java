@@ -155,7 +155,6 @@ public final class Screens {
             return Setup
                     .named("Enter your password")
                     .alsoFrom(List.of(Way.of(Screens.GOOGLE_SIGN_IN.identifierid)))
-                    .back(Screens.ENTER_YOUR_PASSWORD.passwordField)
                     .takes(Duration.ofMillis(5200L))
                     .shot("screens/ENTER_YOUR_PASSWORD.png")
                     .from(Screens.CHOOSE_HOW_YOU_WANT_TO_SIGN_IN.enterYourPassword);
