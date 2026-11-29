@@ -229,19 +229,6 @@ public final class Screens {
 
     public static final GoogleServices GOOGLE_SERVICES = new GoogleServices();
 
-    public static final class ChooseSignIn extends Screen {
-        @Override
-        public Setup setup() {
-            return Setup
-                    .named("Choose sign in")
-                    .takes(Duration.ofMillis(5500L))
-                    .shot("screens/CHOOSE_SIGN_IN.png")
-                    .from(Screens.GOOGLE_SIGN_IN.identifierid);
-        }
-    }
-
-    public static final ChooseSignIn CHOOSE_SIGN_IN = new ChooseSignIn();
-
     private Screens() {
     }
 }
