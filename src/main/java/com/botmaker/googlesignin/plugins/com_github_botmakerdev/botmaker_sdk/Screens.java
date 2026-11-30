@@ -64,6 +64,7 @@ public final class Screens {
         public final Mark signInTitle = Mark.of(Pictures.SIGN_IN_TITLE).absent();
         public final Mark showPassword = Mark.of(Pictures.SHOW_PASSWORD).absent();
         public final Mark welcomeTitle = Mark.of(Pictures.WELCOME_TITLE);
+        public final Button iAgreeButton = Button.of(Pictures.I_AGREE_BUTTON);
 
         @Override
         public Setup setup() {
