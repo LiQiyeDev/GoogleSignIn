@@ -33,6 +33,7 @@ public final class Screens {
 
     public static final class GoogleSignIn extends Screen {
         public final Mark signInTitle = Mark.of(Pictures.SIGN_IN_TITLE);
+        public final Button emailField = Button.beside(Pictures.SIGN_IN_TITLE, 0.0, 7.6);
 
         @Override
         public Setup setup() {
