@@ -45,7 +45,7 @@ public final class Screens {
 
     public static final class Welcome extends Screen {
         public final Mark showPassword = Mark.of(Pictures.SHOW_PASSWORD);
-        public final Button passwordField = Button.beside(Pictures.SHOW_PASSWORD, 0.8, -2.4);
+        public final Button passwordField = Button.beside(Pictures.SHOW_PASSWORD, 0.8, -2.4).clearing().submitting().typesSecret(Account::password);
 
         @Override
         public Setup setup() {
