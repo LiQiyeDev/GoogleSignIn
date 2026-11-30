@@ -61,9 +61,9 @@ public final class Screens {
     public static final EnterPassword ENTER_PASSWORD = new EnterPassword();
 
     public static final class GoogleTerms extends Screen {
-        public final Mark googleLogo = Mark.of(Pictures.GOOGLE_LOGO);
         public final Mark signInTitle = Mark.of(Pictures.SIGN_IN_TITLE).absent();
         public final Mark showPassword = Mark.of(Pictures.SHOW_PASSWORD).absent();
+        public final Mark welcomeTitle = Mark.of(Pictures.WELCOME_TITLE);
 
         @Override
         public Setup setup() {
