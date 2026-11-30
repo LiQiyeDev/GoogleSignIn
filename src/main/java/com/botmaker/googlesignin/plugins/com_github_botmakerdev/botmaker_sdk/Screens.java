@@ -76,6 +76,15 @@ public final class Screens {
 
     public static final GoogleTerms GOOGLE_TERMS = new GoogleTerms();
 
+    public static final class HomeAddress extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup.named("Home address").from(Screens.GOOGLE_TERMS.iAgreeButton);
+        }
+    }
+
+    public static final HomeAddress HOME_ADDRESS = new HomeAddress();
+
     private Screens() {
     }
 }
