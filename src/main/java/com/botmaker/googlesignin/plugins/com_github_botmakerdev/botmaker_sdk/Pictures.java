@@ -51,6 +51,8 @@ public final class Pictures {
             .at(new Rect(225, 878, 630, 65));
     public static final ImageTemplate TRY_ANOTHER_WAY_BUT = new ImageTemplate("images/try_another_way_but.png")
             .at(new Rect(225, 942, 630, 66));
+    public static final ImageTemplate SIGN_IN_TITLE = new ImageTemplate("images/sign_in_title.png")
+            .at(new Rect(440, 338, 200, 62));
 
     private Pictures() {
     }
