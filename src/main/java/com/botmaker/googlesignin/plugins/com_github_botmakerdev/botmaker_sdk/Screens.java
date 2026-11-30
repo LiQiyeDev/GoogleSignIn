@@ -76,25 +76,6 @@ public final class Screens {
 
     public static final Learnmore LEARNMORE = new Learnmore();
 
-    public static final class PasskeyScreenLock extends Screen {
-        public final Button useADifferentDevice = Button.of(Elements.CANCEL_OR_USE_ANOTHER_DEVICE_BUT).marking();
-        public final Button setUpScreenLock = Button
-                .of(Elements.CONTINUE_BUTTON)
-                .never("changes the device's screen lock; the bot signs in with the password");
-        public final Hotkey keyEsc = Hotkey.of(Key.ESCAPE);
-
-        @Override
-        public Setup setup() {
-            return Setup
-                    .named("Passkey screen lock")
-                    .takes(Duration.ofMillis(5300L))
-                    .shot("screens/IDENTIFIERID.png")
-                    .from(Screens.GOOGLE_SIGN_IN.identifierid);
-        }
-    }
-
-    public static final PasskeyScreenLock PASSKEY_SCREEN_LOCK = new PasskeyScreenLock();
-
     private Screens() {
     }
 }
