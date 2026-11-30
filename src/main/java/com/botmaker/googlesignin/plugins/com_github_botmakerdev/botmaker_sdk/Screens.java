@@ -72,6 +72,7 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Google terms")
+                    .alsoFrom(List.of(Way.onItsOwn(Screens.CHECK_YOUR_PHONE)))
                     .shot("screens/AFTER_PASSWORD.png")
                     .from(Screens.ENTER_PASSWORD.passwordField);
         }
@@ -228,6 +229,7 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Check your phone")
+                    .loads(Duration.ofMillis(120000L))
                     .takes(Duration.ofMillis(7800L))
                     .shot("screens/CHECK_YOUR_PHONE_2.png")
                     .needsYou(NeedsYou.ELSEWHERE)
