@@ -44,6 +44,8 @@ public final class Screens {
     public static final GoogleSignIn GOOGLE_SIGN_IN = new GoogleSignIn();
 
     public static final class Welcome extends Screen {
+        public final Mark showPassword = Mark.of(Pictures.SHOW_PASSWORD);
+
         @Override
         public Setup setup() {
             return Setup
