@@ -95,23 +95,6 @@ public final class Screens {
 
     public static final PasskeyScreenLock PASSKEY_SCREEN_LOCK = new PasskeyScreenLock();
 
-    public static final class UseYourPasskey extends Screen {
-        public final Mark yourDeviceWillAskForYourFingerprintFaceOrScreenLock = Mark
-                .of(Elements.YOUR_DEVICE_WILL_ASK_FOR_YOUR_FI);
-        public final Button tryAnotherWay = Button.of(Elements.TRY_ANOTHER_WAY);
-        public final Button continueInput = Button.of(Elements.CONTINUE);
-
-        @Override
-        public Setup setup() {
-            return Setup
-                    .named("Use your passkey")
-                    .takes(Duration.ofMillis(4000L))
-                    .from(Screens.PASSKEY_SCREEN_LOCK.keyEsc);
-        }
-    }
-
-    public static final UseYourPasskey USE_YOUR_PASSKEY = new UseYourPasskey();
-
     private Screens() {
     }
 }
