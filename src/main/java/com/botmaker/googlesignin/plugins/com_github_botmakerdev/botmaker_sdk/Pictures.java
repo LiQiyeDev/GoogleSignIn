@@ -63,6 +63,8 @@ public final class Pictures {
             .at(new Rect(772, 1292, 246, 92));
     public static final ImageTemplate HOME_ADDRESS_TITLE = new ImageTemplate("images/home_address_title.png")
             .at(new Rect(55, 352, 765, 85));
+    public static final ImageTemplate SKIP_BUTTON = new ImageTemplate("images/skip_button.png")
+            .at(new Rect(95, 1662, 110, 74));
 
     private Pictures() {
     }
