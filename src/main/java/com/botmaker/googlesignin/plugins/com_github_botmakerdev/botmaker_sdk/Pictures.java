@@ -55,8 +55,7 @@ public final class Pictures {
     public static final ImageTemplate SHOW_PASSWORD = new ImageTemplate("images/show_password.png").at(new Rect(68, 744, 362, 52));
     public static final ImageTemplate GOOGLE_LOGO = new ImageTemplate("images/google_logo.png")
             .at(new Rect(434, 214, 214, 78));
-    public static final ImageTemplate WELCOME_TITLE = new ImageTemplate("images/welcome_title.png")
-            .at(new Rect(400, 328, 280, 80));
+    public static final ImageTemplate WELCOME_TITLE = new ImageTemplate("images/welcome_title.png").at(new Rect(400, 256, 280, 74));
     public static final ImageTemplate I_AGREE_BUTTON = new ImageTemplate("images/i_agree_button.png")
             .at(new Rect(772, 1292, 246, 92));
     public static final ImageTemplate HOME_ADDRESS_TITLE = new ImageTemplate("images/home_address_title.png")
