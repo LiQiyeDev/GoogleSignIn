@@ -163,7 +163,7 @@ public final class Screens {
 
     public static final class SessionEnded extends Screen {
         public final Mark notSignedInTitle = Mark.of(Pictures.NOT_SIGNED_IN_TITLE);
-        public final Button tryAgainButton = Button.of(Pictures.TRY_AGAIN_BUTTON);
+        public final Button tryAgainButton = Button.of(Pictures.TRY_AGAIN_BUTTON).free();
 
         @Override
         public Setup setup() {
