@@ -60,6 +60,15 @@ public final class Screens {
 
     public static final EnterPassword ENTER_PASSWORD = new EnterPassword();
 
+    public static final class AfterPassword extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup.named("After password").from(Screens.ENTER_PASSWORD.passwordField);
+        }
+    }
+
+    public static final AfterPassword AFTER_PASSWORD = new AfterPassword();
+
     private Screens() {
     }
 }
