@@ -31,6 +31,17 @@ import com.botmaker.sdk.api.screens.Way;
 @SdkValue(SdkValue.Id.SCREEN_MAP)
 public final class Screens {
 
+    public static final class GoogleSignIn extends Screen {
+        public final Mark signInTitle = Mark.of(Pictures.SIGN_IN_TITLE);
+
+        @Override
+        public Setup setup() {
+            return Setup.named("Google sign in");
+        }
+    }
+
+    public static final GoogleSignIn GOOGLE_SIGN_IN = new GoogleSignIn();
+
     private Screens() {
     }
 }
