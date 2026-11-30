@@ -221,7 +221,7 @@ public final class Screens {
     public static final class CheckYourPhone extends Screen {
         public final Mark checkYourDeviceTitle = Mark.of(Pictures.CHECK_YOUR_DEVICE_TITLE);
         public final Button tryAnotherWayLink = Button.of(Pictures.TRY_ANOTHER_WAY_LINK).never("gives up the prompt sent to the phone");
-        public final Button twoStepDownArrowCheckYourPhone = Button.of(Pictures.TWO_STEP_DOWN_ARROW_CHECK_YOUR_PHONE);
+        public final Button twoStepDownArrowCheckYourPhone = Button.of(Pictures.TWO_STEP_DOWN_ARROW_CHECK_YOUR_PHONE).tried();
 
         @Override
         public Setup setup() {
