@@ -222,7 +222,7 @@ public final class Screens {
         public final Mark checkYourDeviceTitle = Mark.of(Pictures.CHECK_YOUR_DEVICE_TITLE);
         public final Button tryAnotherWayLink = Button.of(Pictures.TRY_ANOTHER_WAY_LINK).never("gives up the prompt sent to the phone");
         public final Button twoStepDownArrowCheckYourPhone = Button.of(Pictures.TWO_STEP_DOWN_ARROW_CHECK_YOUR_PHONE).tried();
-        public final Button resendItLink = Button.of(Pictures.RESEND_IT_LINK);
+        public final Button resendItLink = Button.of(Pictures.RESEND_IT_LINK).tried();
 
         @Override
         public Setup setup() {
