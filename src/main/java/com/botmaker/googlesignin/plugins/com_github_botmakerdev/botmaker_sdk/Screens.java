@@ -231,19 +231,6 @@ public final class Screens {
 
     public static final GoogleServices GOOGLE_SERVICES = new GoogleServices();
 
-    public static final class Identifierid extends Screen {
-        @Override
-        public Setup setup() {
-            return Setup
-                    .named("Identifierid")
-                    .takes(Duration.ofMillis(4500L))
-                    .shot("screens/IDENTIFIERID_2.png")
-                    .from(Screens.GOOGLE_SIGN_IN.identifierid);
-        }
-    }
-
-    public static final Identifierid IDENTIFIERID = new Identifierid();
-
     private Screens() {
     }
 }
