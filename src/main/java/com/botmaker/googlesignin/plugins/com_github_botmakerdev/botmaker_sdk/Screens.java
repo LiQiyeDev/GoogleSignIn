@@ -171,8 +171,7 @@ public final class Screens {
                     .named("Session ended")
                     .back(Screens.SESSION_ENDED.tryAgainButton)
                     .popup()
-                    .shot("screens/SESSION_ENDED.png")
-                    .after(Screens.ENTER_PASSWORD);
+                    .shot("screens/SESSION_ENDED.png");
         }
     }
 
