@@ -70,12 +70,7 @@ public final class Screens {
 
         @Override
         public Setup setup() {
-            return Setup
-                    .named("Learnmore")
-                    .back(Screens.LEARNMORE.close)
-                    .takes(Duration.ofMillis(4200L))
-                    .shot("screens/LEARNMORE.png")
-                    .from(Screens.GOOGLE_SIGN_IN.learnmore);
+            return Setup.named("LEARNMORE").shot("screens/LEARNMORE.png");
         }
     }
 
@@ -132,11 +127,7 @@ public final class Screens {
 
         @Override
         public Setup setup() {
-            return Setup
-                    .named("Choose how you want to sign in")
-                    .takes(Duration.ofMillis(4300L))
-                    .shot("screens/CHOOSE_HOW_YOU_WANT_TO_SIGN_IN.png")
-                    .from(Screens.USE_YOUR_PASSKEY.tryAnotherWay);
+            return Setup.named("CHOOSE_HOW_YOU_WANT_TO_SIGN_IN").shot("screens/CHOOSE_HOW_YOU_WANT_TO_SIGN_IN.png");
         }
     }
 
@@ -151,12 +142,7 @@ public final class Screens {
                 .typesSecret(Account::password);
         @Override
         public Setup setup() {
-            return Setup
-                    .named("Enter your password")
-                    .alsoFrom(List.of(Way.of(Screens.GOOGLE_SIGN_IN.identifierid)))
-                    .takes(Duration.ofMillis(5200L))
-                    .shot("screens/ENTER_YOUR_PASSWORD.png")
-                    .from(Screens.CHOOSE_HOW_YOU_WANT_TO_SIGN_IN.enterYourPassword);
+            return Setup.named("ENTER_YOUR_PASSWORD").shot("screens/ENTER_YOUR_PASSWORD.png");
         }
     }
 
@@ -174,10 +160,7 @@ public final class Screens {
 
         @Override
         public Setup setup() {
-            return Setup
-                    .named("2-Step Verification")
-                    .shot("screens/PAGE.png")
-                    .from(Screens.ENTER_YOUR_PASSWORD.passwordField);
+            return Setup.named("PAGE").shot("screens/PAGE.png");
         }
     }
 
@@ -188,14 +171,7 @@ public final class Screens {
 
         @Override
         public Setup setup() {
-            return Setup
-                    .named("Check your phone")
-                    .alsoFrom(List.of(Way.of(Screens.ENTER_YOUR_PASSWORD.passwordField)))
-                    .takes(Duration.ofMillis(4100L))
-                    .shot("screens/CHECK_YOUR_PHONE.png")
-                    .needsYou(NeedsYou.ELSEWHERE)
-                    .says("Tap the number on your phone")
-                    .from(Screens.PAGE.tapYesOnYourPhoneOrTablet);
+            return Setup.named("CHECK_YOUR_PHONE").shot("screens/CHECK_YOUR_PHONE.png");
         }
     }
 
