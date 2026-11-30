@@ -55,6 +55,8 @@ public final class Pictures {
             .at(new Rect(440, 338, 200, 62));
     public static final ImageTemplate SHOW_PASSWORD = new ImageTemplate("images/show_password.png")
             .at(new Rect(68, 818, 362, 52));
+    public static final ImageTemplate GOOGLE_LOGO = new ImageTemplate("images/google_logo.png")
+            .at(new Rect(434, 214, 214, 78));
 
     private Pictures() {
     }
