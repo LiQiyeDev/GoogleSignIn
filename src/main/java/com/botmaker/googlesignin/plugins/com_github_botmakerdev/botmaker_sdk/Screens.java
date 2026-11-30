@@ -36,7 +36,7 @@ public final class Screens {
 
         @Override
         public Setup setup() {
-            return Setup.named("Google sign in");
+            return Setup.named("Google sign in").shot("screens/GOOGLE_SIGN_IN.png");
         }
     }
 
