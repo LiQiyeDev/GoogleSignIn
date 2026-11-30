@@ -31,39 +31,6 @@ import com.botmaker.sdk.api.screens.Way;
 @SdkValue(SdkValue.Id.SCREEN_MAP)
 public final class Screens {
 
-    public static final class GoogleSignIn extends Screen {
-        public final Button learnmore = Button.of(Elements.LEARNMORE).info().free();
-        public final Button identifierid = Button
-                .of(Elements.IDENTIFIERID)
-                .marking()
-                .clearing()
-                .free()
-                .submitting()
-                .typesParameter(Account::login);
-        public final Button forgotEmail = Button
-                .of(Elements.FORGOT_EMAIL_2)
-                .never("account recovery; the account book holds the address");
-        public final Button next = Button.of(Elements.NEXT).tried().free();
-        public final Button createAccount = Button
-                .of(Elements.CREATE_ACCOUNT)
-                .never("creates a new Google account; this bot signs in an existing one");
-
-        @Override
-        public Setup setup() {
-            return Setup
-                    .named("GOOGLE_SIGN_IN")
-                    .start()
-                    .notes("""
-                            learnmore: Changes text "Close" shown; #learnMore hidden; #identifierId hidden; text "Forgot email?" hidden; text "Next" hidden; text "Create account" hidden
-                            close: Changes #learnMore shown; #identifierId shown; text "Forgot email?" shown; text "Next" shown; text "Create account" shown; text "Close" hidden
-                            identifierid: Does nothing a visitor sees\
-                            """)
-                    .shot("screens/GOOGLE_SIGN_IN.png");
-        }
-    }
-
-    public static final GoogleSignIn GOOGLE_SIGN_IN = new GoogleSignIn();
-
     private Screens() {
     }
 }
