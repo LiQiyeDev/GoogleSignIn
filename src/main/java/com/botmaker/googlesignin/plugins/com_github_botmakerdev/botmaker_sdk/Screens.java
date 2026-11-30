@@ -69,6 +69,7 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("After password")
+                    .shot("screens/AFTER_PASSWORD.png")
                     .needsYou(NeedsYou.ON_SCREEN)
                     .says("Mapping: leave this screen open.")
                     .from(Screens.ENTER_PASSWORD.passwordField);
