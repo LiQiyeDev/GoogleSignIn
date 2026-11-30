@@ -80,6 +80,7 @@ public final class Screens {
     public static final class HomeAddress extends Screen {
         public final Mark homeAddressTitle = Mark.of(Pictures.HOME_ADDRESS_TITLE);
         public final Button skipButton = Button.of(Pictures.SKIP_BUTTON).leaving().free();
+        public final Do skipAddress = Do.press(skipButton).serves(Goals.SIGNED_IN);
 
         @Override
         public Setup setup() {
