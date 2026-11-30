@@ -65,8 +65,7 @@ public final class Pictures {
             .at(new Rect(95, 1662, 110, 74));
     public static final ImageTemplate PASSKEY_SHEET_TITLE = new ImageTemplate("images/passkey_sheet_title.png").at(new Rect(88, 1290, 906, 62));
     public static final ImageTemplate DIFFERENT_DEVICE_BUTTON = new ImageTemplate("images/different_device_button.png").at(new Rect(100, 1621, 390, 52));
-    public static final ImageTemplate SET_SCREEN_LOCK_BUTTON = new ImageTemplate("images/set_screen_lock_button.png")
-            .at(new Rect(652, 1696, 330, 52));
+    public static final ImageTemplate SET_SCREEN_LOCK_BUTTON = new ImageTemplate("images/set_screen_lock_button.png").at(new Rect(652, 1622, 330, 52));
     public static final ImageTemplate WHICH_DEVICE_TITLE = new ImageTemplate("images/which_device_title.png")
             .at(new Rect(148, 1145, 784, 62));
     public static final ImageTemplate PASSKEY_CLOSE_BUTTON = new ImageTemplate("images/passkey_close_button.png")
