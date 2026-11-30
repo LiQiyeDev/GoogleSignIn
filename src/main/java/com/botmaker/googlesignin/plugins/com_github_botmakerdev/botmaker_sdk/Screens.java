@@ -179,7 +179,7 @@ public final class Screens {
 
     public static final class TwoStepChoice extends Screen {
         public final Mark twoStepTitle = Mark.of(Pictures.TWO_STEP_TITLE);
-        public final Button tapYesChoice = Button.of(Pictures.TAP_YES_CHOICE).free();
+        public final Button tapYesChoice = Button.of(Pictures.TAP_YES_CHOICE).tried().free();
         public final Button twoStepPasskeyChoice = Button.of(Pictures.TWO_STEP_PASSKEY_CHOICE).never("starts the passkey flow, which needs a screen lock");
         public final Button securityCodeChoice = Button.of(Pictures.SECURITY_CODE_CHOICE).never("asks for a security code from another device");
 
