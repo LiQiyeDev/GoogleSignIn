@@ -56,8 +56,7 @@ public final class Pictures {
     public static final ImageTemplate GOOGLE_LOGO = new ImageTemplate("images/google_logo.png")
             .at(new Rect(434, 214, 214, 78));
     public static final ImageTemplate WELCOME_TITLE = new ImageTemplate("images/welcome_title.png").at(new Rect(400, 256, 280, 74));
-    public static final ImageTemplate I_AGREE_BUTTON = new ImageTemplate("images/i_agree_button.png")
-            .at(new Rect(772, 1292, 246, 92));
+    public static final ImageTemplate I_AGREE_BUTTON = new ImageTemplate("images/i_agree_button.png").at(new Rect(772, 1217, 245, 96));
     public static final ImageTemplate HOME_ADDRESS_TITLE = new ImageTemplate("images/home_address_title.png")
             .at(new Rect(55, 352, 765, 85));
     public static final ImageTemplate SKIP_BUTTON = new ImageTemplate("images/skip_button.png")
