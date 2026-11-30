@@ -64,6 +64,7 @@ public final class Screens {
         public final Mark showPassword = Mark.of(Pictures.SHOW_PASSWORD).absent();
         public final Mark welcomeTitle = Mark.of(Pictures.WELCOME_TITLE);
         public final Button iAgreeButton = Button.of(Pictures.I_AGREE_BUTTON).free();
+        public final Do agreeTerms = Do.press(iAgreeButton).serves(Goals.SIGNED_IN);
 
         @Override
         public Setup setup() {
