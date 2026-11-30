@@ -125,6 +125,19 @@ public final class Screens {
 
     public static final PasskeyDevice PASSKEY_DEVICE = new PasskeyDevice();
 
+    public static final class ChooseSignIn extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup
+                    .named("Choose sign in")
+                    .takes(Duration.ofMillis(3500L))
+                    .shot("screens/CHOOSE_SIGN_IN.png")
+                    .from(Screens.PASSKEY_DEVICE.passkeyCloseButton);
+        }
+    }
+
+    public static final ChooseSignIn CHOOSE_SIGN_IN = new ChooseSignIn();
+
     private Screens() {
     }
 }
