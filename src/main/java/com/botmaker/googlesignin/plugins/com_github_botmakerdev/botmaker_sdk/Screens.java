@@ -88,19 +88,6 @@ public final class Screens {
 
     public static final HomeAddress HOME_ADDRESS = new HomeAddress();
 
-    public static final class GoogleServices extends Screen {
-        @Override
-        public Setup setup() {
-            return Setup
-                    .named("Google services")
-                    .takes(Duration.ofMillis(4900L))
-                    .shot("screens/GOOGLE_SERVICES.png")
-                    .from(Screens.HOME_ADDRESS.skipButton);
-        }
-    }
-
-    public static final GoogleServices GOOGLE_SERVICES = new GoogleServices();
-
     private Screens() {
     }
 }
