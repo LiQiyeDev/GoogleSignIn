@@ -108,6 +108,19 @@ public final class Screens {
 
     public static final PasskeyScreenLock PASSKEY_SCREEN_LOCK = new PasskeyScreenLock();
 
+    public static final class PasskeyDevice extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup
+                    .named("Passkey device")
+                    .takes(Duration.ofMillis(3300L))
+                    .shot("screens/PASSKEY_DEVICE.png")
+                    .from(Screens.PASSKEY_SCREEN_LOCK.differentDeviceButton);
+        }
+    }
+
+    public static final PasskeyDevice PASSKEY_DEVICE = new PasskeyDevice();
+
     private Screens() {
     }
 }
