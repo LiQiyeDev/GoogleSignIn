@@ -61,6 +61,8 @@ public final class Screens {
     public static final EnterPassword ENTER_PASSWORD = new EnterPassword();
 
     public static final class AfterPassword extends Screen {
+        public final Mark googleLogo = Mark.of(Pictures.GOOGLE_LOGO);
+
         @Override
         public Setup setup() {
             return Setup.named("After password").from(Screens.ENTER_PASSWORD.passwordField);
