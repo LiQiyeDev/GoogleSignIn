@@ -228,6 +228,8 @@ public final class Screens {
                     .named("Check your phone")
                     .takes(Duration.ofMillis(7800L))
                     .shot("screens/CHECK_YOUR_PHONE_2.png")
+                    .needsYou(NeedsYou.ELSEWHERE)
+                    .says("Tap Yes on the notification on your phone")
                     .from(Screens.TWO_STEP_LIST.listTapYesChoice);
         }
     }
