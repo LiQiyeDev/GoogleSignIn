@@ -184,6 +184,7 @@ public final class Screens {
         public final Button twoStepPasskeyChoice = Button.of(Pictures.TWO_STEP_PASSKEY_CHOICE).never("starts the passkey flow, which needs a screen lock");
         public final Button securityCodeChoice = Button.of(Pictures.SECURITY_CODE_CHOICE).never("asks for a security code from another device");
         public final Button twoStepDownArrow = Button.of(Pictures.TWO_STEP_DOWN_ARROW).free();
+        public final Mark checkYourDeviceTitle = Mark.of(Pictures.CHECK_YOUR_DEVICE_TITLE).absent();
 
         @Override
         public Setup setup() {
