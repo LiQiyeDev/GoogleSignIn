@@ -77,6 +77,8 @@ public final class Screens {
     public static final GoogleTerms GOOGLE_TERMS = new GoogleTerms();
 
     public static final class HomeAddress extends Screen {
+        public final Mark homeAddressTitle = Mark.of(Pictures.HOME_ADDRESS_TITLE);
+
         @Override
         public Setup setup() {
             return Setup.named("Home address").from(Screens.GOOGLE_TERMS.iAgreeButton);
