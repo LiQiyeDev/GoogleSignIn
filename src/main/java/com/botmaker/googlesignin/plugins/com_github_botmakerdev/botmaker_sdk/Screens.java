@@ -149,8 +149,6 @@ public final class Screens {
                 .clearing()
                 .submitting()
                 .typesSecret(Account::password);
-        public final Mark enterYourPassword = Mark.of(Elements.ENTER_YOUR_PASSWORD);
-
         @Override
         public Setup setup() {
             return Setup
