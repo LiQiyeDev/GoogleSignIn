@@ -197,6 +197,15 @@ public final class Screens {
     public static final TwoStepChoice TWO_STEP_CHOICE = new TwoStepChoice();
 
     public static final class TwoStepList extends Screen {
+        public final Mark twoStepOnHeading = Mark.of(Pictures.TWO_STEP_ON_HEADING);
+        public final Button listTapYesChoice = Button.of(Pictures.LIST_TAP_YES_CHOICE).free();
+        public final Button listPasskeyChoice = Button.of(Pictures.LIST_PASSKEY_CHOICE).never("starts the passkey flow, which needs a screen lock");
+        public final Button listSecurityCodeChoice = Button.of(Pictures.LIST_SECURITY_CODE_CHOICE).never("asks for a security code from another device");
+        public final Button listOfflineCodeChoice = Button.of(Pictures.LIST_OFFLINE_CODE_CHOICE).never("asks for a security code from the phone");
+        public final Button listSmsCodeChoice = Button.of(Pictures.LIST_SMS_CODE_CHOICE).never("sends a code by SMS, rates apply");
+        public final Button listBackupCodeChoice = Button.of(Pictures.LIST_BACKUP_CODE_CHOICE).never("spends one of the account's backup codes");
+        public final Button listOtherWayChoice = Button.of(Pictures.LIST_OTHER_WAY_CHOICE).never("leads to account recovery");
+
         @Override
         public Setup setup() {
             return Setup

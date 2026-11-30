@@ -98,6 +98,22 @@ public final class Pictures {
             .at(new Rect(166, 1402, 472, 50));
     public static final ImageTemplate TWO_STEP_DOWN_ARROW = new ImageTemplate("images/two_step_down_arrow.png")
             .at(new Rect(492, 1640, 96, 80));
+    public static final ImageTemplate TWO_STEP_ON_HEADING = new ImageTemplate("images/two_step_on_heading.png")
+            .at(new Rect(194, 50, 766, 50));
+    public static final ImageTemplate LIST_TAP_YES_CHOICE = new ImageTemplate("images/list_tap_yes_choice.png")
+            .at(new Rect(166, 916, 520, 52));
+    public static final ImageTemplate LIST_PASSKEY_CHOICE = new ImageTemplate("images/list_passkey_choice.png")
+            .at(new Rect(166, 530, 292, 52));
+    public static final ImageTemplate LIST_SECURITY_CODE_CHOICE = new ImageTemplate(
+            "images/list_security_code_choice.png").at(new Rect(166, 680, 472, 50));
+    public static final ImageTemplate LIST_OFFLINE_CODE_CHOICE = new ImageTemplate(
+            "images/list_offline_code_choice.png").at(new Rect(166, 1068, 764, 100));
+    public static final ImageTemplate LIST_SMS_CODE_CHOICE = new ImageTemplate("images/list_sms_code_choice.png")
+            .at(new Rect(166, 1262, 370, 52));
+    public static final ImageTemplate LIST_BACKUP_CODE_CHOICE = new ImageTemplate("images/list_backup_code_choice.png")
+            .at(new Rect(166, 1496, 632, 54));
+    public static final ImageTemplate LIST_OTHER_WAY_CHOICE = new ImageTemplate("images/list_other_way_choice.png")
+            .at(new Rect(166, 1646, 266, 52));
 
     private Pictures() {
     }
