@@ -142,6 +142,19 @@ public final class Screens {
 
     public static final PasskeyConfirm PASSKEY_CONFIRM = new PasskeyConfirm();
 
+    public static final class ChooseSignIn extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup
+                    .named("Choose sign in")
+                    .takes(Duration.ofMillis(4000L))
+                    .shot("screens/CHOOSE_SIGN_IN_2.png")
+                    .from(Screens.PASSKEY_CONFIRM.tryAnotherWayLink);
+        }
+    }
+
+    public static final ChooseSignIn CHOOSE_SIGN_IN = new ChooseSignIn();
+
     private Screens() {
     }
 }
