@@ -70,6 +70,10 @@ public final class Pictures {
             .at(new Rect(100, 1695, 390, 52));
     public static final ImageTemplate SET_SCREEN_LOCK_BUTTON = new ImageTemplate("images/set_screen_lock_button.png")
             .at(new Rect(652, 1696, 330, 52));
+    public static final ImageTemplate WHICH_DEVICE_TITLE = new ImageTemplate("images/which_device_title.png")
+            .at(new Rect(148, 1145, 784, 62));
+    public static final ImageTemplate PASSKEY_CLOSE_BUTTON = new ImageTemplate("images/passkey_close_button.png")
+            .at(new Rect(982, 1019, 50, 50));
 
     private Pictures() {
     }
