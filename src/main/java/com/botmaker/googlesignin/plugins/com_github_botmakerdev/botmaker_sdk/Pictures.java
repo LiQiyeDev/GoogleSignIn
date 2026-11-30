@@ -114,6 +114,8 @@ public final class Pictures {
             .at(new Rect(166, 1496, 632, 54));
     public static final ImageTemplate LIST_OTHER_WAY_CHOICE = new ImageTemplate("images/list_other_way_choice.png")
             .at(new Rect(166, 1646, 266, 52));
+    public static final ImageTemplate CHECK_YOUR_DEVICE_TITLE = new ImageTemplate("images/check_your_device_title.png")
+            .at(new Rect(60, 1134, 374, 50));
 
     private Pictures() {
     }

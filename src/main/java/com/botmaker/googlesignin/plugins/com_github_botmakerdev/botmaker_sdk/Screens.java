@@ -219,6 +219,9 @@ public final class Screens {
     public static final TwoStepList TWO_STEP_LIST = new TwoStepList();
 
     public static final class CheckYourPhone extends Screen {
+        public final Mark checkYourDeviceTitle = Mark.of(Pictures.CHECK_YOUR_DEVICE_TITLE);
+        public final Button tryAnotherWayLink = Button.of(Pictures.TRY_ANOTHER_WAY_LINK).never("gives up the prompt sent to the phone");
+
         @Override
         public Setup setup() {
             return Setup
