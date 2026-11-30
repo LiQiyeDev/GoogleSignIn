@@ -53,6 +53,7 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Enter password")
+                    .alsoFrom(List.of(Way.of(Screens.CHOOSE_SIGN_IN.passwordChoice)))
                     .takes(Duration.ofMillis(5100L))
                     .shot("screens/WELCOME.png")
                     .from(Screens.GOOGLE_SIGN_IN.emailField);
