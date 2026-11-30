@@ -91,18 +91,18 @@ public final class Screens {
 
     public static final HomeAddress HOME_ADDRESS = new HomeAddress();
 
-    public static final class EmailField extends Screen {
+    public static final class PasskeyScreenLock extends Screen {
         @Override
         public Setup setup() {
             return Setup
-                    .named("EmailField")
+                    .named("Passkey screen lock")
                     .takes(Duration.ofMillis(4200L))
                     .shot("screens/EMAIL_FIELD.png")
                     .from(Screens.GOOGLE_SIGN_IN.emailField);
         }
     }
 
-    public static final EmailField EMAIL_FIELD = new EmailField();
+    public static final PasskeyScreenLock PASSKEY_SCREEN_LOCK = new PasskeyScreenLock();
 
     private Screens() {
     }
