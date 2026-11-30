@@ -177,6 +177,19 @@ public final class Screens {
 
     public static final SessionEnded SESSION_ENDED = new SessionEnded();
 
+    public static final class CheckYourPhone extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup
+                    .named("Check your phone")
+                    .takes(Duration.ofMillis(5500L))
+                    .shot("screens/CHECK_YOUR_PHONE.png")
+                    .from(Screens.ENTER_PASSWORD.passwordField);
+        }
+    }
+
+    public static final CheckYourPhone CHECK_YOUR_PHONE = new CheckYourPhone();
+
     private Screens() {
     }
 }
