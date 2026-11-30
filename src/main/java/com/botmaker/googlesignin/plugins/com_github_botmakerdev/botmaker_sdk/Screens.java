@@ -46,6 +46,7 @@ public final class Screens {
     public static final class EnterPassword extends Screen {
         public final Mark showPassword = Mark.of(Pictures.SHOW_PASSWORD);
         public final Button passwordField = Button.beside(Pictures.SHOW_PASSWORD, 0.8, -2.4).clearing().free().submitting().typesSecret(Account::password);
+        public final Do typePassword = Do.press(passwordField).serves(Goals.SIGNED_IN);
 
         @Override
         public Setup setup() {
