@@ -64,18 +64,6 @@ public final class Screens {
 
     public static final GoogleSignIn GOOGLE_SIGN_IN = new GoogleSignIn();
 
-    public static final class Learnmore extends Screen {
-        public final Mark yourDeviceWorksBetterWithAGoogleAccount = Mark.of(Elements.YOUR_DEVICE_WORKS_BETTER_WITH_A);
-        public final Button close = Button.of(Elements.CLOSE);
-
-        @Override
-        public Setup setup() {
-            return Setup.named("LEARNMORE").shot("screens/LEARNMORE.png");
-        }
-    }
-
-    public static final Learnmore LEARNMORE = new Learnmore();
-
     private Screens() {
     }
 }
