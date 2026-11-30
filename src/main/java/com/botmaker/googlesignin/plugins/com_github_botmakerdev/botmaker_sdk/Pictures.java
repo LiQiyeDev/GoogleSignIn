@@ -116,6 +116,8 @@ public final class Pictures {
             .at(new Rect(166, 1646, 266, 52));
     public static final ImageTemplate CHECK_YOUR_DEVICE_TITLE = new ImageTemplate("images/check_your_device_title.png")
             .at(new Rect(60, 1134, 374, 50));
+    public static final ImageTemplate TWO_STEP_DOWN_ARROW_CHECK_YOUR_PHONE = new ImageTemplate(
+            "images/two_step_down_arrow_check_your_phone.png").at(new Rect(492, 1451, 96, 80));
 
     private Pictures() {
     }
