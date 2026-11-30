@@ -196,18 +196,18 @@ public final class Screens {
 
     public static final TwoStepChoice TWO_STEP_CHOICE = new TwoStepChoice();
 
-    public static final class TwoStepDownArrow extends Screen {
+    public static final class TwoStepList extends Screen {
         @Override
         public Setup setup() {
             return Setup
-                    .named("Two step down arrow")
+                    .named("Two step list")
                     .takes(Duration.ofMillis(3500L))
                     .shot("screens/TWO_STEP_DOWN_ARROW.png")
                     .from(Screens.TWO_STEP_CHOICE.twoStepDownArrow);
         }
     }
 
-    public static final TwoStepDownArrow TWO_STEP_DOWN_ARROW = new TwoStepDownArrow();
+    public static final TwoStepList TWO_STEP_LIST = new TwoStepList();
 
     private Screens() {
     }
