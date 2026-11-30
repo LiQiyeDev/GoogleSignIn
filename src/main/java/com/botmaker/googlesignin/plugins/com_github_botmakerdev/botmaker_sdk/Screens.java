@@ -81,7 +81,7 @@ public final class Screens {
 
         @Override
         public Setup setup() {
-            return Setup.named("Home address").from(Screens.GOOGLE_TERMS.iAgreeButton);
+            return Setup.named("Home address").shot("screens/HOME_ADDRESS.png").from(Screens.GOOGLE_TERMS.iAgreeButton);
         }
     }
 
