@@ -43,21 +43,21 @@ public final class Screens {
 
     public static final GoogleSignIn GOOGLE_SIGN_IN = new GoogleSignIn();
 
-    public static final class Welcome extends Screen {
+    public static final class EnterPassword extends Screen {
         public final Mark showPassword = Mark.of(Pictures.SHOW_PASSWORD);
         public final Button passwordField = Button.beside(Pictures.SHOW_PASSWORD, 0.8, -2.4).clearing().free().submitting().typesSecret(Account::password);
 
         @Override
         public Setup setup() {
             return Setup
-                    .named("Welcome")
+                    .named("Enter password")
                     .takes(Duration.ofMillis(5100L))
                     .shot("screens/WELCOME.png")
                     .from(Screens.GOOGLE_SIGN_IN.emailField);
         }
     }
 
-    public static final Welcome WELCOME = new Welcome();
+    public static final EnterPassword ENTER_PASSWORD = new EnterPassword();
 
     private Screens() {
     }
