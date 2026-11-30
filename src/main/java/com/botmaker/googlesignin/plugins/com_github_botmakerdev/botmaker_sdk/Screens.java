@@ -166,17 +166,6 @@ public final class Screens {
 
     public static final Page PAGE = new Page();
 
-    public static final class CheckYourPhone extends Screen {
-        public final Mark checkYourDevice = Mark.of(Elements.CHECK_YOUR_DEVICE);
-
-        @Override
-        public Setup setup() {
-            return Setup.named("CHECK_YOUR_PHONE").shot("screens/CHECK_YOUR_PHONE.png");
-        }
-    }
-
-    public static final CheckYourPhone CHECK_YOUR_PHONE = new CheckYourPhone();
-
     private Screens() {
     }
 }
