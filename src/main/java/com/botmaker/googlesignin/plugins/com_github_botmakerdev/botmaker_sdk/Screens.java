@@ -47,7 +47,7 @@ public final class Screens {
         public final Mark showPassword = Mark.of(Pictures.SHOW_PASSWORD);
         public final Button passwordField = Button.beside(Pictures.SHOW_PASSWORD, 0.8, -2.4).clearing().free().submitting().typesSecret(Account::password);
         public final Do typePassword = Do.press(passwordField).serves(Goals.SIGNED_IN);
-        public final Button showPasswordButton = Button.beside(Pictures.SHOW_PASSWORD, 0.0, 0.0);
+        public final Button showPasswordButton = Button.beside(Pictures.SHOW_PASSWORD, 0.0, 0.0).never("shows the typed password");
 
         @Override
         public Setup setup() {
