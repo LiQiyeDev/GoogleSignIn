@@ -218,6 +218,19 @@ public final class Screens {
 
     public static final TwoStepList TWO_STEP_LIST = new TwoStepList();
 
+    public static final class CheckYourPhone extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup
+                    .named("Check your phone")
+                    .takes(Duration.ofMillis(7800L))
+                    .shot("screens/CHECK_YOUR_PHONE_2.png")
+                    .from(Screens.TWO_STEP_LIST.listTapYesChoice);
+        }
+    }
+
+    public static final CheckYourPhone CHECK_YOUR_PHONE = new CheckYourPhone();
+
     private Screens() {
     }
 }
