@@ -111,7 +111,7 @@ public final class Screens {
 
     public static final class PasskeyDevice extends Screen {
         public final Mark whichDeviceTitle = Mark.of(Pictures.WHICH_DEVICE_TITLE);
-        public final Button passkeyCloseButton = Button.of(Pictures.PASSKEY_CLOSE_BUTTON);
+        public final Button passkeyCloseButton = Button.of(Pictures.PASSKEY_CLOSE_BUTTON).free();
 
         @Override
         public Setup setup() {
