@@ -67,7 +67,11 @@ public final class Screens {
 
         @Override
         public Setup setup() {
-            return Setup.named("After password").from(Screens.ENTER_PASSWORD.passwordField);
+            return Setup
+                    .named("After password")
+                    .needsYou(NeedsYou.ON_SCREEN)
+                    .says("Mapping: leave this screen open.")
+                    .from(Screens.ENTER_PASSWORD.passwordField);
         }
     }
 
