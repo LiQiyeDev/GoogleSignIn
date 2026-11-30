@@ -62,6 +62,7 @@ public final class Screens {
 
     public static final class AfterPassword extends Screen {
         public final Mark googleLogo = Mark.of(Pictures.GOOGLE_LOGO);
+        public final Mark signInTitle = Mark.of(Pictures.SIGN_IN_TITLE).absent();
 
         @Override
         public Setup setup() {
