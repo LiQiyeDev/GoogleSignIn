@@ -92,6 +92,10 @@ public final class Screens {
     public static final HomeAddress HOME_ADDRESS = new HomeAddress();
 
     public static final class PasskeyScreenLock extends Screen {
+        public final Mark passkeySheetTitle = Mark.of(Pictures.PASSKEY_SHEET_TITLE);
+        public final Button differentDeviceButton = Button.of(Pictures.DIFFERENT_DEVICE_BUTTON).free();
+        public final Button setScreenLockButton = Button.of(Pictures.SET_SCREEN_LOCK_BUTTON).never("would set a screen lock on the device");
+
         @Override
         public Setup setup() {
             return Setup
