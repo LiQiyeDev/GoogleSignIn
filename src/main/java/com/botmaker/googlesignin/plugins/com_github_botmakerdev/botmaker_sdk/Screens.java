@@ -126,6 +126,10 @@ public final class Screens {
     public static final PasskeyDevice PASSKEY_DEVICE = new PasskeyDevice();
 
     public static final class PasskeyConfirm extends Screen {
+        public final Mark passkeyConfirmHeading = Mark.of(Pictures.PASSKEY_CONFIRM_HEADING);
+        public final Button tryAnotherWayLink = Button.of(Pictures.TRY_ANOTHER_WAY_LINK).free();
+        public final Button passkeyContinueButton = Button.of(Pictures.PASSKEY_CONTINUE_BUTTON).never("starts the passkey flow, which needs a screen lock");
+
         @Override
         public Setup setup() {
             return Setup

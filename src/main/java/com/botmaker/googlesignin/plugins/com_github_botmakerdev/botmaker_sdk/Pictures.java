@@ -74,6 +74,12 @@ public final class Pictures {
             .at(new Rect(148, 1145, 784, 62));
     public static final ImageTemplate PASSKEY_CLOSE_BUTTON = new ImageTemplate("images/passkey_close_button.png")
             .at(new Rect(982, 1019, 50, 50));
+    public static final ImageTemplate PASSKEY_CONFIRM_HEADING = new ImageTemplate("images/passkey_confirm_heading.png")
+            .at(new Rect(95, 264, 895, 66));
+    public static final ImageTemplate TRY_ANOTHER_WAY_LINK = new ImageTemplate("images/try_another_way_link.png")
+            .at(new Rect(60, 1678, 272, 46));
+    public static final ImageTemplate PASSKEY_CONTINUE_BUTTON = new ImageTemplate("images/passkey_continue_button.png")
+            .at(new Rect(806, 1652, 212, 94));
 
     private Pictures() {
     }
