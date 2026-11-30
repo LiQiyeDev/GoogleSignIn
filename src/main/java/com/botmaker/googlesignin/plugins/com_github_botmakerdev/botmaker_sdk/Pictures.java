@@ -96,6 +96,8 @@ public final class Pictures {
             .at(new Rect(166, 1252, 292, 52));
     public static final ImageTemplate SECURITY_CODE_CHOICE = new ImageTemplate("images/security_code_choice.png")
             .at(new Rect(166, 1402, 472, 50));
+    public static final ImageTemplate TWO_STEP_DOWN_ARROW = new ImageTemplate("images/two_step_down_arrow.png")
+            .at(new Rect(492, 1640, 96, 80));
 
     private Pictures() {
     }
