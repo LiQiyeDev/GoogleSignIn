@@ -143,6 +143,11 @@ public final class Screens {
     public static final PasskeyConfirm PASSKEY_CONFIRM = new PasskeyConfirm();
 
     public static final class ChooseSignIn extends Screen {
+        public final Mark chooseHowHeading = Mark.of(Pictures.CHOOSE_HOW_HEADING);
+        public final Button passwordChoice = Button.of(Pictures.PASSWORD_CHOICE).free();
+        public final Button passkeyChoice = Button.of(Pictures.PASSKEY_CHOICE).never("starts the passkey flow, which needs a screen lock");
+        public final Button otherWayChoice = Button.of(Pictures.OTHER_WAY_CHOICE).never("leads to account recovery");
+
         @Override
         public Setup setup() {
             return Setup

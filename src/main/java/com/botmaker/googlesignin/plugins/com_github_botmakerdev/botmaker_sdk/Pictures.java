@@ -80,6 +80,14 @@ public final class Pictures {
             .at(new Rect(60, 1678, 272, 46));
     public static final ImageTemplate PASSKEY_CONTINUE_BUTTON = new ImageTemplate("images/passkey_continue_button.png")
             .at(new Rect(806, 1652, 212, 94));
+    public static final ImageTemplate CHOOSE_HOW_HEADING = new ImageTemplate("images/choose_how_heading.png")
+            .at(new Rect(62, 560, 638, 48));
+    public static final ImageTemplate PASSWORD_CHOICE = new ImageTemplate("images/password_choice.png")
+            .at(new Rect(68, 826, 436, 62));
+    public static final ImageTemplate PASSKEY_CHOICE = new ImageTemplate("images/passkey_choice.png")
+            .at(new Rect(66, 686, 392, 54));
+    public static final ImageTemplate OTHER_WAY_CHOICE = new ImageTemplate("images/other_way_choice.png")
+            .at(new Rect(64, 978, 368, 56));
 
     private Pictures() {
     }
