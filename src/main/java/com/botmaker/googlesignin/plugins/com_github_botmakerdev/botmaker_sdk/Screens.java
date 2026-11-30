@@ -161,6 +161,15 @@ public final class Screens {
 
     public static final ChooseSignIn CHOOSE_SIGN_IN = new ChooseSignIn();
 
+    public static final class SessionEnded extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup.named("Session ended").after(Screens.ENTER_PASSWORD);
+        }
+    }
+
+    public static final SessionEnded SESSION_ENDED = new SessionEnded();
+
     private Screens() {
     }
 }
