@@ -53,6 +53,8 @@ public final class Pictures {
             .at(new Rect(225, 942, 630, 66));
     public static final ImageTemplate SIGN_IN_TITLE = new ImageTemplate("images/sign_in_title.png")
             .at(new Rect(440, 338, 200, 62));
+    public static final ImageTemplate SHOW_PASSWORD = new ImageTemplate("images/show_password.png")
+            .at(new Rect(68, 818, 362, 52));
 
     private Pictures() {
     }
