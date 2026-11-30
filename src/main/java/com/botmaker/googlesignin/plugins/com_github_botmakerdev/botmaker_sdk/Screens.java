@@ -67,6 +67,7 @@ public final class Screens {
         public final Button iAgreeButton = Button.of(Pictures.I_AGREE_BUTTON).tried().marking().free();
         public final Do agreeTerms = Do.press(iAgreeButton).serves(Goals.SIGNED_IN);
         public final Mark welcomeTitle = Mark.of(Pictures.WELCOME_TITLE);
+        public final Do agreeFirst = Do.press(iAgreeButton).serves(Goals.SIGNED_IN);
 
         @Override
         public Setup setup() {
