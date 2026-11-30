@@ -61,6 +61,8 @@ public final class Pictures {
             .at(new Rect(400, 328, 280, 80));
     public static final ImageTemplate I_AGREE_BUTTON = new ImageTemplate("images/i_agree_button.png")
             .at(new Rect(772, 1292, 246, 92));
+    public static final ImageTemplate HOME_ADDRESS_TITLE = new ImageTemplate("images/home_address_title.png")
+            .at(new Rect(55, 352, 765, 85));
 
     private Pictures() {
     }
