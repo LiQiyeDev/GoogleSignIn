@@ -87,6 +87,10 @@ public final class Pictures {
             .at(new Rect(66, 686, 392, 54));
     public static final ImageTemplate OTHER_WAY_CHOICE = new ImageTemplate("images/other_way_choice.png")
             .at(new Rect(64, 978, 368, 56));
+    public static final ImageTemplate NOT_SIGNED_IN_TITLE = new ImageTemplate("images/not_signed_in_title.png")
+            .at(new Rect(260, 262, 560, 72));
+    public static final ImageTemplate TRY_AGAIN_BUTTON = new ImageTemplate("images/try_again_button.png")
+            .at(new Rect(804, 1654, 210, 90));
 
     private Pictures() {
     }

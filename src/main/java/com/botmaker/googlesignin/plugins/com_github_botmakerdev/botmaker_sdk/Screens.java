@@ -162,9 +162,17 @@ public final class Screens {
     public static final ChooseSignIn CHOOSE_SIGN_IN = new ChooseSignIn();
 
     public static final class SessionEnded extends Screen {
+        public final Mark notSignedInTitle = Mark.of(Pictures.NOT_SIGNED_IN_TITLE);
+        public final Button tryAgainButton = Button.of(Pictures.TRY_AGAIN_BUTTON);
+
         @Override
         public Setup setup() {
-            return Setup.named("Session ended").popup().after(Screens.ENTER_PASSWORD);
+            return Setup
+                    .named("Session ended")
+                    .back(Screens.SESSION_ENDED.tryAgainButton)
+                    .popup()
+                    .shot("screens/SESSION_ENDED.png")
+                    .after(Screens.ENTER_PASSWORD);
         }
     }
 
