@@ -60,7 +60,7 @@ public final class Screens {
 
     public static final EnterPassword ENTER_PASSWORD = new EnterPassword();
 
-    public static final class AfterPassword extends Screen {
+    public static final class GoogleTerms extends Screen {
         public final Mark googleLogo = Mark.of(Pictures.GOOGLE_LOGO);
         public final Mark signInTitle = Mark.of(Pictures.SIGN_IN_TITLE).absent();
         public final Mark showPassword = Mark.of(Pictures.SHOW_PASSWORD).absent();
@@ -68,7 +68,7 @@ public final class Screens {
         @Override
         public Setup setup() {
             return Setup
-                    .named("After password")
+                    .named("Google terms")
                     .shot("screens/AFTER_PASSWORD.png")
                     .needsYou(NeedsYou.ON_SCREEN)
                     .says("Mapping: leave this screen open.")
@@ -76,7 +76,7 @@ public final class Screens {
         }
     }
 
-    public static final AfterPassword AFTER_PASSWORD = new AfterPassword();
+    public static final GoogleTerms GOOGLE_TERMS = new GoogleTerms();
 
     private Screens() {
     }
