@@ -196,6 +196,19 @@ public final class Screens {
 
     public static final TwoStepChoice TWO_STEP_CHOICE = new TwoStepChoice();
 
+    public static final class TwoStepDownArrow extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup
+                    .named("Two step down arrow")
+                    .takes(Duration.ofMillis(3500L))
+                    .shot("screens/TWO_STEP_DOWN_ARROW.png")
+                    .from(Screens.TWO_STEP_CHOICE.twoStepDownArrow);
+        }
+    }
+
+    public static final TwoStepDownArrow TWO_STEP_DOWN_ARROW = new TwoStepDownArrow();
+
     private Screens() {
     }
 }
