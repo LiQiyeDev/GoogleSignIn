@@ -189,22 +189,6 @@ public final class Screens {
 
     public static final GoogleTerms GOOGLE_TERMS = new GoogleTerms();
 
-    public static final class GoogleServices extends Screen {
-        public final Mark backUpDeviceData = Mark.of(Elements.BACK_UP_DEVICE_DATA);
-        public final Button more = Button.of(Elements.MORE).tried().free();
-        public final Button accept = Button.of(Elements.ACCEPT).leaving().free();
-        public final Do finishSignIn = Do.press(Button.of(Elements.ACCEPT).leaving().free())
-                .serves(Goal.of(Accounts.signedIn(Account::login)));
-        public final Do signIn = Do.press(accept).serves(Goals.SIGNED_IN);
-
-        @Override
-        public Setup setup() {
-            return Setup.named("Google services").from(Screens.GOOGLE_TERMS.iAgree);
-        }
-    }
-
-    public static final GoogleServices GOOGLE_SERVICES = new GoogleServices();
-
     private Screens() {
     }
 }
