@@ -260,9 +260,11 @@ public final class Screens {
     public static final GoogleServices GOOGLE_SERVICES = new GoogleServices();
 
     public static final class AccountNotFound extends Screen {
+        public final Mark accountNotFoundError = Mark.of(Pictures.ACCOUNT_NOT_FOUND_ERROR);
+
         @Override
         public Setup setup() {
-            return Setup.named("Account not found").after(Screens.GOOGLE_SIGN_IN);
+            return Setup.named("Account not found").shot("screens/ACCOUNT_NOT_FOUND.png").after(Screens.GOOGLE_SIGN_IN);
         }
     }
 
