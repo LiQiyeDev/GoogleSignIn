@@ -65,7 +65,7 @@ public final class Screens {
 
     public static final class GoogleTerms extends Screen {
         public final Mark showPassword = Mark.of(Pictures.SHOW_PASSWORD).absent();
-        public final Button iAgreeButton = Button.of(Pictures.I_AGREE_BUTTON).tried().marking().free();
+        public final Button iAgreeButton = Button.of(Pictures.I_AGREE_BUTTON).marking().free();
         public final Do agreeTerms = Do.press(iAgreeButton).serves(Goals.SIGNED_IN);
         public final Mark welcomeTitle = Mark.of(Pictures.WELCOME_TITLE);
         public final Do agreeFirst = Do.press(iAgreeButton).serves(Goals.SIGNED_IN).first();
@@ -241,6 +241,15 @@ public final class Screens {
     }
 
     public static final CheckYourPhone CHECK_YOUR_PHONE = new CheckYourPhone();
+
+    public static final class GoogleServices extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup.named("Google services").from(Screens.GOOGLE_TERMS.iAgreeButton);
+        }
+    }
+
+    public static final GoogleServices GOOGLE_SERVICES = new GoogleServices();
 
     private Screens() {
     }
