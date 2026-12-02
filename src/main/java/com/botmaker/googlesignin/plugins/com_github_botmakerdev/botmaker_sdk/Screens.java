@@ -328,9 +328,11 @@ public final class Screens {
     public static final AccountNotFound ACCOUNT_NOT_FOUND = new AccountNotFound();
 
     public static final class AlreadyOnDevice extends Screen {
+        public final Mark alreadyOnDeviceError = Mark.of(Pictures.ALREADY_ON_DEVICE_ERROR);
+
         @Override
         public Setup setup() {
-            return Setup.named("Already on device").after(Screens.GOOGLE_SIGN_IN);
+            return Setup.named("Already on device").shot("screens/ALREADY_ON_DEVICE.png").after(Screens.GOOGLE_SIGN_IN);
         }
     }
 
