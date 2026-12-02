@@ -7,6 +7,7 @@ import com.botmaker.sdk.api.screens.Do;
 import com.botmaker.sdk.api.screens.Mark;
 import com.botmaker.sdk.api.screens.Screen;
 import com.botmaker.sdk.api.screens.Setup;
+import com.botmaker.sdk.api.screens.TextField;
 import com.botmaker.sdk.api.signin.Refusal;
 import com.botmaker.sdk.api.geometry.Point;
 import com.botmaker.sdk.api.signin.Account;
@@ -33,7 +34,7 @@ public final class Screens {
 
     public static final class GoogleSignIn extends Screen {
         public final Mark signInTitle = Mark.of(Pictures.SIGN_IN_TITLE);
-        public final Button emailField = null;
+        public final TextField emailField = Button.beside(Pictures.SIGN_IN_TITLE, 0.0, 7.6).clearing().free().submitting().typesParameter(Account::login);
 
         @Override
         public Setup setup() {
@@ -45,9 +46,9 @@ public final class Screens {
 
     public static final class EnterPassword extends Screen {
         public final Mark showPassword = Mark.of(Pictures.SHOW_PASSWORD);
-        public final Button passwordField = null;
+        public final TextField passwordField = Button.beside(Pictures.SHOW_PASSWORD, 0.8, -2.4).clearing().free().submitting().typesSecret(Account::password);
         public final Do typePassword = Do.press(passwordField).serves(Goals.SIGNED_IN);
-        public final Button showPasswordButton = null;
+        public final Button showPasswordButton = Button.beside(Pictures.SHOW_PASSWORD, 0.0, 0.0).never("shows the typed password");
 
         @Override
         public Setup setup() {
@@ -64,7 +65,7 @@ public final class Screens {
 
     public static final class GoogleTerms extends Screen {
         public final Mark showPassword = Mark.of(Pictures.SHOW_PASSWORD).absent();
-        public final Button iAgreeButton = null;
+        public final Button iAgreeButton = Button.of(Pictures.I_AGREE_BUTTON).tried().marking().free();
         public final Do agreeTerms = Do.press(iAgreeButton).serves(Goals.SIGNED_IN);
         public final Mark welcomeTitle = Mark.of(Pictures.WELCOME_TITLE);
         public final Do agreeFirst = Do.press(iAgreeButton).serves(Goals.SIGNED_IN).first();
@@ -83,7 +84,7 @@ public final class Screens {
 
     public static final class HomeAddress extends Screen {
         public final Mark homeAddressTitle = Mark.of(Pictures.HOME_ADDRESS_TITLE);
-        public final Button skipButton = null;
+        public final Button skipButton = Button.of(Pictures.SKIP_BUTTON).leaving().free();
         public final Do skipAddress = Do.press(skipButton).serves(Goals.SIGNED_IN);
 
         @Override
@@ -96,8 +97,8 @@ public final class Screens {
 
     public static final class PasskeyScreenLock extends Screen {
         public final Mark passkeySheetTitle = Mark.of(Pictures.PASSKEY_SHEET_TITLE);
-        public final Button differentDeviceButton = null;
-        public final Button setScreenLockButton = null;
+        public final Button differentDeviceButton = Button.of(Pictures.DIFFERENT_DEVICE_BUTTON).free();
+        public final Button setScreenLockButton = Button.of(Pictures.SET_SCREEN_LOCK_BUTTON).never("would set a screen lock on the device");
 
         @Override
         public Setup setup() {
@@ -113,7 +114,7 @@ public final class Screens {
 
     public static final class PasskeyDevice extends Screen {
         public final Mark whichDeviceTitle = Mark.of(Pictures.WHICH_DEVICE_TITLE);
-        public final Button passkeyCloseButton = null;
+        public final Button passkeyCloseButton = Button.of(Pictures.PASSKEY_CLOSE_BUTTON).free();
 
         @Override
         public Setup setup() {
@@ -130,8 +131,8 @@ public final class Screens {
 
     public static final class PasskeyConfirm extends Screen {
         public final Mark passkeyConfirmHeading = Mark.of(Pictures.PASSKEY_CONFIRM_HEADING);
-        public final Button tryAnotherWayLink = null;
-        public final Button passkeyContinueButton = null;
+        public final Button tryAnotherWayLink = Button.of(Pictures.TRY_ANOTHER_WAY_LINK).free();
+        public final Button passkeyContinueButton = Button.of(Pictures.PASSKEY_CONTINUE_BUTTON).never("starts the passkey flow, which needs a screen lock");
 
         @Override
         public Setup setup() {
@@ -147,9 +148,9 @@ public final class Screens {
 
     public static final class ChooseSignIn extends Screen {
         public final Mark chooseHowHeading = Mark.of(Pictures.CHOOSE_HOW_HEADING);
-        public final Button passwordChoice = null;
-        public final Button passkeyChoice = null;
-        public final Button otherWayChoice = null;
+        public final Button passwordChoice = Button.of(Pictures.PASSWORD_CHOICE).free();
+        public final Button passkeyChoice = Button.of(Pictures.PASSKEY_CHOICE).never("starts the passkey flow, which needs a screen lock");
+        public final Button otherWayChoice = Button.of(Pictures.OTHER_WAY_CHOICE).never("leads to account recovery");
 
         @Override
         public Setup setup() {
@@ -165,7 +166,7 @@ public final class Screens {
 
     public static final class SessionEnded extends Screen {
         public final Mark notSignedInTitle = Mark.of(Pictures.NOT_SIGNED_IN_TITLE);
-        public final Button tryAgainButton = null;
+        public final Button tryAgainButton = Button.of(Pictures.TRY_AGAIN_BUTTON).free();
 
         @Override
         public Setup setup() {
@@ -181,9 +182,9 @@ public final class Screens {
 
     public static final class TwoStepChoice extends Screen {
         public final Mark twoStepTitle = Mark.of(Pictures.TWO_STEP_TITLE);
-        public final Button twoStepPasskeyChoice = null;
-        public final Button securityCodeChoice = null;
-        public final Button twoStepDownArrow = null;
+        public final Button twoStepPasskeyChoice = Button.of(Pictures.TWO_STEP_PASSKEY_CHOICE).never("starts the passkey flow, which needs a screen lock");
+        public final Button securityCodeChoice = Button.of(Pictures.SECURITY_CODE_CHOICE).never("asks for a security code from another device");
+        public final Button twoStepDownArrow = Button.of(Pictures.TWO_STEP_DOWN_ARROW).free();
         public final Mark checkYourDeviceTitle = Mark.of(Pictures.CHECK_YOUR_DEVICE_TITLE).absent();
 
         @Override
@@ -200,13 +201,13 @@ public final class Screens {
 
     public static final class TwoStepList extends Screen {
         public final Mark twoStepOnHeading = Mark.of(Pictures.TWO_STEP_ON_HEADING);
-        public final Button listTapYesChoice = null;
-        public final Button listPasskeyChoice = null;
-        public final Button listSecurityCodeChoice = null;
-        public final Button listOfflineCodeChoice = null;
-        public final Button listSmsCodeChoice = null;
-        public final Button listBackupCodeChoice = null;
-        public final Button listOtherWayChoice = null;
+        public final Button listTapYesChoice = Button.of(Pictures.LIST_TAP_YES_CHOICE).free();
+        public final Button listPasskeyChoice = Button.of(Pictures.LIST_PASSKEY_CHOICE).never("starts the passkey flow, which needs a screen lock");
+        public final Button listSecurityCodeChoice = Button.of(Pictures.LIST_SECURITY_CODE_CHOICE).never("asks for a security code from another device");
+        public final Button listOfflineCodeChoice = Button.of(Pictures.LIST_OFFLINE_CODE_CHOICE).never("asks for a security code from the phone");
+        public final Button listSmsCodeChoice = Button.of(Pictures.LIST_SMS_CODE_CHOICE).never("sends a code by SMS, rates apply");
+        public final Button listBackupCodeChoice = Button.of(Pictures.LIST_BACKUP_CODE_CHOICE).never("spends one of the account's backup codes");
+        public final Button listOtherWayChoice = Button.of(Pictures.LIST_OTHER_WAY_CHOICE).never("leads to account recovery");
 
         @Override
         public Setup setup() {
@@ -222,9 +223,9 @@ public final class Screens {
 
     public static final class CheckYourPhone extends Screen {
         public final Mark checkYourDeviceTitle = Mark.of(Pictures.CHECK_YOUR_DEVICE_TITLE);
-        public final Button tryAnotherWayLink = null;
-        public final Button twoStepDownArrowCheckYourPhone = null;
-        public final Button resendItLink = null;
+        public final Button tryAnotherWayLink = Button.of(Pictures.TRY_ANOTHER_WAY_LINK).never("gives up the prompt sent to the phone");
+        public final Button twoStepDownArrowCheckYourPhone = Button.of(Pictures.TWO_STEP_DOWN_ARROW_CHECK_YOUR_PHONE).tried().free();
+        public final Button resendItLink = Button.of(Pictures.RESEND_IT_LINK).tried().never("sends another prompt to the user's phone");
 
         @Override
         public Setup setup() {
