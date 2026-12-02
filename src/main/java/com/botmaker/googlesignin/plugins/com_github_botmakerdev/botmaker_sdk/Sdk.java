@@ -7,6 +7,7 @@ import java.util.List;
 import com.botmaker.sdk.api.geometry.Size;
 import com.botmaker.sdk.api.screens.Shades;
 import com.botmaker.sdk.api.bot.GameVm;
+import com.botmaker.sdk.api.bot.Rotation;
 
 /** The BotMaker SDK's values for this bot, each an {@code @SdkValue} the SDK reads off this class. */
 public final class Sdk {
@@ -50,6 +51,36 @@ public final class Sdk {
     @SdkValue(SdkValue.Id.GUARD_WORDS)
     public static List<String> guardWords() {
         return List.of();
+    }
+
+    @SdkValue(SdkValue.Id.LOCALE)
+    public static String locale() {
+        return "en-US";
+    }
+
+    @SdkValue(SdkValue.Id.FONT_SCALE)
+    public static Double fontScale() {
+        return 1.0;
+    }
+
+    @SdkValue(SdkValue.Id.DARK_THEME)
+    public static Boolean darkTheme() {
+        return true;
+    }
+
+    @SdkValue(SdkValue.Id.ROTATION)
+    public static Rotation rotation() {
+        return Rotation.PORTRAIT;
+    }
+
+    @SdkValue(SdkValue.Id.ANIMATIONS)
+    public static Double animations() {
+        return 1.0;
+    }
+
+    @SdkValue(SdkValue.Id.CLOCK_24H)
+    public static Boolean clock24h() {
+        return false;
     }
 
     private Sdk() {
