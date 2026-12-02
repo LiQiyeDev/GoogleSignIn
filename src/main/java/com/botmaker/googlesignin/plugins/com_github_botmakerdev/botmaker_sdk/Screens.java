@@ -244,7 +244,7 @@ public final class Screens {
 
     public static final class GoogleServices extends Screen {
         public final Mark googleServicesTitle = Mark.of(Pictures.GOOGLE_SERVICES_TITLE);
-        public final Button servicesMoreButton = Button.of(Pictures.SERVICES_MORE_BUTTON).free();
+        public final Button servicesMoreButton = Button.of(Pictures.SERVICES_MORE_BUTTON).free().tried();
 
         @Override
         public Setup setup() {
