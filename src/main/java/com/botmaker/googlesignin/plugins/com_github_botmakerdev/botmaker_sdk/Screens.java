@@ -363,6 +363,15 @@ public final class Screens {
 
     public static final WrongPassword WRONG_PASSWORD = new WrongPassword();
 
+    public static final class SignInStopped extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup.named("Sign-in stopped").after(Screens.CHECK_YOUR_PHONE);
+        }
+    }
+
+    public static final SignInStopped SIGN_IN_STOPPED = new SignInStopped();
+
     private Screens() {
     }
 }
