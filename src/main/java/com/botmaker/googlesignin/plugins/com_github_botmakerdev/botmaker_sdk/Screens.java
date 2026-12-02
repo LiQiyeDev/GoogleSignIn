@@ -10,7 +10,7 @@ import com.botmaker.sdk.api.screens.Setup;
 import com.botmaker.sdk.api.screens.TextField;
 import com.botmaker.sdk.api.signin.Refusal;
 import com.botmaker.sdk.api.geometry.Point;
-import com.botmaker.sdk.api.signin.Account;
+import com.botmaker.sdk.api.signin.GoogleAccount;
 import java.time.Duration;
 import com.botmaker.sdk.api.screens.Hotkey;
 import com.botmaker.sdk.api.input.Key;
@@ -39,12 +39,12 @@ public final class Screens {
         public final Mark accountNotFoundErrorLow = Mark.of(Pictures.ACCOUNT_NOT_FOUND_ERROR_LOW).absent();
         public final Mark alreadyOnDeviceError = Mark.of(Pictures.ALREADY_ON_DEVICE_ERROR).absent();
         public final Mark alreadyOnDeviceErrorLow = Mark.of(Pictures.ALREADY_ON_DEVICE_ERROR_LOW).absent();
-        public final TextField emailField = Button
+        public final TextField emailField = TextField
                 .beside(Pictures.SIGN_IN_TITLE, 0.0, 7.6)
                 .clearing()
                 .free()
                 .submitting()
-                .typesParameter(Account::login);
+                .typesParameter(GoogleAccount::login);
 
         @Override
         public Setup setup() {
@@ -57,12 +57,12 @@ public final class Screens {
     public static final class EnterPassword extends Screen {
         public final Mark showPassword = Mark.of(Pictures.SHOW_PASSWORD);
         public final Mark wrongPasswordError = Mark.of(Pictures.WRONG_PASSWORD_ERROR).absent();
-        public final TextField passwordField = Button
+        public final TextField passwordField = TextField
                 .beside(Pictures.SHOW_PASSWORD, 0.8, -2.4)
                 .clearing()
                 .free()
                 .submitting()
-                .typesSecret(Account::password);
+                .typesSecret(GoogleAccount::password);
         public final Do typePassword = Do.press(passwordField).serves(Goals.SIGNED_IN);
         public final Button showPasswordButton = Button
                 .beside(Pictures.SHOW_PASSWORD, 0.0, 0.0)
