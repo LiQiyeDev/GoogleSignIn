@@ -347,6 +347,15 @@ public final class Screens {
 
     public static final AlreadyOnDevice ALREADY_ON_DEVICE = new AlreadyOnDevice();
 
+    public static final class WrongPassword extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup.named("Wrong password").after(Screens.ENTER_PASSWORD);
+        }
+    }
+
+    public static final WrongPassword WRONG_PASSWORD = new WrongPassword();
+
     private Screens() {
     }
 }
