@@ -124,6 +124,8 @@ public final class Pictures {
             .at(new Rect(312, 284, 460, 72));
     public static final ImageTemplate SERVICES_MORE_BUTTON = new ImageTemplate("images/services_more_button.png")
             .at(new Rect(804, 1650, 214, 96));
+    public static final ImageTemplate SERVICES_ACCEPT_BUTTON = new ImageTemplate("images/services_accept_button.png")
+            .at(new Rect(804, 1648, 214, 106));
 
     private Pictures() {
     }
