@@ -259,6 +259,15 @@ public final class Screens {
 
     public static final GoogleServices GOOGLE_SERVICES = new GoogleServices();
 
+    public static final class AccountNotFound extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup.named("Account not found").after(Screens.GOOGLE_SIGN_IN);
+        }
+    }
+
+    public static final AccountNotFound ACCOUNT_NOT_FOUND = new AccountNotFound();
+
     private Screens() {
     }
 }
