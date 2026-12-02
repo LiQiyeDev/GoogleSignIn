@@ -128,6 +128,8 @@ public final class Pictures {
             .at(new Rect(804, 1648, 214, 106));
     public static final ImageTemplate ACCOUNT_NOT_FOUND_ERROR = new ImageTemplate("images/account_not_found_error.png")
             .at(new Rect(70, 500, 435, 48));
+    public static final ImageTemplate ACCOUNT_NOT_FOUND_ERROR_LOW = new ImageTemplate(
+            "images/account_not_found_error_low.png").at(new Rect(70, 843, 435, 48));
 
     private Pictures() {
     }
