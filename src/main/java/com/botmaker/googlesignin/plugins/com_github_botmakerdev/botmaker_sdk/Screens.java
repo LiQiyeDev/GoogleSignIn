@@ -243,9 +243,15 @@ public final class Screens {
     public static final CheckYourPhone CHECK_YOUR_PHONE = new CheckYourPhone();
 
     public static final class GoogleServices extends Screen {
+        public final Mark googleServicesTitle = Mark.of(Pictures.GOOGLE_SERVICES_TITLE);
+        public final Button servicesMoreButton = Button.of(Pictures.SERVICES_MORE_BUTTON).free();
+
         @Override
         public Setup setup() {
-            return Setup.named("Google services").from(Screens.GOOGLE_TERMS.iAgreeButton);
+            return Setup
+                    .named("Google services")
+                    .shot("screens/GOOGLE_SERVICES.png")
+                    .from(Screens.GOOGLE_TERMS.iAgreeButton);
         }
     }
 
