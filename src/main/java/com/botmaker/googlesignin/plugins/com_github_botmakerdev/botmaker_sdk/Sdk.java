@@ -5,6 +5,8 @@ import com.botmaker.sdk.api.bot.SdkValue;
 import com.botmaker.sdk.api.bot.Launcher;
 import java.util.List;
 import com.botmaker.sdk.api.geometry.Size;
+import com.botmaker.sdk.api.screens.Shades;
+import com.botmaker.sdk.api.bot.GameVm;
 
 /** The BotMaker SDK's values for this bot, each an {@code @SdkValue} the SDK reads off this class. */
 public final class Sdk {
@@ -33,6 +35,21 @@ public final class Sdk {
     @SdkValue(SdkValue.Id.DENSITY)
     public static Integer density() {
         return 420;
+    }
+
+    @SdkValue(SdkValue.Id.SHADES)
+    public static Shades shades() {
+        return Shades.of();
+    }
+
+    @SdkValue(SdkValue.Id.VM)
+    public static GameVm vm() {
+        return GameVm.of("");
+    }
+
+    @SdkValue(SdkValue.Id.GUARD_WORDS)
+    public static List<String> guardWords() {
+        return List.of();
     }
 
     private Sdk() {

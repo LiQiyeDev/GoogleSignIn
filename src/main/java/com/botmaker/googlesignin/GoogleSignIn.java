@@ -15,9 +15,5 @@ public final class GoogleSignIn extends Bot {
 
     public static void main(String[] args) {
         run(Sdk.class);
-        if (true) {
-            while (true) {
-            }
-        }
     }
 }

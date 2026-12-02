@@ -5,7 +5,6 @@ import com.botmaker.sdk.api.bot.LaunchChoice;
 import com.botmaker.sdk.api.bot.SdkValue;
 import com.botmaker.sdk.api.capture.CaptureSource;
 import java.time.ZoneId;
-import com.botmaker.sdk.api.capture.Instance;
 import com.botmaker.sdk.api.capture.Place;
 import com.botmaker.sdk.api.signin.Account;
 
@@ -32,12 +31,6 @@ public class Game {
     @Param.Shown(description = "The game server's time zone, that its daily reset is read in")
     public ZoneId gameZone() {
         return ZoneId.of("Europe/Warsaw");
-    }
-
-    @SdkValue(SdkValue.Id.INSTANCE)
-    @Param.Shown(description = "The emulator instance this run plays on")
-    public Instance instance() {
-        return Instance.named("");
     }
 
     @SdkValue(SdkValue.Id.PLACE)
