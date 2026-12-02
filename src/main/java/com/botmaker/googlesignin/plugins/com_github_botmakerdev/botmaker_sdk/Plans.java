@@ -8,7 +8,6 @@ import com.botmaker.sdk.api.plan.Plan;
 public final class Plans {
 
     public static final Plan SIGN_IN = Plan.of(Plan.tier(Goals.SIGNED_IN));
-    public static final Plan RDY = Plan.of(Plan.tier(Goals.SIGNED_IN));
 
     private Plans() {}
 }

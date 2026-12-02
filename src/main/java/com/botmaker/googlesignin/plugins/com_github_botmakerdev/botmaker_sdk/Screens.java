@@ -66,7 +66,6 @@ public final class Screens {
     public static final class GoogleTerms extends Screen {
         public final Mark showPassword = Mark.of(Pictures.SHOW_PASSWORD).absent();
         public final Button iAgreeButton = Button.of(Pictures.I_AGREE_BUTTON).marking().free();
-        public final Do agreeTerms = Do.press(iAgreeButton).serves(Goals.SIGNED_IN);
         public final Mark welcomeTitle = Mark.of(Pictures.WELCOME_TITLE);
         public final Do agreeFirst = Do.press(iAgreeButton).serves(Goals.SIGNED_IN).first();
 
@@ -245,7 +244,9 @@ public final class Screens {
     public static final class GoogleServices extends Screen {
         public final Mark googleServicesTitle = Mark.of(Pictures.GOOGLE_SERVICES_TITLE);
         public final Button servicesMoreButton = Button.of(Pictures.SERVICES_MORE_BUTTON).free().tried();
-        public final Button servicesAcceptButton = Button.of(Pictures.SERVICES_ACCEPT_BUTTON).free().occasional();
+        public final Button servicesAcceptButton = Button.of(Pictures.SERVICES_ACCEPT_BUTTON).free().leaving().occasional();
+        public final Do acceptServices = Do.press(servicesAcceptButton).serves(Goals.SIGNED_IN).onSight();
+        public final Do moreServices = Do.press(servicesMoreButton).serves(Goals.SIGNED_IN).onSight();
 
         @Override
         public Setup setup() {
