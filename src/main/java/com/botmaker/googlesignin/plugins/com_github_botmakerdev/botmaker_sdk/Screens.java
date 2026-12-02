@@ -37,6 +37,8 @@ public final class Screens {
         public final Mark signInTitle = Mark.of(Pictures.SIGN_IN_TITLE);
         public final Mark accountNotFoundError = Mark.of(Pictures.ACCOUNT_NOT_FOUND_ERROR).absent();
         public final Mark accountNotFoundErrorLow = Mark.of(Pictures.ACCOUNT_NOT_FOUND_ERROR_LOW).absent();
+        public final Mark alreadyOnDeviceError = Mark.of(Pictures.ALREADY_ON_DEVICE_ERROR).absent();
+        public final Mark alreadyOnDeviceErrorLow = Mark.of(Pictures.ALREADY_ON_DEVICE_ERROR_LOW).absent();
         public final TextField emailField = Button
                 .beside(Pictures.SIGN_IN_TITLE, 0.0, 7.6)
                 .clearing()
@@ -332,7 +334,14 @@ public final class Screens {
 
         @Override
         public Setup setup() {
-            return Setup.named("Already on device").shot("screens/ALREADY_ON_DEVICE.png").after(Screens.GOOGLE_SIGN_IN);
+            return Setup
+                    .named("Already on device")
+                    .variants(List
+                            .of(ScreenVariant
+                                    .named("Keyboard hidden")
+                                    .markers(List.of(Pictures.ALREADY_ON_DEVICE_ERROR_LOW))))
+                    .shot("screens/ALREADY_ON_DEVICE.png")
+                    .after(Screens.GOOGLE_SIGN_IN);
         }
     }
 
