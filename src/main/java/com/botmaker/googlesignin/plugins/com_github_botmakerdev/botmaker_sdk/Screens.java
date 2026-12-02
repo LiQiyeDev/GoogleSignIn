@@ -56,6 +56,7 @@ public final class Screens {
 
     public static final class EnterPassword extends Screen {
         public final Mark showPassword = Mark.of(Pictures.SHOW_PASSWORD);
+        public final Mark wrongPasswordError = Mark.of(Pictures.WRONG_PASSWORD_ERROR).absent();
         public final TextField passwordField = Button
                 .beside(Pictures.SHOW_PASSWORD, 0.8, -2.4)
                 .clearing()
@@ -348,9 +349,15 @@ public final class Screens {
     public static final AlreadyOnDevice ALREADY_ON_DEVICE = new AlreadyOnDevice();
 
     public static final class WrongPassword extends Screen {
+        public final Mark wrongPasswordError = Mark.of(Pictures.WRONG_PASSWORD_ERROR);
+
         @Override
         public Setup setup() {
-            return Setup.named("Wrong password").after(Screens.ENTER_PASSWORD);
+            return Setup
+                    .named("Wrong password")
+                    .shot("screens/WRONG_PASSWORD.png")
+                    .refuses(Refusal.WRONG_PASSWORD)
+                    .after(Screens.ENTER_PASSWORD);
         }
     }
 
