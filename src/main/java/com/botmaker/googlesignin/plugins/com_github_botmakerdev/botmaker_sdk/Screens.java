@@ -327,6 +327,15 @@ public final class Screens {
 
     public static final AccountNotFound ACCOUNT_NOT_FOUND = new AccountNotFound();
 
+    public static final class AlreadyOnDevice extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup.named("Already on device").after(Screens.GOOGLE_SIGN_IN);
+        }
+    }
+
+    public static final AlreadyOnDevice ALREADY_ON_DEVICE = new AlreadyOnDevice();
+
     private Screens() {
     }
 }
