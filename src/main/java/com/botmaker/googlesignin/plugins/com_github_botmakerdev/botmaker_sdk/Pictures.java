@@ -136,6 +136,8 @@ public final class Pictures {
             "images/already_on_device_error_low.png").at(new Rect(70, 843, 650, 48));
     public static final ImageTemplate WRONG_PASSWORD_ERROR = new ImageTemplate("images/wrong_password_error.png")
             .at(new Rect(64, 728, 312, 46));
+    public static final ImageTemplate SIGN_IN_STOPPED_TITLE = new ImageTemplate("images/sign_in_stopped_title.png")
+            .at(new Rect(305, 252, 470, 80));
 
     private Pictures() {
     }

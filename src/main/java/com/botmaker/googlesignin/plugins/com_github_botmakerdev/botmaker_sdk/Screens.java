@@ -364,9 +364,15 @@ public final class Screens {
     public static final WrongPassword WRONG_PASSWORD = new WrongPassword();
 
     public static final class SignInStopped extends Screen {
+        public final Mark signInStoppedTitle = Mark.of(Pictures.SIGN_IN_STOPPED_TITLE);
+
         @Override
         public Setup setup() {
-            return Setup.named("Sign-in stopped").after(Screens.CHECK_YOUR_PHONE);
+            return Setup
+                    .named("Sign-in stopped")
+                    .shot("screens/SIGN_IN_STOPPED.png")
+                    .refuses(Refusal.REFUSED)
+                    .after(Screens.CHECK_YOUR_PHONE);
         }
     }
 
