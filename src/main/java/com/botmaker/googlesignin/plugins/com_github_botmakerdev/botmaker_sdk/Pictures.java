@@ -118,6 +118,8 @@ public final class Pictures {
             "images/two_step_down_arrow_check_your_phone.png").at(new Rect(492, 1451, 96, 80));
     public static final ImageTemplate RESEND_IT_LINK = new ImageTemplate("images/resend_it_link.png")
             .at(new Rect(60, 1380, 168, 50));
+    public static final ImageTemplate RESEND_IT_GREY = new ImageTemplate("images/resend_it_grey.png")
+            .at(new Rect(56, 1484, 184, 50));
 
     private Pictures() {
     }
