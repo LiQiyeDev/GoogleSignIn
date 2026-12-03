@@ -9,7 +9,7 @@ import com.botmaker.sdk.api.signin.Account;
 @SdkValue(SdkValue.Id.GOALS)
 public final class Goals {
 
-    public static final Goal SIGNED_IN = Goal.of(Accounts.signedIn(Account::login));
+    public static final Goal SIGNED_IN = Goal.of(Accounts.signedIn(GoogleAccount::login));
 
     private Goals() {}
 }
