@@ -378,6 +378,22 @@ public final class Screens {
 
     public static final SignInStopped SIGN_IN_STOPPED = new SignInStopped();
 
+    public static final class SignInWithEase extends Screen {
+        public final Mark signInWithEaseTitle = Mark.of(Pictures.SIGN_IN_WITH_EASE_TITLE);
+        public final Button signInWithEaseSkip = Button.of(Pictures.SIGN_IN_WITH_EASE_SKIP).free();
+
+        @Override
+        public Setup setup() {
+            return Setup
+                    .named("Sign in with ease")
+                    .back(Screens.SIGN_IN_WITH_EASE.signInWithEaseSkip)
+                    .popup()
+                    .shot("screens/SIGN_IN_WITH_EASE.png");
+        }
+    }
+
+    public static final SignInWithEase SIGN_IN_WITH_EASE = new SignInWithEase();
+
     private Screens() {
     }
 }
