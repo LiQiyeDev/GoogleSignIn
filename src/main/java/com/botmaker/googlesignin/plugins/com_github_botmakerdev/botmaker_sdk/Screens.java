@@ -45,12 +45,17 @@ public final class Screens {
                 .free()
                 .submitting()
                 .typesParameter(GoogleAccount::login);
+        public final Button emailFieldLeft = Button.of(Pictures.EMAIL_FIELD_LEFT).free();
 
         @Override
         public Setup setup() {
             return Setup
                     .named("Google sign in")
-                    .variants(List.of(ScreenVariant.named("Left title").markers(List.of(Pictures.SIGN_IN_TITLE_LEFT))))
+                    .variants(List
+                            .of(ScreenVariant
+                                    .named("Left title")
+                                    .markers(List.of(Pictures.SIGN_IN_TITLE_LEFT))
+                                    .inputs(List.of(Screens.GOOGLE_SIGN_IN.emailFieldLeft))))
                     .shot("screens/GOOGLE_SIGN_IN.png");
         }
     }

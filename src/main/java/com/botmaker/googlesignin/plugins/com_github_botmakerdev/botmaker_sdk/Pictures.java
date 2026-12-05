@@ -144,6 +144,8 @@ public final class Pictures {
             .at(new Rect(35, 1600, 130, 75));
     public static final ImageTemplate SIGN_IN_TITLE_LEFT = new ImageTemplate("images/sign_in_title_left.png")
             .at(new Rect(55, 280, 265, 100));
+    public static final ImageTemplate EMAIL_FIELD_LEFT = new ImageTemplate("images/email_field_left.png")
+            .at(new Rect(66, 780, 945, 137));
 
     private Pictures() {
     }
