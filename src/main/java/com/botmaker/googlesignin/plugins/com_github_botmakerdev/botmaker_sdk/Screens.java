@@ -133,8 +133,9 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Passkey screen lock")
-                    .takes(Duration.ofMillis(4200L))
+                    .alsoFrom(List.of(Way.of(Screens.GOOGLE_SIGN_IN.emailFieldLeft)))
                     .shot("screens/EMAIL_FIELD.png")
+                    .takes(Duration.ofMillis(4200L))
                     .from(Screens.GOOGLE_SIGN_IN.emailField);
         }
     }
