@@ -10,6 +10,7 @@ import com.botmaker.sdk.api.signin.GoogleAccount;
 @Param
 public class Google {
 
+    @GoogleSignInParam(GoogleSignInParam.Id.ACCOUNT)
     public GoogleAccount account() {
         return GoogleAccount.of("");
     }
