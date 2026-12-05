@@ -142,6 +142,8 @@ public final class Pictures {
             .at(new Rect(55, 270, 640, 110));
     public static final ImageTemplate SIGN_IN_WITH_EASE_SKIP = new ImageTemplate("images/sign_in_with_ease_skip.png")
             .at(new Rect(35, 1600, 130, 75));
+    public static final ImageTemplate SIGN_IN_TITLE_LEFT = new ImageTemplate("images/sign_in_title_left.png")
+            .at(new Rect(55, 280, 265, 100));
 
     private Pictures() {
     }
