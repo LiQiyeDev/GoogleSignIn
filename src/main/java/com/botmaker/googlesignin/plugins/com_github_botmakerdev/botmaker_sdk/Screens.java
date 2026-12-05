@@ -80,9 +80,11 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Enter password")
-                    .alsoFrom(List.of(Way.of(Screens.CHOOSE_SIGN_IN.passwordChoice)))
-                    .takes(Duration.ofMillis(5100L))
+                    .alsoFrom(List
+                            .of(Way.of(Screens.CHOOSE_SIGN_IN.passwordChoice),
+                                    Way.of(Screens.GOOGLE_SIGN_IN.emailFieldLeft)))
                     .shot("screens/WELCOME.png")
+                    .takes(Duration.ofMillis(5100L))
                     .from(Screens.GOOGLE_SIGN_IN.emailField);
         }
     }
