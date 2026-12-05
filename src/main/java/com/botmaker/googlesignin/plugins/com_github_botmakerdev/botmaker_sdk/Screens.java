@@ -145,14 +145,20 @@ public final class Screens {
     public static final class PasskeyDevice extends Screen {
         public final Mark whichDeviceTitle = Mark.of(Pictures.WHICH_DEVICE_TITLE);
         public final Button passkeyCloseButton = Button.of(Pictures.PASSKEY_CLOSE_BUTTON).free();
+        public final Button whichDeviceSheetClose = Button.of(Pictures.WHICH_DEVICE_SHEET_CLOSE).free();
 
         @Override
         public Setup setup() {
             return Setup
                     .named("Passkey device")
+                    .variants(List
+                            .of(ScreenVariant
+                                    .named("Sheet")
+                                    .markers(List.of(Pictures.WHICH_DEVICE_SHEET_TITLE))
+                                    .inputs(List.of(Screens.PASSKEY_DEVICE.whichDeviceSheetClose))))
                     .back(Screens.PASSKEY_DEVICE.passkeyCloseButton)
-                    .takes(Duration.ofMillis(3300L))
                     .shot("screens/PASSKEY_DEVICE.png")
+                    .takes(Duration.ofMillis(3300L))
                     .from(Screens.PASSKEY_SCREEN_LOCK.differentDeviceButton);
         }
     }

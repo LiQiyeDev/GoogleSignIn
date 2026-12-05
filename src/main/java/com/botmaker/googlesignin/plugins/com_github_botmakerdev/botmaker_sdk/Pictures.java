@@ -146,6 +146,10 @@ public final class Pictures {
             .at(new Rect(55, 280, 265, 100));
     public static final ImageTemplate EMAIL_FIELD_LEFT = new ImageTemplate("images/email_field_left.png")
             .at(new Rect(66, 780, 945, 137));
+    public static final ImageTemplate WHICH_DEVICE_SHEET_TITLE = new ImageTemplate(
+            "images/which_device_sheet_title.png").at(new Rect(150, 1080, 780, 130));
+    public static final ImageTemplate WHICH_DEVICE_SHEET_CLOSE = new ImageTemplate(
+            "images/which_device_sheet_close.png").at(new Rect(955, 930, 105, 105));
 
     private Pictures() {
     }
