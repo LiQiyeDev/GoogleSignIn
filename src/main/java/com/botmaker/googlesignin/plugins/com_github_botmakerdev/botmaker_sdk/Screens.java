@@ -438,9 +438,12 @@ public final class Screens {
     public static final TooManyAttempts TOO_MANY_ATTEMPTS = new TooManyAttempts();
 
     public static final class AccountAdded extends Screen {
+        public final Mark accountAddedTitle = Mark.of(Pictures.ACCOUNT_ADDED_TITLE);
+        public final Button accountAddedNext = Button.of(Pictures.ACCOUNT_ADDED_NEXT).free();
+
         @Override
         public Setup setup() {
-            return Setup.named("Account added").from(Screens.GOOGLE_SERVICES.keyEsc);
+            return Setup.named("Account added").shot("screens/ACCOUNT_ADDED.png").from(Screens.GOOGLE_SERVICES.keyEsc);
         }
     }
 

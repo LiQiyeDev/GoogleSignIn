@@ -111,6 +111,10 @@ public final class Pictures {
     public static final ImageTemplate TOO_MANY_ATTEMPTS_TITLE = new ImageTemplate("images/too_many_attempts_title.png")
             .at(new Rect(100, 742, 605, 60));
     public static final ImageTemplate CHECK_YOUR_PHONE_NAMED_TITLE = new ImageTemplate("images/check_your_phone_named_title.png").at(new Rect(56, 1088, 234, 56));
+    public static final ImageTemplate ACCOUNT_ADDED_TITLE = new ImageTemplate("images/account_added_title.png")
+            .at(new Rect(58, 340, 440, 76));
+    public static final ImageTemplate ACCOUNT_ADDED_NEXT = new ImageTemplate("images/account_added_next.png")
+            .at(new Rect(806, 1652, 212, 94));
     private Pictures() {
     }
 }
