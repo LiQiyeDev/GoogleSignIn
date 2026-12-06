@@ -154,6 +154,7 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Passkey confirm")
+                    .alsoFrom(List.of(Way.of(Screens.CANT_USE_PASSKEY.cantUsePasskeyOk)))
                     .shot("screens/CHOOSE_SIGN_IN.png")
                     .takes(Duration.ofMillis(3500L))
                     .from(Screens.PASSKEY_DEVICE.passkeyCloseButton);
