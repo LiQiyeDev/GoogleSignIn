@@ -28,8 +28,8 @@ public final class Sdk {
     @SdkValue(SdkValue.Id.LAUNCH_TARGETS)
     public static List<Launcher> launchTargets() {
         return List
-                .of(Launcher.of("emu-app:com.google.android.gms@Waydroid#google-sign-in"),
-                        Launcher.of("emu-app:com.android.settings@Waydroid"));
+                .of(Launcher.of("emu-app:com.google.android.gms#google-sign-in"),
+                Launcher.of("emu-app:com.android.settings@Waydroid"));
     }
 
     @SdkValue(SdkValue.Id.SCREEN)
@@ -89,7 +89,7 @@ public final class Sdk {
 
     @SdkValue(SdkValue.Id.REFERENCE_DEVICE)
     public static ReferenceVersion referenceDevice() {
-        return ReferenceVersion.NONE;
+        return ReferenceVersion.ANDROID_34_V1;
     }
 
     @SdkValue(SdkValue.Id.RENDERER)

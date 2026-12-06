@@ -24,7 +24,7 @@ public class Game {
     @SdkValue(SdkValue.Id.CAPTURE)
     @Param.Shown(description = "The game's window: where the bot reads pixels from")
     public CaptureSource capture() {
-        return CaptureSource.emulator("Phone_33");
+        return CaptureSource.emulator("Waydroid");
     }
 
     @SdkValue(SdkValue.Id.GAME_ZONE)
@@ -36,7 +36,7 @@ public class Game {
     @SdkValue(SdkValue.Id.PLACE)
     @Param.Shown(description = "Where this run plays")
     public Place place() {
-        return Place.android("");
+        return Place.android("Waydroid");
     }
 
     @SdkValue(SdkValue.Id.ACCOUNT)
