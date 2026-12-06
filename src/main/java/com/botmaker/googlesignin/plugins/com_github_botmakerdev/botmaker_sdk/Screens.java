@@ -210,6 +210,7 @@ public final class Screens {
                 .never("asks for a security code from another device");
         public final Button twoStepDownArrow = Button.of(Pictures.TWO_STEP_DOWN_ARROW).free();
         public final Mark checkYourDeviceTitle = Mark.of(Pictures.CHECK_YOUR_DEVICE_TITLE).absent();
+        public final Mark checkYourPhoneNamedTitle = Mark.of(Pictures.CHECK_YOUR_PHONE_NAMED_TITLE).absent();
 
         @Override
         public Setup setup() {
