@@ -270,7 +270,7 @@ public final class Screens {
                 .of(Pictures.RESEND_IT_LINK)
                 .tried()
                 .never("sends another prompt to the user's phone");
-        public final Mark resendItGrey = Mark.of(Pictures.RESEND_IT_GREY);
+        public final Mark checkYourDeviceTitle = Mark.of(Pictures.CHECK_YOUR_DEVICE_TITLE);
 
         @Override
         public Setup setup() {
