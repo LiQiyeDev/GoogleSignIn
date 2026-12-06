@@ -111,8 +111,7 @@ public final class Pictures {
             .at(new Rect(785, 1602, 232, 90));
     public static final ImageTemplate TOO_MANY_ATTEMPTS_TITLE = new ImageTemplate("images/too_many_attempts_title.png")
             .at(new Rect(100, 742, 605, 60));
-    public static final ImageTemplate CHECK_YOUR_PHONE_NAMED_TITLE = new ImageTemplate(
-            "images/check_your_phone_named_title.png").at(new Rect(56, 1088, 246, 56));
+    public static final ImageTemplate CHECK_YOUR_PHONE_NAMED_TITLE = new ImageTemplate("images/check_your_phone_named_title.png").at(new Rect(56, 1088, 234, 56));
     private Pictures() {
     }
 }
