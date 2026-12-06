@@ -176,7 +176,6 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Choose sign in")
-                    .alsoFrom(List.of(Way.of(Screens.ENTER_PASSWORD.passwordField)))
                     .shot("screens/CHOOSE_SIGN_IN_2.png")
                     .takes(Duration.ofMillis(4000L))
                     .from(Screens.PASSKEY_CONFIRM.tryAnotherWayLink);
