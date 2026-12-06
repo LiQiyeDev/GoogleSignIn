@@ -99,7 +99,7 @@ public final class Sdk {
 
     @SdkValue(SdkValue.Id.MAPPED_ON)
     public static List<GameVersion> mappedOn() {
-        return List.of();
+        return List.of(GameVersion.of("com.google.android.gms", 264633032L, "26.46.33"));
     }
 
     @SdkValue(SdkValue.Id.GAME_UPDATES)

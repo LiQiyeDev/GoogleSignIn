@@ -139,8 +139,7 @@ public final class Pictures {
     public static final ImageTemplate SIGN_IN_STOPPED_TITLE = new ImageTemplate("images/sign_in_stopped_title.png")
             .at(new Rect(305, 252, 470, 80));
     public static final ImageTemplate SIGN_IN_WITH_EASE_TITLE = new ImageTemplate("images/sign_in_with_ease_title.png").at(new Rect(300, 322, 484, 72));
-    public static final ImageTemplate SIGN_IN_WITH_EASE_SKIP = new ImageTemplate("images/sign_in_with_ease_skip.png")
-            .at(new Rect(35, 1600, 130, 75));
+    public static final ImageTemplate SIGN_IN_WITH_EASE_SKIP = new ImageTemplate("images/sign_in_with_ease_skip.png").at(new Rect(50, 1670, 110, 60));
     public static final ImageTemplate SIGN_IN_TITLE_LEFT = new ImageTemplate("images/sign_in_title_left.png")
             .at(new Rect(55, 280, 265, 100));
     public static final ImageTemplate EMAIL_FIELD_LEFT = new ImageTemplate("images/email_field_left.png")
