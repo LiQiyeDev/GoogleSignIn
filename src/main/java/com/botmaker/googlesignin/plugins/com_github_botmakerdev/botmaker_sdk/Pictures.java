@@ -139,9 +139,6 @@ public final class Pictures {
     public static final ImageTemplate SIGN_IN_WITH_EASE_SKIP = new ImageTemplate("images/sign_in_with_ease_skip.png").at(new Rect(50, 1670, 110, 60));
     public static final ImageTemplate WHICH_DEVICE_SHEET_TITLE = new ImageTemplate(
             "images/which_device_sheet_title.png").at(new Rect(150, 1080, 780, 130));
-    public static final ImageTemplate WHICH_DEVICE_SHEET_CLOSE = new ImageTemplate(
-            "images/which_device_sheet_close.png").at(new Rect(955, 930, 105, 105));
-
     private Pictures() {
     }
 }
