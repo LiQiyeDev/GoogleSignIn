@@ -136,7 +136,6 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Passkey device")
-                    .variants(List.of(ScreenVariant.named("Sheet").markers(List.of(Pictures.WHICH_DEVICE_SHEET_TITLE))))
                     .back(Screens.PASSKEY_DEVICE.passkeyCloseButton)
                     .shot("screens/PASSKEY_DEVICE.png")
                     .takes(Duration.ofMillis(3300L))
