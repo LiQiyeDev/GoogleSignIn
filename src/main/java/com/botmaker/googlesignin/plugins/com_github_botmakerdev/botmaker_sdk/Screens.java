@@ -45,8 +45,6 @@ public final class Screens {
                 .free()
                 .submitting()
                 .typesParameter(GoogleAccount::login);
-        public final TextField emailFieldLeft = TextField.of(Pictures.EMAIL_FIELD_LEFT).clearing().free().submitting()
-                .typesParameter(GoogleAccount::login);
         @Override
         public Setup setup() {
             return Setup
