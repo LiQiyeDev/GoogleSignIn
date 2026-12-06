@@ -302,6 +302,7 @@ public final class Screens {
             return Setup
                     .named("Google services")
                     .shot("screens/GOOGLE_SERVICES.png")
+                    .takes(Duration.ofMillis(8000L))
                     .from(Screens.GOOGLE_TERMS.iAgreeButton);
         }
     }
