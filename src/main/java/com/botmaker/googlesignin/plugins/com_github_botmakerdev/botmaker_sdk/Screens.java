@@ -263,10 +263,7 @@ public final class Screens {
                 .of(Pictures.TWO_STEP_DOWN_ARROW_CHECK_YOUR_PHONE)
                 .tried()
                 .free();
-        public final Button resendItLink = Button
-                .of(Pictures.RESEND_IT_LINK)
-                .tried()
-                .never("sends another prompt to the user's phone");
+        public final Button resendItLink = Button.of(Pictures.RESEND_IT_LINK);
         public final Mark checkYourDeviceTitle = Mark.of(Pictures.CHECK_YOUR_DEVICE_TITLE);
 
         @Override
