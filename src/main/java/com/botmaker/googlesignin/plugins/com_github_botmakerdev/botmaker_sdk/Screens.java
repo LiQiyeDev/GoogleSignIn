@@ -20,6 +20,7 @@ import com.botmaker.sdk.api.signin.Accounts;
 import java.util.List;
 import com.botmaker.sdk.api.screens.Way;
 import com.botmaker.sdk.api.screens.ScreenVariant;
+import com.botmaker.sdk.api.screens.Resend;
 
 /**
  * Google's sign-in pages, one class and one constant each, told by what every look of the page shows: a field
@@ -37,8 +38,13 @@ public final class Screens {
         public final Mark signInTitle = Mark.of(Pictures.SIGN_IN_TITLE);
         public final Mark accountNotFoundError = Mark.of(Pictures.ACCOUNT_NOT_FOUND_ERROR).absent();
         public final Mark alreadyOnDeviceError = Mark.of(Pictures.ALREADY_ON_DEVICE_ERROR).absent();
-        public final TextField emailField = TextField.beside(Pictures.SIGN_IN_TITLE, 0.0, 7.6).clearing().free().submitting()
+        public final TextField emailField = TextField
+                .beside(Pictures.SIGN_IN_TITLE, 0.0, 7.6)
+                .clearing()
+                .free()
+                .submitting()
                 .typesParameter(GoogleAccount::login);
+
         @Override
         public Setup setup() {
             return Setup
@@ -130,6 +136,7 @@ public final class Screens {
     public static final class PasskeyDevice extends Screen {
         public final Mark whichDeviceTitle = Mark.of(Pictures.WHICH_DEVICE_TITLE);
         public final Button passkeyCloseButton = Button.of(Pictures.PASSKEY_CLOSE_BUTTON).free();
+
         @Override
         public Setup setup() {
             return Setup
@@ -238,7 +245,10 @@ public final class Screens {
         public final Button listSmsCodeChoice = Button
                 .of(Pictures.LIST_SMS_CODE_CHOICE)
                 .never("sends a code by SMS, rates apply");
-        public final Button listBackupCodeChoice = Button.of(Pictures.LIST_BACKUP_CODE_CHOICE).marking().never("spends one of the account's backup codes");
+        public final Button listBackupCodeChoice = Button
+                .of(Pictures.LIST_BACKUP_CODE_CHOICE)
+                .marking()
+                .never("spends one of the account's backup codes");
         public final Button listOtherWayChoice = Button
                 .of(Pictures.LIST_OTHER_WAY_CHOICE)
                 .never("leads to account recovery");
@@ -278,6 +288,7 @@ public final class Screens {
                     .alsoFrom(List.of(Way.of(Screens.ENTER_PASSWORD.passwordField)))
                     .loads(Duration.ofMillis(120000L))
                     .needsYou(NeedsYou.ELSEWHERE)
+                    .resends(Resend.of(Screens.CHECK_YOUR_PHONE.resendItLink, Duration.ofMillis(45000L), 2))
                     .says("Tap Yes on the notification on your phone")
                     .shot("screens/CHECK_YOUR_PHONE_2.png")
                     .takes(Duration.ofMillis(7800L))
