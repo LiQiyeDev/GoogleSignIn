@@ -36,7 +36,6 @@ public final class Screens {
     public static final class GoogleSignIn extends Screen {
         public final Mark signInTitle = Mark.of(Pictures.SIGN_IN_TITLE);
         public final Mark accountNotFoundError = Mark.of(Pictures.ACCOUNT_NOT_FOUND_ERROR).absent();
-        public final Mark accountNotFoundErrorLow = Mark.of(Pictures.ACCOUNT_NOT_FOUND_ERROR_LOW).absent();
         public final Mark alreadyOnDeviceError = Mark.of(Pictures.ALREADY_ON_DEVICE_ERROR).absent();
         public final TextField emailField = TextField.beside(Pictures.SIGN_IN_TITLE, 0.0, 7.6).clearing().free().submitting()
                 .typesParameter(GoogleAccount::login);
@@ -315,10 +314,6 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Account not found")
-                    .variants(List
-                            .of(ScreenVariant
-                                    .named("Keyboard hidden")
-                                    .markers(List.of(Pictures.ACCOUNT_NOT_FOUND_ERROR_LOW))))
                     .refuses(Refusal.NO_SUCH_ACCOUNT)
                     .shot("screens/ACCOUNT_NOT_FOUND.png")
                     .after(Screens.GOOGLE_SIGN_IN);
