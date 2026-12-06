@@ -21,6 +21,9 @@ import java.util.List;
 import com.botmaker.sdk.api.screens.Way;
 import com.botmaker.sdk.api.screens.ScreenVariant;
 import com.botmaker.sdk.api.screens.Resend;
+import com.botmaker.sdk.api.screens.Scrolling;
+import com.botmaker.sdk.api.screens.Area;
+import com.botmaker.sdk.api.screens.Scroll;
 
 /**
  * Google's sign-in pages, one class and one constant each, told by what every look of the page shows: a field
@@ -275,6 +278,8 @@ public final class Screens {
                 .free();
         public final Button resendItLink = Button.of(Pictures.RESEND_IT_LINK);
         public final Mark checkYourDeviceTitle = Mark.of(Pictures.CHECK_YOUR_DEVICE_TITLE);
+        public final Scrolling resendItLinkArea = Scrolling.of(Area.ofFrame(0.0, 0.0, 1.0, 1.0), Scroll.wheel(-5))
+                .holding(List.of(Pictures.RESEND_IT_LINK, Pictures.TRY_ANOTHER_WAY_LINK));
 
         @Override
         public Setup setup() {
