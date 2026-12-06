@@ -281,6 +281,7 @@ public final class Screens {
                                     .named("Phone named")
                                     .markers(List.of(Pictures.CHECK_YOUR_PHONE_NAMED_TITLE))
                                     .standalone()))
+                    .alsoFrom(List.of(Way.of(Screens.ENTER_PASSWORD.passwordField)))
                     .loads(Duration.ofMillis(120000L))
                     .needsYou(NeedsYou.ELSEWHERE)
                     .says("Tap Yes on the notification on your phone")
