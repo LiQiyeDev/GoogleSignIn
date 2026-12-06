@@ -315,6 +315,7 @@ public final class Screens {
                 .occasional();
         public final Do acceptServices = Do.press(servicesAcceptButton).serves(Goals.SIGNED_IN).onSight();
         public final Do moreServices = Do.press(servicesMoreButton).serves(Goals.SIGNED_IN).onSight();
+        public final Hotkey keyEsc = Hotkey.of(Key.ESCAPE);
 
         @Override
         public Setup setup() {
@@ -435,6 +436,15 @@ public final class Screens {
     }
 
     public static final TooManyAttempts TOO_MANY_ATTEMPTS = new TooManyAttempts();
+
+    public static final class AccountAdded extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup.named("Account added").from(Screens.GOOGLE_SERVICES.keyEsc);
+        }
+    }
+
+    public static final AccountAdded ACCOUNT_ADDED = new AccountAdded();
 
     private Screens() {
     }
