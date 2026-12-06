@@ -97,8 +97,7 @@ public final class Pictures {
             .at(new Rect(60, 1380, 168, 50));
     public static final ImageTemplate RESEND_IT_GREY = new ImageTemplate("images/resend_it_grey.png")
             .at(new Rect(56, 1484, 184, 50));
-    public static final ImageTemplate GOOGLE_SERVICES_TITLE = new ImageTemplate("images/google_services_title.png")
-            .at(new Rect(312, 284, 460, 72));
+    public static final ImageTemplate GOOGLE_SERVICES_TITLE = new ImageTemplate("images/google_services_title.png").at(new Rect(60, 346, 456, 68));
     public static final ImageTemplate SERVICES_MORE_BUTTON = new ImageTemplate("images/services_more_button.png")
             .at(new Rect(804, 1650, 214, 96));
     public static final ImageTemplate SERVICES_ACCEPT_BUTTON = new ImageTemplate("images/services_accept_button.png")
