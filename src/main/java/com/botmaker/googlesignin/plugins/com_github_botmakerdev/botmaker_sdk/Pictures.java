@@ -71,8 +71,7 @@ public final class Pictures {
     public static final ImageTemplate CHOOSE_HOW_HEADING = new ImageTemplate("images/choose_how_heading.png").at(new Rect(58, 616, 646, 56));
     public static final ImageTemplate PASSWORD_CHOICE = new ImageTemplate("images/password_choice.png")
             .at(new Rect(68, 826, 436, 62));
-    public static final ImageTemplate PASSKEY_CHOICE = new ImageTemplate("images/passkey_choice.png")
-            .at(new Rect(66, 686, 392, 54));
+    public static final ImageTemplate PASSKEY_CHOICE = new ImageTemplate("images/passkey_choice.png").at(new Rect(60, 740, 400, 64));
     public static final ImageTemplate OTHER_WAY_CHOICE = new ImageTemplate("images/other_way_choice.png")
             .at(new Rect(64, 978, 368, 56));
     public static final ImageTemplate NOT_SIGNED_IN_TITLE = new ImageTemplate("images/not_signed_in_title.png")
