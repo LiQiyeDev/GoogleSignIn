@@ -46,7 +46,6 @@ public final class Screens {
             return Setup
                     .named("Google sign in")
                     .variants(List.of(ScreenVariant.named("Left title")))
-                    .at(new Point(1164, 81))
                     .shot("screens/GOOGLE_SIGN_IN.png");
         }
     }
@@ -72,7 +71,6 @@ public final class Screens {
             return Setup
                     .named("Enter password")
                     .alsoFrom(List.of(Way.of(Screens.CHOOSE_SIGN_IN.passwordChoice)))
-                    .at(new Point(395, 556))
                     .shot("screens/WELCOME.png")
                     .takes(Duration.ofMillis(5100L))
                     .from(Screens.GOOGLE_SIGN_IN.emailField);
@@ -92,7 +90,6 @@ public final class Screens {
             return Setup
                     .named("Google terms")
                     .alsoFrom(List.of(Way.onItsOwn(Screens.CHECK_YOUR_PHONE)))
-                    .at(new Point(223, 1163))
                     .shot("screens/AFTER_PASSWORD.png")
                     .from(Screens.ENTER_PASSWORD.passwordField);
         }
@@ -107,11 +104,7 @@ public final class Screens {
 
         @Override
         public Setup setup() {
-            return Setup
-                    .named("Home address")
-                    .at(new Point(83, 1704))
-                    .shot("screens/HOME_ADDRESS.png")
-                    .from(Screens.GOOGLE_TERMS.iAgreeButton);
+            return Setup.named("Home address").shot("screens/HOME_ADDRESS.png").from(Screens.GOOGLE_TERMS.iAgreeButton);
         }
     }
 
@@ -128,7 +121,6 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Passkey screen lock")
-                    .at(new Point(1199, 622))
                     .shot("screens/EMAIL_FIELD.png")
                     .takes(Duration.ofMillis(4200L))
                     .from(Screens.GOOGLE_SIGN_IN.emailField);
@@ -144,7 +136,6 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Passkey device")
-                    .at(new Point(1199, 1163))
                     .back(Screens.PASSKEY_DEVICE.passkeyCloseButton)
                     .shot("screens/PASSKEY_DEVICE.png")
                     .takes(Duration.ofMillis(3300L))
@@ -165,7 +156,6 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Passkey confirm")
-                    .at(new Point(1199, 1704))
                     .shot("screens/CHOOSE_SIGN_IN.png")
                     .takes(Duration.ofMillis(3500L))
                     .from(Screens.PASSKEY_DEVICE.passkeyCloseButton);
@@ -186,7 +176,6 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Choose sign in")
-                    .at(new Point(1199, 2245))
                     .shot("screens/CHOOSE_SIGN_IN_2.png")
                     .takes(Duration.ofMillis(4000L))
                     .from(Screens.PASSKEY_CONFIRM.tryAnotherWayLink);
@@ -203,7 +192,6 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Session ended")
-                    .at(new Point(1645, 1353))
                     .back(Screens.SESSION_ENDED.tryAgainButton)
                     .popup()
                     .shot("screens/SESSION_ENDED.png");
@@ -227,7 +215,6 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Two step choice")
-                    .at(new Point(641, 1163))
                     .shot("screens/CHECK_YOUR_PHONE.png")
                     .takes(Duration.ofMillis(5500L))
                     .from(Screens.ENTER_PASSWORD.passwordField);
@@ -262,7 +249,6 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Two step list")
-                    .at(new Point(641, 1704))
                     .shot("screens/TWO_STEP_DOWN_ARROW.png")
                     .takes(Duration.ofMillis(3500L))
                     .from(Screens.TWO_STEP_CHOICE.twoStepDownArrow);
@@ -289,7 +275,6 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Check your phone")
-                    .at(new Point(641, 2245))
                     .loads(Duration.ofMillis(120000L))
                     .needsYou(NeedsYou.ELSEWHERE)
                     .says("Tap Yes on the notification on your phone")
@@ -316,7 +301,6 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Google services")
-                    .at(new Point(362, 1704))
                     .shot("screens/GOOGLE_SERVICES.png")
                     .from(Screens.GOOGLE_TERMS.iAgreeButton);
         }
@@ -335,7 +319,6 @@ public final class Screens {
                             .of(ScreenVariant
                                     .named("Keyboard hidden")
                                     .markers(List.of(Pictures.ACCOUNT_NOT_FOUND_ERROR_LOW))))
-                    .at(new Point(1478, 622))
                     .refuses(Refusal.NO_SUCH_ACCOUNT)
                     .shot("screens/ACCOUNT_NOT_FOUND.png")
                     .after(Screens.GOOGLE_SIGN_IN);
@@ -355,7 +338,6 @@ public final class Screens {
                             .of(ScreenVariant
                                     .named("Keyboard hidden")
                                     .markers(List.of(Pictures.ALREADY_ON_DEVICE_ERROR_LOW))))
-                    .at(new Point(1757, 622))
                     .shot("screens/ALREADY_ON_DEVICE.png")
                     .after(Screens.GOOGLE_SIGN_IN);
         }
@@ -370,7 +352,6 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Wrong password")
-                    .at(new Point(920, 1163))
                     .refuses(Refusal.WRONG_PASSWORD)
                     .shot("screens/WRONG_PASSWORD.png")
                     .after(Screens.ENTER_PASSWORD);
@@ -386,7 +367,6 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Sign-in stopped")
-                    .at(new Point(641, 2786))
                     .refuses(Refusal.REFUSED)
                     .shot("screens/SIGN_IN_STOPPED.png")
                     .after(Screens.CHECK_YOUR_PHONE);
@@ -403,7 +383,6 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Sign in with ease")
-                    .at(new Point(1645, 1996))
                     .back(Screens.SIGN_IN_WITH_EASE.signInWithEaseSkip)
                     .popup()
                     .shot("screens/SIGN_IN_WITH_EASE.png");
