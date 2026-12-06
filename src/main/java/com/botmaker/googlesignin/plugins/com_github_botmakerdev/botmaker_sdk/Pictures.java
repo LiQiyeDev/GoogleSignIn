@@ -91,7 +91,7 @@ public final class Pictures {
     public static final ImageTemplate CHECK_YOUR_DEVICE_TITLE = new ImageTemplate("images/check_your_device_title.png").at(new Rect(55, 1222, 385, 52));
     public static final ImageTemplate TWO_STEP_DOWN_ARROW_CHECK_YOUR_PHONE = new ImageTemplate(
             "images/two_step_down_arrow_check_your_phone.png").at(new Rect(492, 1451, 96, 80));
-    public static final ImageTemplate RESEND_IT_LINK = new ImageTemplate("images/resend_it_link.png").at(new Rect(52, 1442, 186, 52));
+    public static final ImageTemplate RESEND_IT_LINK = new ImageTemplate("images/resend_it_link.png").at(new Rect(52, 1630, 186, 52));
     public static final ImageTemplate RESEND_IT_GREY = new ImageTemplate("images/resend_it_grey.png")
             .at(new Rect(56, 1484, 184, 50));
     public static final ImageTemplate GOOGLE_SERVICES_TITLE = new ImageTemplate("images/google_services_title.png").at(new Rect(60, 346, 456, 68));
