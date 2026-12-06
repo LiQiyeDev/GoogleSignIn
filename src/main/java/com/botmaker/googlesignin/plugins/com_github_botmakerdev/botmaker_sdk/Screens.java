@@ -388,6 +388,11 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Cant use passkey")
+                    .allCut()
+                    .notes("""
+                            Play services 23.18.18 shows this sheet after the email when the account prefers a passkey and the device has no screen lock.
+                            OK leads to Passkey confirm, whose Try another way reaches the password.\
+                            """)
                     .shot("screens/CANT_USE_PASSKEY.png")
                     .from(Screens.GOOGLE_SIGN_IN.emailField);
         }
