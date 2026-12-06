@@ -89,8 +89,7 @@ public final class Pictures {
     public static final ImageTemplate LIST_OFFLINE_CODE_CHOICE = new ImageTemplate("images/list_offline_code_choice.png").at(new Rect(60, 1066, 880, 106));
     public static final ImageTemplate LIST_SMS_CODE_CHOICE = new ImageTemplate("images/list_sms_code_choice.png").at(new Rect(60, 1258, 710, 62));
     public static final ImageTemplate LIST_BACKUP_CODE_CHOICE = new ImageTemplate("images/list_backup_code_choice.png").at(new Rect(60, 1494, 740, 62));
-    public static final ImageTemplate LIST_OTHER_WAY_CHOICE = new ImageTemplate("images/list_other_way_choice.png")
-            .at(new Rect(166, 1646, 266, 52));
+    public static final ImageTemplate LIST_OTHER_WAY_CHOICE = new ImageTemplate("images/list_other_way_choice.png").at(new Rect(60, 1644, 380, 62));
     public static final ImageTemplate CHECK_YOUR_DEVICE_TITLE = new ImageTemplate("images/check_your_device_title.png")
             .at(new Rect(60, 1134, 374, 50));
     public static final ImageTemplate TWO_STEP_DOWN_ARROW_CHECK_YOUR_PHONE = new ImageTemplate(
