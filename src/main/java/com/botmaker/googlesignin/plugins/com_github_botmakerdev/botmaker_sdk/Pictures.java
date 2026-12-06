@@ -87,8 +87,7 @@ public final class Pictures {
     public static final ImageTemplate LIST_PASSKEY_CHOICE = new ImageTemplate("images/list_passkey_choice.png").at(new Rect(60, 526, 400, 64));
     public static final ImageTemplate LIST_SECURITY_CODE_CHOICE = new ImageTemplate("images/list_security_code_choice.png").at(new Rect(60, 676, 590, 62));
     public static final ImageTemplate LIST_OFFLINE_CODE_CHOICE = new ImageTemplate("images/list_offline_code_choice.png").at(new Rect(60, 1066, 880, 106));
-    public static final ImageTemplate LIST_SMS_CODE_CHOICE = new ImageTemplate("images/list_sms_code_choice.png")
-            .at(new Rect(166, 1262, 370, 52));
+    public static final ImageTemplate LIST_SMS_CODE_CHOICE = new ImageTemplate("images/list_sms_code_choice.png").at(new Rect(60, 1258, 710, 62));
     public static final ImageTemplate LIST_BACKUP_CODE_CHOICE = new ImageTemplate("images/list_backup_code_choice.png")
             .at(new Rect(166, 1496, 632, 54));
     public static final ImageTemplate LIST_OTHER_WAY_CHOICE = new ImageTemplate("images/list_other_way_choice.png")
