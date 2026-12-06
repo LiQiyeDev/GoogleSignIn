@@ -72,8 +72,7 @@ public final class Pictures {
     public static final ImageTemplate PASSWORD_CHOICE = new ImageTemplate("images/password_choice.png").at(new Rect(60, 890, 450, 64));
     public static final ImageTemplate PASSKEY_CHOICE = new ImageTemplate("images/passkey_choice.png").at(new Rect(60, 740, 400, 64));
     public static final ImageTemplate OTHER_WAY_CHOICE = new ImageTemplate("images/other_way_choice.png").at(new Rect(60, 1040, 380, 64));
-    public static final ImageTemplate NOT_SIGNED_IN_TITLE = new ImageTemplate("images/not_signed_in_title.png")
-            .at(new Rect(260, 262, 560, 72));
+    public static final ImageTemplate NOT_SIGNED_IN_TITLE = new ImageTemplate("images/not_signed_in_title.png").at(new Rect(262, 326, 558, 72));
     public static final ImageTemplate TRY_AGAIN_BUTTON = new ImageTemplate("images/try_again_button.png")
             .at(new Rect(804, 1654, 210, 90));
     public static final ImageTemplate TWO_STEP_TITLE = new ImageTemplate("images/two_step_title.png").at(new Rect(272, 320, 536, 70));
