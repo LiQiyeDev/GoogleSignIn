@@ -68,8 +68,7 @@ public final class Pictures {
     public static final ImageTemplate PASSKEY_CONFIRM_HEADING = new ImageTemplate("images/passkey_confirm_heading.png").at(new Rect(92, 322, 900, 150));
     public static final ImageTemplate TRY_ANOTHER_WAY_LINK = new ImageTemplate("images/try_another_way_link.png").at(new Rect(56, 1670, 346, 60));
     public static final ImageTemplate PASSKEY_CONTINUE_BUTTON = new ImageTemplate("images/passkey_continue_button.png").at(new Rect(772, 1650, 248, 100));
-    public static final ImageTemplate CHOOSE_HOW_HEADING = new ImageTemplate("images/choose_how_heading.png")
-            .at(new Rect(62, 560, 638, 48));
+    public static final ImageTemplate CHOOSE_HOW_HEADING = new ImageTemplate("images/choose_how_heading.png").at(new Rect(58, 616, 646, 56));
     public static final ImageTemplate PASSWORD_CHOICE = new ImageTemplate("images/password_choice.png")
             .at(new Rect(68, 826, 436, 62));
     public static final ImageTemplate PASSKEY_CHOICE = new ImageTemplate("images/passkey_choice.png")
