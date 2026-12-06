@@ -409,8 +409,9 @@ public final class Screens {
             return Setup
                     .named("Too many attempts")
                     .needsYou(NeedsYou.ELSEWHERE)
-                    .says(
-                            "Google locked this account's phone prompt after too many tries. Try again in a few hours, or use another account.")
+                    .refuses(Refusal.REFUSED)
+                    .rests(Duration.ofMillis(10800000L))
+                    .says("Google locked this account's phone prompt after too many tries. Try again in a few hours, or use another account.")
                     .shot("screens/TOO_MANY_ATTEMPTS.png")
                     .from(Screens.TWO_STEP_LIST.listTapYesChoice);
         }
