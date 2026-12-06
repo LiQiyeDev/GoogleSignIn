@@ -443,7 +443,11 @@ public final class Screens {
 
         @Override
         public Setup setup() {
-            return Setup.named("Account added").shot("screens/ACCOUNT_ADDED.png").from(Screens.GOOGLE_SERVICES.keyEsc);
+            return Setup
+                    .named("Account added")
+                    .back(Screens.ACCOUNT_ADDED.accountAddedNext)
+                    .shot("screens/ACCOUNT_ADDED.png")
+                    .from(Screens.GOOGLE_SERVICES.keyEsc);
         }
     }
 
