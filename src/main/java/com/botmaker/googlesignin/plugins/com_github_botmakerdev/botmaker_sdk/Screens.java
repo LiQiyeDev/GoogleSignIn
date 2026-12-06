@@ -275,6 +275,11 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Check your phone")
+                    .variants(List
+                            .of(
+                                    ScreenVariant
+                                            .named("Phone named")
+                                            .markers(List.of(Pictures.CHECK_YOUR_PHONE_NAMED_TITLE))))
                     .loads(Duration.ofMillis(120000L))
                     .needsYou(NeedsYou.ELSEWHERE)
                     .says("Tap Yes on the notification on your phone")
