@@ -24,7 +24,7 @@ public class Game {
     @SdkValue(SdkValue.Id.CAPTURE)
     @Param.Shown(description = "The game's window: where the bot reads pixels from")
     public CaptureSource capture() {
-        return CaptureSource.emulator("BotMaker_android-34_v1 (2)");
+        return CaptureSource.emulator("BotMaker_android-34_v1");
     }
 
     @SdkValue(SdkValue.Id.GAME_ZONE)
