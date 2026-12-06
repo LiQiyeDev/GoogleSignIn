@@ -107,6 +107,10 @@ public final class Pictures {
             .at(new Rect(305, 252, 470, 80));
     public static final ImageTemplate SIGN_IN_WITH_EASE_TITLE = new ImageTemplate("images/sign_in_with_ease_title.png").at(new Rect(300, 322, 484, 72));
     public static final ImageTemplate SIGN_IN_WITH_EASE_SKIP = new ImageTemplate("images/sign_in_with_ease_skip.png").at(new Rect(50, 1670, 110, 60));
+    public static final ImageTemplate CANT_USE_PASSKEY_TITLE = new ImageTemplate("images/cant_use_passkey_title.png")
+            .at(new Rect(300, 1365, 480, 72));
+    public static final ImageTemplate CANT_USE_PASSKEY_OK = new ImageTemplate("images/cant_use_passkey_ok.png")
+            .at(new Rect(785, 1602, 232, 90));
     private Pictures() {
     }
 }

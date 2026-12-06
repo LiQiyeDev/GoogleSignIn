@@ -380,9 +380,15 @@ public final class Screens {
     public static final SignInWithEase SIGN_IN_WITH_EASE = new SignInWithEase();
 
     public static final class CantUsePasskey extends Screen {
+        public final Mark cantUsePasskeyTitle = Mark.of(Pictures.CANT_USE_PASSKEY_TITLE);
+        public final Button cantUsePasskeyOk = Button.of(Pictures.CANT_USE_PASSKEY_OK).free();
+
         @Override
         public Setup setup() {
-            return Setup.named("Cant use passkey").from(Screens.GOOGLE_SIGN_IN.emailField);
+            return Setup
+                    .named("Cant use passkey")
+                    .shot("screens/CANT_USE_PASSKEY.png")
+                    .from(Screens.GOOGLE_SIGN_IN.emailField);
         }
     }
 
