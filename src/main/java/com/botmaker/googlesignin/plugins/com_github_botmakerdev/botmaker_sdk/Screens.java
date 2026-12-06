@@ -51,11 +51,7 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Google sign in")
-                    .variants(List
-                            .of(ScreenVariant
-                                    .named("Left title")
-                                    .markers(List.of(Pictures.SIGN_IN_TITLE_LEFT))
-                                    .inputs(List.of(Screens.GOOGLE_SIGN_IN.emailFieldLeft))))
+                    .variants(List.of(ScreenVariant.named("Left title").markers(List.of(Pictures.SIGN_IN_TITLE_LEFT))))
                     .shot("screens/GOOGLE_SIGN_IN.png");
         }
     }
