@@ -100,8 +100,7 @@ public final class Pictures {
     public static final ImageTemplate GOOGLE_SERVICES_TITLE = new ImageTemplate("images/google_services_title.png").at(new Rect(60, 346, 456, 68));
     public static final ImageTemplate SERVICES_MORE_BUTTON = new ImageTemplate("images/services_more_button.png").at(new Rect(806, 1652, 212, 94));
     public static final ImageTemplate SERVICES_ACCEPT_BUTTON = new ImageTemplate("images/services_accept_button.png").at(new Rect(806, 1652, 212, 94));
-    public static final ImageTemplate ACCOUNT_NOT_FOUND_ERROR = new ImageTemplate("images/account_not_found_error.png")
-            .at(new Rect(70, 500, 435, 48));
+    public static final ImageTemplate ACCOUNT_NOT_FOUND_ERROR = new ImageTemplate("images/account_not_found_error.png").at(new Rect(62, 910, 424, 44));
     public static final ImageTemplate ACCOUNT_NOT_FOUND_ERROR_LOW = new ImageTemplate(
             "images/account_not_found_error_low.png").at(new Rect(70, 843, 435, 48));
     public static final ImageTemplate ALREADY_ON_DEVICE_ERROR = new ImageTemplate("images/already_on_device_error.png").at(new Rect(62, 910, 660, 44));
