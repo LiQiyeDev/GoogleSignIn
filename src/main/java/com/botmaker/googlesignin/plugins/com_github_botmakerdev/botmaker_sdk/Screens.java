@@ -281,10 +281,12 @@ public final class Screens {
             return Setup
                     .named("Check your phone")
                     .variants(List
-                            .of(ScreenVariant
-                                    .named("Phone named")
-                                    .markers(List.of(Pictures.CHECK_YOUR_PHONE_NAMED_TITLE))
-                                    .standalone()))
+                            .of(
+                                    ScreenVariant
+                                            .named("Phone named")
+                                            .markers(List.of(Pictures.CHECK_YOUR_PHONE_NAMED_TITLE))
+                                            .standalone()
+                                            .shot("screens/CHECK_YOUR_PHONE@phone-named.png")))
                     .alsoFrom(List.of(Way.of(Screens.ENTER_PASSWORD.passwordField)))
                     .loads(Duration.ofMillis(120000L))
                     .needsYou(NeedsYou.ELSEWHERE)
