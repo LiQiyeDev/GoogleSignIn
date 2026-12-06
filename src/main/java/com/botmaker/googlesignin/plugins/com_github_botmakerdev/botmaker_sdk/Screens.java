@@ -39,11 +39,7 @@ public final class Screens {
         public final Mark accountNotFoundErrorLow = Mark.of(Pictures.ACCOUNT_NOT_FOUND_ERROR_LOW).absent();
         public final Mark alreadyOnDeviceError = Mark.of(Pictures.ALREADY_ON_DEVICE_ERROR).absent();
         public final Mark alreadyOnDeviceErrorLow = Mark.of(Pictures.ALREADY_ON_DEVICE_ERROR_LOW).absent();
-        public final TextField emailField = TextField
-                .beside(Pictures.SIGN_IN_TITLE, 0.0, 7.6)
-                .clearing()
-                .free()
-                .submitting()
+        public final TextField emailField = TextField.beside(Pictures.SIGN_IN_TITLE, 0.0, 7.6).clearing().free().submitting().tried()
                 .typesParameter(GoogleAccount::login);
         @Override
         public Setup setup() {
