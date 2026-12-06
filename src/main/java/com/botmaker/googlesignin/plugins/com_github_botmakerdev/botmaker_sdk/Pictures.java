@@ -51,7 +51,7 @@ public final class Pictures {
             .at(new Rect(225, 878, 630, 65));
     public static final ImageTemplate TRY_ANOTHER_WAY_BUT = new ImageTemplate("images/try_another_way_but.png")
             .at(new Rect(225, 942, 630, 66));
-    public static final ImageTemplate SIGN_IN_TITLE = new ImageTemplate("images/sign_in_title.png").at(new Rect(440, 264, 200, 62));
+    public static final ImageTemplate SIGN_IN_TITLE = new ImageTemplate("images/sign_in_title.png").at(new Rect(436, 320, 208, 72));
     public static final ImageTemplate SHOW_PASSWORD = new ImageTemplate("images/show_password.png").at(new Rect(68, 744, 362, 52));
     public static final ImageTemplate GOOGLE_LOGO = new ImageTemplate("images/google_logo.png")
             .at(new Rect(434, 214, 214, 78));
