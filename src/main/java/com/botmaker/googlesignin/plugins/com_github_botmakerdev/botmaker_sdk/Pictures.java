@@ -111,6 +111,8 @@ public final class Pictures {
             .at(new Rect(300, 1365, 480, 72));
     public static final ImageTemplate CANT_USE_PASSKEY_OK = new ImageTemplate("images/cant_use_passkey_ok.png")
             .at(new Rect(785, 1602, 232, 90));
+    public static final ImageTemplate TOO_MANY_ATTEMPTS_TITLE = new ImageTemplate("images/too_many_attempts_title.png")
+            .at(new Rect(100, 742, 605, 60));
     private Pictures() {
     }
 }

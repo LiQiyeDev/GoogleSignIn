@@ -401,9 +401,14 @@ public final class Screens {
     public static final CantUsePasskey CANT_USE_PASSKEY = new CantUsePasskey();
 
     public static final class TooManyAttempts extends Screen {
+        public final Mark tooManyAttemptsTitle = Mark.of(Pictures.TOO_MANY_ATTEMPTS_TITLE);
+
         @Override
         public Setup setup() {
-            return Setup.named("Too many attempts").from(Screens.TWO_STEP_LIST.listTapYesChoice);
+            return Setup
+                    .named("Too many attempts")
+                    .shot("screens/TOO_MANY_ATTEMPTS.png")
+                    .from(Screens.TWO_STEP_LIST.listTapYesChoice);
         }
     }
 
