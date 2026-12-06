@@ -443,11 +443,10 @@ public final class Screens {
 
         @Override
         public Setup setup() {
-            return Setup
-                    .named("Account added")
-                    .back(Screens.ACCOUNT_ADDED.accountAddedNext)
-                    .shot("screens/ACCOUNT_ADDED.png")
-                    .from(Screens.GOOGLE_SERVICES.keyEsc);
+            return Setup.named("Account added").allCut().back(Screens.ACCOUNT_ADDED.accountAddedNext).notes("""
+                    Back on Google services shows this page: the account is already added.
+                    NEXT returns to Google services.\
+                    """).shot("screens/ACCOUNT_ADDED.png").from(Screens.GOOGLE_SERVICES.keyEsc);
         }
     }
 
