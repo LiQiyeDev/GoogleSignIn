@@ -276,7 +276,7 @@ public final class Screens {
                 .of(Pictures.TWO_STEP_DOWN_ARROW_CHECK_YOUR_PHONE)
                 .tried()
                 .free();
-        public final Button resendItLink = Button.of(Pictures.RESEND_IT_LINK);
+        public final Button resendItLink = Button.of(Pictures.RESEND_IT_LINK).tried();
         public final Mark checkYourDeviceTitle = Mark.of(Pictures.CHECK_YOUR_DEVICE_TITLE);
         public final Scrolling resendItLinkArea = Scrolling.of(Area.ofFrame(0.058, 0.033, 0.865, 0.853), Scroll.wheel(-5).most(30))
                 .content("screens/CHECK_YOUR_PHONE@resendItLinkArea.png").tall(1.11).tried()
