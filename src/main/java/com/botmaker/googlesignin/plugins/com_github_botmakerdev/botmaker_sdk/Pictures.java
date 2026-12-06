@@ -104,8 +104,7 @@ public final class Pictures {
             .at(new Rect(70, 500, 435, 48));
     public static final ImageTemplate ACCOUNT_NOT_FOUND_ERROR_LOW = new ImageTemplate(
             "images/account_not_found_error_low.png").at(new Rect(70, 843, 435, 48));
-    public static final ImageTemplate ALREADY_ON_DEVICE_ERROR = new ImageTemplate("images/already_on_device_error.png")
-            .at(new Rect(70, 500, 650, 48));
+    public static final ImageTemplate ALREADY_ON_DEVICE_ERROR = new ImageTemplate("images/already_on_device_error.png").at(new Rect(62, 910, 660, 44));
     public static final ImageTemplate ALREADY_ON_DEVICE_ERROR_LOW = new ImageTemplate(
             "images/already_on_device_error_low.png").at(new Rect(70, 843, 650, 48));
     public static final ImageTemplate WRONG_PASSWORD_ERROR = new ImageTemplate("images/wrong_password_error.png")
