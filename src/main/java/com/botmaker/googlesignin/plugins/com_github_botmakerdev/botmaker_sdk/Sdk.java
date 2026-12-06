@@ -8,6 +8,10 @@ import com.botmaker.sdk.api.geometry.Size;
 import com.botmaker.sdk.api.screens.Shades;
 import com.botmaker.sdk.api.bot.GameVm;
 import com.botmaker.sdk.api.bot.Rotation;
+import com.botmaker.sdk.api.bot.ReferenceVersion;
+import com.botmaker.sdk.api.bot.Renderer;
+import com.botmaker.sdk.api.bot.GameVersion;
+import com.botmaker.sdk.api.bot.GameUpdates;
 
 /** The BotMaker SDK's values for this bot, each an {@code @SdkValue} the SDK reads off this class. */
 public final class Sdk {
@@ -81,6 +85,26 @@ public final class Sdk {
     @SdkValue(SdkValue.Id.CLOCK_24H)
     public static Boolean clock24h() {
         return false;
+    }
+
+    @SdkValue(SdkValue.Id.REFERENCE_DEVICE)
+    public static ReferenceVersion referenceDevice() {
+        return ReferenceVersion.NONE;
+    }
+
+    @SdkValue(SdkValue.Id.RENDERER)
+    public static Renderer renderer() {
+        return Renderer.EXACT;
+    }
+
+    @SdkValue(SdkValue.Id.MAPPED_ON)
+    public static List<GameVersion> mappedOn() {
+        return List.of();
+    }
+
+    @SdkValue(SdkValue.Id.GAME_UPDATES)
+    public static GameUpdates gameUpdates() {
+        return GameUpdates.FOLLOWS_LATEST;
     }
 
     private Sdk() {
