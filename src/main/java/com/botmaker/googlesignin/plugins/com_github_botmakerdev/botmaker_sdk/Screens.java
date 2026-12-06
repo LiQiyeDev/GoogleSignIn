@@ -278,6 +278,8 @@ public final class Screens {
                 .free();
         public final Button resendItLink = Button.of(Pictures.RESEND_IT_LINK);
         public final Mark checkYourDeviceTitle = Mark.of(Pictures.CHECK_YOUR_DEVICE_TITLE);
+        public final Scrolling resendItLinkArea = Scrolling.of(Area.ofFrame(0.0, 0.0, 1.0, 1.0), Scroll.wheel(-5))
+                .holding(List.of(Pictures.RESEND_IT_LINK));
         @Override
         public Setup setup() {
             return Setup
