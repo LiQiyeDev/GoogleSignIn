@@ -79,8 +79,7 @@ public final class Pictures {
     public static final ImageTemplate TWO_STEP_TITLE = new ImageTemplate("images/two_step_title.png").at(new Rect(272, 320, 536, 70));
     public static final ImageTemplate TAP_YES_CHOICE = new ImageTemplate("images/tap_yes_choice.png")
             .at(new Rect(166, 1636, 266, 56));
-    public static final ImageTemplate TWO_STEP_PASSKEY_CHOICE = new ImageTemplate("images/two_step_passkey_choice.png")
-            .at(new Rect(166, 1252, 292, 52));
+    public static final ImageTemplate TWO_STEP_PASSKEY_CHOICE = new ImageTemplate("images/two_step_passkey_choice.png").at(new Rect(60, 1306, 400, 64));
     public static final ImageTemplate SECURITY_CODE_CHOICE = new ImageTemplate("images/security_code_choice.png")
             .at(new Rect(166, 1402, 472, 50));
     public static final ImageTemplate TWO_STEP_DOWN_ARROW = new ImageTemplate("images/two_step_down_arrow.png")
