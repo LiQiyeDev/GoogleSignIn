@@ -60,7 +60,7 @@ public final class Pictures {
             .at(new Rect(55, 352, 765, 85));
     public static final ImageTemplate SKIP_BUTTON = new ImageTemplate("images/skip_button.png")
             .at(new Rect(95, 1662, 110, 74));
-    public static final ImageTemplate PASSKEY_SHEET_TITLE = new ImageTemplate("images/passkey_sheet_title.png").at(new Rect(88, 1296, 906, 64));
+    public static final ImageTemplate PASSKEY_SHEET_TITLE = new ImageTemplate("images/passkey_sheet_title.png").at(new Rect(88, 1358, 904, 74));
     public static final ImageTemplate DIFFERENT_DEVICE_BUTTON = new ImageTemplate("images/different_device_button.png").at(new Rect(100, 1621, 390, 52));
     public static final ImageTemplate SET_SCREEN_LOCK_BUTTON = new ImageTemplate("images/set_screen_lock_button.png").at(new Rect(652, 1622, 330, 52));
     public static final ImageTemplate WHICH_DEVICE_TITLE = new ImageTemplate("images/which_device_title.png")
