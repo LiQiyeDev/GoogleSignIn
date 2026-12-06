@@ -225,7 +225,6 @@ public final class Screens {
     public static final TwoStepChoice TWO_STEP_CHOICE = new TwoStepChoice();
 
     public static final class TwoStepList extends Screen {
-        public final Mark twoStepOnHeading = Mark.of(Pictures.TWO_STEP_ON_HEADING);
         public final Button listTapYesChoice = Button.of(Pictures.LIST_TAP_YES_CHOICE).free();
         public final Button listPasskeyChoice = Button
                 .of(Pictures.LIST_PASSKEY_CHOICE)
