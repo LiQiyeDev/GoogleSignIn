@@ -400,6 +400,15 @@ public final class Screens {
 
     public static final CantUsePasskey CANT_USE_PASSKEY = new CantUsePasskey();
 
+    public static final class TooManyAttempts extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup.named("Too many attempts").from(Screens.TWO_STEP_LIST.listTapYesChoice);
+        }
+    }
+
+    public static final TooManyAttempts TOO_MANY_ATTEMPTS = new TooManyAttempts();
+
     private Screens() {
     }
 }
