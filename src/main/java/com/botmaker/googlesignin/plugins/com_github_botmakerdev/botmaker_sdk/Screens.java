@@ -171,6 +171,7 @@ public final class Screens {
                 .of(Pictures.PASSKEY_CHOICE)
                 .never("starts the passkey flow, which needs a screen lock");
         public final Button otherWayChoice = Button.of(Pictures.OTHER_WAY_CHOICE).never("leads to account recovery");
+        public final Mark twoStepTitle = Mark.of(Pictures.TWO_STEP_TITLE).absent();
 
         @Override
         public Setup setup() {
