@@ -379,6 +379,15 @@ public final class Screens {
 
     public static final SignInWithEase SIGN_IN_WITH_EASE = new SignInWithEase();
 
+    public static final class CantUsePasskey extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup.named("Cant use passkey").from(Screens.GOOGLE_SIGN_IN.emailField);
+        }
+    }
+
+    public static final CantUsePasskey CANT_USE_PASSKEY = new CantUsePasskey();
+
     private Screens() {
     }
 }
