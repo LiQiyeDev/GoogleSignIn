@@ -76,8 +76,7 @@ public final class Pictures {
             .at(new Rect(260, 262, 560, 72));
     public static final ImageTemplate TRY_AGAIN_BUTTON = new ImageTemplate("images/try_again_button.png")
             .at(new Rect(804, 1654, 210, 90));
-    public static final ImageTemplate TWO_STEP_TITLE = new ImageTemplate("images/two_step_title.png")
-            .at(new Rect(272, 260, 536, 70));
+    public static final ImageTemplate TWO_STEP_TITLE = new ImageTemplate("images/two_step_title.png").at(new Rect(272, 320, 536, 70));
     public static final ImageTemplate TAP_YES_CHOICE = new ImageTemplate("images/tap_yes_choice.png")
             .at(new Rect(166, 1636, 266, 56));
     public static final ImageTemplate TWO_STEP_PASSKEY_CHOICE = new ImageTemplate("images/two_step_passkey_choice.png")
