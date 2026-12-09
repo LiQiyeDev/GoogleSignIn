@@ -248,10 +248,7 @@ public final class Screens {
         public final Button listSmsCodeChoice = Button
                 .of(Pictures.LIST_SMS_CODE_CHOICE)
                 .never("sends a code by SMS, rates apply");
-        public final Button listBackupCodeChoice = Button
-                .of(Pictures.LIST_BACKUP_CODE_CHOICE)
-                .marking()
-                .never("spends one of the account's backup codes");
+        public final Button listBackupCodeChoice = Button.of(Pictures.LIST_BACKUP_CODE_CHOICE).never("spends one of the account's backup codes");
         public final Button listOtherWayChoice = Button
                 .of(Pictures.LIST_OTHER_WAY_CHOICE)
                 .never("leads to account recovery");
