@@ -11,6 +11,7 @@ import com.botmaker.sdk.api.bot.ReferenceVersion;
 import com.botmaker.sdk.api.bot.Renderer;
 import com.botmaker.sdk.api.bot.GameVersion;
 import com.botmaker.sdk.api.bot.GameUpdates;
+import com.botmaker.sdk.api.plan.Plan;
 
 /** The BotMaker SDK's values for this bot, each an {@code @SdkValue} the SDK reads off this class. */
 public final class Sdk {
@@ -28,7 +29,7 @@ public final class Sdk {
     public static List<Launcher> launchTargets() {
         return List
                 .of(Launcher.of("emu-app:com.google.android.gms#google-sign-in"),
-                Launcher.of("emu-app:com.android.settings@Waydroid"));
+                        Launcher.of("emu-app:com.android.settings@Waydroid"));
     }
 
     @SdkValue(SdkValue.Id.SCREEN)
@@ -69,6 +70,16 @@ public final class Sdk {
     @SdkValue(SdkValue.Id.GAME_UPDATES)
     public static GameUpdates gameUpdates() {
         return GameUpdates.FOLLOWS_LATEST;
+    }
+
+    @SdkValue(SdkValue.Id.KEEPS_STATE)
+    public static Boolean keepsState() {
+        return false;
+    }
+
+    @SdkValue(SdkValue.Id.SETUP_PLAN)
+    public static Plan setupPlan() {
+        return Plan.NONE;
     }
 
     private Sdk() {
