@@ -24,6 +24,8 @@ import com.botmaker.sdk.api.screens.Resend;
 import com.botmaker.sdk.api.screens.Scrolling;
 import com.botmaker.sdk.api.screens.Area;
 import com.botmaker.sdk.api.screens.Scroll;
+import com.botmaker.googlesignin.params.bot.TwoStepWay;
+import com.botmaker.googlesignin.params.bot.SignIn;
 
 /**
  * Google's sign-in pages, one class and one constant each, told by what every look of the page shows: a field
@@ -253,6 +255,10 @@ public final class Screens {
         public final Button listOtherWayChoice = Button
                 .of(Pictures.LIST_OTHER_WAY_CHOICE)
                 .never("leads to account recovery");
+        public final Do chooseTwoStepWay = Do.pressFirst(SignIn::twoStepWays, TwoStepWay.TAP_YES, listTapYesChoice)
+                .or(TwoStepWay.AUTHENTICATOR_CODE, listOfflineCodeChoice).or(TwoStepWay.SMS_CODE, listSmsCodeChoice)
+                .or(TwoStepWay.BACKUP_CODE, listBackupCodeChoice).or(TwoStepWay.SECURITY_CODE, listSecurityCodeChoice)
+                .serves(Goals.SIGNED_IN);
 
         @Override
         public Setup setup() {
