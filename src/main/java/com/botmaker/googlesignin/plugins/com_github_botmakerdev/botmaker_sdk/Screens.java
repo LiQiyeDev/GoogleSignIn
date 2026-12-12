@@ -250,9 +250,7 @@ public final class Screens {
         public final Button listSecurityCodeChoice = Button
                 .of(Pictures.LIST_SECURITY_CODE_CHOICE)
                 .never("asks for a security code from another device");
-        public final Button listOfflineCodeChoice = Button
-                .of(Pictures.LIST_OFFLINE_CODE_CHOICE)
-                .never("asks for a security code from the phone");
+        public final Button listOfflineCodeChoice = Button.of(Pictures.LIST_OFFLINE_CODE_CHOICE);
         public final Button listSmsCodeChoice = Button.of(Pictures.LIST_SMS_CODE_CHOICE).never("sends a code by SMS, rates apply")
                 .looks(List.of(Look.of(Pictures.LIST_SMS_CODE_CHOICE_GREYED, State.DISABLED)));
         public final Button listBackupCodeChoice = Button.of(Pictures.LIST_BACKUP_CODE_CHOICE).never("spends one of the account's backup codes");
@@ -463,6 +461,15 @@ public final class Screens {
     }
 
     public static final AccountAdded ACCOUNT_ADDED = new AccountAdded();
+
+    public static final class SecurityCodeEntry extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup.named("Security code entry").from(Screens.TWO_STEP_LIST.listOfflineCodeChoice);
+        }
+    }
+
+    public static final SecurityCodeEntry SECURITY_CODE_ENTRY = new SecurityCodeEntry();
 
     private Screens() {
     }
