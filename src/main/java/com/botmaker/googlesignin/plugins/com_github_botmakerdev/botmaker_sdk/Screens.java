@@ -472,7 +472,11 @@ public final class Screens {
 
         @Override
         public Setup setup() {
-            return Setup.named("Security code entry").from(Screens.TWO_STEP_LIST.listOfflineCodeChoice);
+            return Setup
+                    .named("Security code entry")
+                    .from(Screens.TWO_STEP_LIST.listOfflineCodeChoice)
+                    .needsYou(NeedsYou.ON_SCREEN)
+                    .says("Get a security code from the Google settings of your other device, type it in Enter code, then press Next.");
         }
     }
 
