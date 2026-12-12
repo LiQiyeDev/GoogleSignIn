@@ -115,6 +115,10 @@ public final class Pictures {
             .at(new Rect(58, 340, 440, 76));
     public static final ImageTemplate ACCOUNT_ADDED_NEXT = new ImageTemplate("images/account_added_next.png")
             .at(new Rect(806, 1652, 212, 94));
+    public static final ImageTemplate LIST_TAP_YES_CHOICE_GREYED = new ImageTemplate(
+            "images/list_tap_yes_choice_greyed.png").at(new Rect(60, 889, 630, 62));
+    public static final ImageTemplate LIST_SMS_CODE_CHOICE_GREYED = new ImageTemplate(
+            "images/list_sms_code_choice_greyed.png").at(new Rect(60, 1535, 700, 62));
     private Pictures() {
     }
 }
