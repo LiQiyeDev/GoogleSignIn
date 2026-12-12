@@ -54,7 +54,7 @@ public final class Sdk {
 
     @SdkValue(SdkValue.Id.REFERENCE_DEVICE)
     public static ReferenceVersion referenceDevice() {
-        return ReferenceVersion.ANDROID_34_V1;
+        return ReferenceVersion.ANDROID_34_V2;
     }
 
     @SdkValue(SdkValue.Id.RENDERER)
