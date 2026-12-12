@@ -12,7 +12,7 @@ public class SignIn {
 
     @GoogleSignInParam(GoogleSignInParam.Id.TWO_STEP_WAYS)
     public List<TwoStepWay> twoStepWays() {
-        return List.of(TwoStepWay.TAP_YES, TwoStepWay.AUTHENTICATOR_CODE, TwoStepWay.SMS_CODE, TwoStepWay.BACKUP_CODE,
+        return List.of(TwoStepWay.SMS_CODE, TwoStepWay.AUTHENTICATOR_CODE, TwoStepWay.TAP_YES, TwoStepWay.BACKUP_CODE,
                 TwoStepWay.SECURITY_CODE);
     }
 }

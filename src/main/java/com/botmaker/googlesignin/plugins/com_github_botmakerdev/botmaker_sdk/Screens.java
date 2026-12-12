@@ -26,6 +26,7 @@ import com.botmaker.sdk.api.screens.Area;
 import com.botmaker.sdk.api.screens.Scroll;
 import com.botmaker.googlesignin.params.bot.TwoStepWay;
 import com.botmaker.googlesignin.params.bot.SignIn;
+import com.botmaker.sdk.api.screens.Verdict;
 
 /**
  * Google's sign-in pages, one class and one constant each, told by what every look of the page shows: a field
@@ -238,7 +239,8 @@ public final class Screens {
     public static final TwoStepChoice TWO_STEP_CHOICE = new TwoStepChoice();
 
     public static final class TwoStepList extends Screen {
-        public final Button listTapYesChoice = Button.of(Pictures.LIST_TAP_YES_CHOICE).marking().free();
+        public final Button listTapYesChoice = Button.of(Pictures.LIST_TAP_YES_CHOICE).marking()
+                .verdict(Verdict.never("pressed only by chooseTwoStepWay, in the account's twoStepWays order"));
         public final Button listPasskeyChoice = Button
                 .of(Pictures.LIST_PASSKEY_CHOICE)
                 .never("starts the passkey flow, which needs a screen lock");
