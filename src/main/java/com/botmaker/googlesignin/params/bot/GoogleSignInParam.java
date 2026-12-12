@@ -17,6 +17,6 @@ public @interface GoogleSignInParam {
     Id value();
 
     enum Id {
-        ACCOUNT
+        ACCOUNT, TWO_STEP_WAYS
     }
 }
