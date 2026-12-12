@@ -287,6 +287,10 @@ public final class Screens {
         public final Scrolling resendItLinkArea = Scrolling.of(Area.ofFrame(0.058, 0.033, 0.865, 0.853), Scroll.wheel(-5).most(30))
                 .content("screens/CHECK_YOUR_PHONE@resendItLinkArea.png").tall(1.11).tried()
                 .holding(List.of(Pictures.RESEND_IT_LINK));
+        public final Do chooseCodeWay = Do.pressFirst(SignIn::twoStepWays, TwoStepWay.SMS_CODE, tryAnotherWayLink)
+                .or(TwoStepWay.AUTHENTICATOR_CODE, tryAnotherWayLink).or(TwoStepWay.BACKUP_CODE, tryAnotherWayLink)
+                .or(TwoStepWay.SECURITY_CODE, tryAnotherWayLink).staysFor(TwoStepWay.TAP_YES).onSight()
+                .serves(Goals.SIGNED_IN);
         @Override
         public Setup setup() {
             return Setup
