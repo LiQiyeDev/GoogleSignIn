@@ -29,6 +29,9 @@ import com.botmaker.googlesignin.params.bot.SignIn;
 import com.botmaker.sdk.api.screens.Verdict;
 import com.botmaker.sdk.api.screens.State;
 import com.botmaker.sdk.api.screens.Look;
+import com.botmaker.sdk.api.geometry.Size;
+import com.botmaker.sdk.api.geometry.Rect;
+import com.botmaker.sdk.api.screens.Caption;
 
 /**
  * Google's sign-in pages, one class and one constant each, told by what every look of the page shows: a field
@@ -463,6 +466,10 @@ public final class Screens {
     public static final AccountAdded ACCOUNT_ADDED = new AccountAdded();
 
     public static final class SecurityCodeEntry extends Screen {
+        public final Mark chooseAnAccountToGetYourCode = Mark
+                .of(Caption.of(Texts.CHOOSE_AN_ACCOUNT_TO_GET_YOUR_CO, Area.between(Pictures.TRY_ANOTHER_WAY_LINK,
+                        new Rect(new Point(52, 1650), new Size(304, 62)), new Rect(90, 1210, 700, 52))));
+
         @Override
         public Setup setup() {
             return Setup.named("Security code entry").from(Screens.TWO_STEP_LIST.listOfflineCodeChoice);

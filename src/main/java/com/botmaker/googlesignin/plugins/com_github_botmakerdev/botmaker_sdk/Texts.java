@@ -93,6 +93,7 @@ public final class Texts {
     public static final Words BACK_UP_DEVICE_DATA = Words.of("Back up device data");
     public static final Words CHECK_YOUR = Words.of("Check your");
     public static final Words TOO_MANY_FAILED_ATTEMPTS = Words.of("Too many failed attempts");
+    public static final Words CHOOSE_AN_ACCOUNT_TO_GET_YOUR_CO = Words.of("Choose an account to get your code");
 
     private Texts() {}
 }
