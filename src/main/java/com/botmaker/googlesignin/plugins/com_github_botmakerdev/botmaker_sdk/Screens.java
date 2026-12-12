@@ -260,7 +260,7 @@ public final class Screens {
         public final Do chooseTwoStepWay = Do.pressFirst(SignIn::twoStepWays, TwoStepWay.TAP_YES, listTapYesChoice)
                 .or(TwoStepWay.AUTHENTICATOR_CODE, listOfflineCodeChoice).or(TwoStepWay.SMS_CODE, listSmsCodeChoice)
                 .or(TwoStepWay.BACKUP_CODE, listBackupCodeChoice).or(TwoStepWay.SECURITY_CODE, listSecurityCodeChoice)
-                .serves(Goals.SIGNED_IN);
+                .spentIf(Texts.TOO_MANY_FAILED_ATTEMPTS).serves(Goals.SIGNED_IN);
 
         @Override
         public Setup setup() {
