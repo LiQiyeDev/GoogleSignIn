@@ -27,6 +27,8 @@ import com.botmaker.sdk.api.screens.Scroll;
 import com.botmaker.googlesignin.params.bot.TwoStepWay;
 import com.botmaker.googlesignin.params.bot.SignIn;
 import com.botmaker.sdk.api.screens.Verdict;
+import com.botmaker.sdk.api.screens.State;
+import com.botmaker.sdk.api.screens.Look;
 
 /**
  * Google's sign-in pages, one class and one constant each, told by what every look of the page shows: a field
@@ -240,7 +242,8 @@ public final class Screens {
 
     public static final class TwoStepList extends Screen {
         public final Button listTapYesChoice = Button.of(Pictures.LIST_TAP_YES_CHOICE).marking()
-                .verdict(Verdict.never("pressed only by chooseTwoStepWay, in the account's twoStepWays order"));
+                .verdict(Verdict.never("pressed only by chooseTwoStepWay, in the account's twoStepWays order"))
+                .looks(List.of(Look.of(Pictures.LIST_TAP_YES_CHOICE_GREYED, State.DISABLED)));
         public final Button listPasskeyChoice = Button
                 .of(Pictures.LIST_PASSKEY_CHOICE)
                 .never("starts the passkey flow, which needs a screen lock");
@@ -250,9 +253,8 @@ public final class Screens {
         public final Button listOfflineCodeChoice = Button
                 .of(Pictures.LIST_OFFLINE_CODE_CHOICE)
                 .never("asks for a security code from the phone");
-        public final Button listSmsCodeChoice = Button
-                .of(Pictures.LIST_SMS_CODE_CHOICE)
-                .never("sends a code by SMS, rates apply");
+        public final Button listSmsCodeChoice = Button.of(Pictures.LIST_SMS_CODE_CHOICE).never("sends a code by SMS, rates apply")
+                .looks(List.of(Look.of(Pictures.LIST_SMS_CODE_CHOICE_GREYED, State.DISABLED)));
         public final Button listBackupCodeChoice = Button.of(Pictures.LIST_BACKUP_CODE_CHOICE).never("spends one of the account's backup codes");
         public final Button listOtherWayChoice = Button
                 .of(Pictures.LIST_OTHER_WAY_CHOICE)
