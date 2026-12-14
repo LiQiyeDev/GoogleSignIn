@@ -2,8 +2,8 @@
 <project xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns="http://maven.apache.org/POM/4.0.0"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <modelVersion>4.0.0</modelVersion>
-  <groupId>com.github.BotMakerDev</groupId>
-  <artifactId>botmaker-google-sign-in</artifactId>
+  <groupId>com.github.LiQiyeDev</groupId>
+  <artifactId>GoogleSignIn</artifactId>
   <version>0.1.0-SNAPSHOT</version>
   <name>Google sign-in</name>
   <description>Signs an emulator instance into one Google account, the host typing every value.</description>
@@ -38,7 +38,7 @@
     <dependency>
       <groupId>com.github.BotMakerDev</groupId>
       <artifactId>botmaker-bot-api</artifactId>
-      <version>0.1.1-SNAPSHOT</version>
+      <version>0.2.0</version>
     </dependency>
   </dependencies>
   <repositories>
